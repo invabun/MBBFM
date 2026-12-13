@@ -1,0 +1,52 @@
+#AOCI-CODE-VOLUME: 1
+
+===/<repository>/===
+.editorconfig[FC4T]: F:Specifies UTF-8, LF, two-space indentation and file-specific style rules. | R:- | A:- | S:Markdown preserves trailing spaces.
+.gitattributes[FC5T]: F:Sets text and binary behavior plus explicit line endings for scripts and the agent map. | R:code:AGENTS.md | A:- | S:Preserve the shell and Windows command file exceptions.
+.gitignore[FC5T]: F:Excludes Bundler, Jekyll, package manager and editor outputs from source control. | R:code:Gemfile,code:tools/test.sh | A:- | S:The generated site and local bundle do not belong in the publication source.
+.gitmodules[FC5T]: F:Declares the upstream Chirpy static-assets repository for assets/lib. | R:code:_config.yml | A:assets/lib | S:Confirm a gitlink and the self-host setting before relying on a checked-out assets directory.
+.nojekyll[FV4T]: F:Marks direct Pages content to bypass the default Jekyll pass. | R:code:.github/workflows/pages-deploy.yml | A:- | S:The Actions workflow still builds the site explicitly.
+AGENTS.md[SC8T]: F:Routes editorial, video, layout and publication tasks to the correct Jekyll inputs and acceptance checks. | R:code:docs/skills/operate-mbbfm/SKILL.md,code:_config.yml,code:tools/test.sh | A:youtube, _posts, _site | S:Find articles by title or slug using Git. The source index deliberately omits articles and media.
+CNAME[FV6T]: F:Declares the publication's custom domain. | R:code:_config.yml | A:mbbfm.live | S:Confirm the live Pages domain separately from source configuration.
+Gemfile[FV7T]: F:Declares the Chirpy theme, HTML validation gem and platform-specific runtime dependencies. | R:code:tools/run.sh,code:tools/test.sh | A:jekyll-theme-chirpy, html-proofer | S:Match CI's Ruby series when investigating local build differences.
+LICENSE[SC4T]: F:Records the starter project's MIT licensing terms. | R:code:README.md | A:- | S:Preserve the original copyright and permission notice.
+README.md[SG6T]: F:Links the publication operating guide and explains the Chirpy starter layout and theme usage. | R:code:docs/skills/operate-mbbfm/SKILL.md,code:Gemfile | A:- | S:Use the repository configuration and workflow for current publishing behavior.
+_config.yml[FC9M]: F:Configures locale, timezone, domain, pagination, tab ordering, permalinks and Jekyll output exclusions. | R:code:Gemfile,code:_includes/sidebar.html,code:.github/workflows/pages-deploy.yml | A:collections, defaults, paginate, baseurl, exclude | S:Keep /posts/:title/ stable. Exclude docs, tools and agent files from the public build. Review generated paths on any change.
+index.html[EU8M]: F:Builds the custom landing page and highlights the first video when feed data exists. | R:code:_tabs/blog.md,code:_tabs/youtube.md,code:tools/fetch_youtube.py | A:site.data.youtube, latest | S:Preserve the empty-feed guard and review ordering when the feed changes.
+
+===/<repository>/.devcontainer/===
+devcontainer.json[FV5T]: F:Selects a Jekyll development image with editor extensions and a post-create script. | R:code:.devcontainer/post-create.sh | A:postCreateCommand | S:Its Git trust configuration is scoped to the container workspace.
+post-create.sh[XV5T]: F:Bootstraps shell plugins and formatting tools in the development container. | R:code:.devcontainer/devcontainer.json | A:- | S:Changes shell configuration and fetches external tools. Run only inside the intended container.
+
+===/<repository>/.github/workflows/===
+pages-deploy.yml[OV9T]: F:Checks out full history, builds Jekyll with Ruby 3.3, uploads _site and deploys to GitHub Pages. | R:code:Gemfile,code:_config.yml,code:_plugins/posts-lastmod-hook.rb | A:main, workflow_dispatch, JEKYLL_ENV | S:Both a main push and manual dispatch can publish. Keep development documentation out of the generated artifact.
+
+===/<repository>/_data/===
+contact.yml[FC5T]: F:Configures contact link types for the Chirpy sidebar. | R:code:_includes/sidebar.html,code:_config.yml | A:site.data.contact | S:Review enabled entries against the corresponding site settings.
+share.yml[FC5T]: F:Defines social sharing platforms, icons and URL templates for articles. | R:code:_config.yml | A:platforms, TITLE, URL | S:Retain placeholder spelling for the theme replacement step.
+
+===/<repository>/_includes/===
+sidebar.html[EU7S]: F:Renders the site identity, localized navigation tabs and contact links in the sidebar. | R:code:_config.yml,code:_data/contact.yml,code:_tabs/blog.md | A:site.tabs, site.data.contact, relative_url | S:Tab labels fall back to the tab title when no locale entry is available.
+
+===/<repository>/_plugins/===
+posts-lastmod-hook.rb[OE7T]: F:Derives a post's last modification time from the most recent Git commit touching its path. | R:code:.github/workflows/pages-deploy.yml | A:post_init, last_modified_at | S:The hook sets a value only when the path has multiple commits. A shallow clone can hide that history.
+
+===/<repository>/_tabs/===
+about.md[SU4T]: F:Supplies the Chinese author introduction and sidebar tab metadata. | R:code:_includes/sidebar.html | A:order | S:Uses the default page layout for tabs.
+archives.md[EU5T]: F:Selects the archive layout for the chronological post index. | R:code:_config.yml,code:_includes/sidebar.html | A:archives | S:Tab order is controlled by front matter.
+blog.md[EU7T]: F:Selects the Chirpy home layout for the blog listing under its own tab. | R:code:index.html,code:_config.yml | A:home, order | S:Keep the article feed separate from the custom landing page.
+tags.md[EU5T]: F:Selects the tags layout and its navigation position. | R:code:_config.yml,code:_includes/sidebar.html | A:tags | S:Published posts supply the taxonomy.
+youtube.md[EU7T]: F:Renders the video tab from site.data.youtube with links and thumbnails. | R:code:tools/fetch_youtube.py,code:index.html | A:site.data.youtube | S:Keep field names compatible with the generated feed. Review links and thumbnails after a refresh.
+
+===/<repository>/docs/skills/operate-mbbfm/===
+SKILL.md[SC8T]: F:Documents article and video inputs, bulk import boundaries, local preview, link checks and publication acceptance. | R:code:tools/test.sh,code:tools/fetch_youtube.py,code:.github/workflows/pages-deploy.yml | A:operate-mbbfm | S:Bulk imports need explicit scope. Internal link checks do not prove that external destinations work.
+
+===/<repository>/tools/===
+download_images.py[XW6S]: F:Downloads supported remote images and rewrites successful references in local posts to assets/img/blog. | R:code:tools/import_blogspot.py | A:url_to_filename, download_image, process_post, main | S:Review both post and asset changes. Failed downloads should keep the existing URL.
+fetch_youtube.py[IN8T]: F:Reads the channel Atom feed and writes IDs, titles, dates, URLs, thumbnails and views to _data/youtube.yml. | R:code:_tabs/youtube.md,code:index.html | A:CHANNEL_ID, FEED_URL, OUT | S:Runs on import and replaces the full feed. Review dropped entries and ordering before committing.
+find_avatar.py[XU4T]: F:Inspects a remote page for profile-image and avatar candidates. | R:code:_config.yml | A:- | S:Outputs candidates only. Review the selected asset and its rights separately.
+find_channel.py[XN4T]: F:Extracts candidate YouTube channel IDs from channel page HTML. | R:code:tools/find_channel2.py | A:- | S:A page can reference several unrelated channels.
+find_channel2.py[XN4T]: F:Probes candidate channel feeds and compares publication names or feed titles. | R:code:tools/fetch_youtube.py | A:- | S:Review matches before changing the generator's channel ID.
+import_blogspot.py[XW7S]: F:Converts external blog entries into dated Jekyll posts with front matter and slugged filenames. | R:code:tools/download_images.py,code:_config.yml | A:fetch_all_posts, slugify, get_post_url_slug, convert_entry, main | S:Filename collisions receive numeric suffixes. A rerun can introduce duplicate articles, so review the import diff separately.
+run.sh[OV5T]: F:Starts Jekyll with live reload, a configurable host and optional production mode. | R:code:Gemfile,code:_config.yml | A:bundle exec jekyll | S:Enables polling when it detects a Docker environment.
+test.sh[TQ8T]: F:Builds the production site using the selected config and base URL and runs HTMLProofer on local links. | R:code:_config.yml,code:Gemfile | A:read_baseurl, htmlproofer | S:Recreates _site and disables external checks. Confirm external article and video destinations separately.

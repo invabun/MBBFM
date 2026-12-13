@@ -5,7 +5,7 @@ description: Prepare and verify an MBBFM article, YouTube listing or site-conten
 
 # Operate MBBFM
 
-MBBFM is the publication at the URL in [_config.yml](../../../_config.yml). Its checked-in application exposes no MCP tools or database-write API. Use Git for editorial input and Jekyll for preview. The CRM, 3dforger.com, 3dforger.online and the Synology archive have no role in an MBBFM content update.
+MBBFM is the publication at the URL in [_config.yml](../../../_config.yml). Its checked-in application exposes no MCP tools or database-write API. Use Git for editorial input and Jekyll for preview.
 
 ## Prepare the requested change
 
@@ -21,4 +21,4 @@ From a fresh development checkout use Ruby 3.3 (as in CI), Bundler and `bundle i
 
 Push proposed changes on a task branch. The [Pages workflow](../../../.github/workflows/pages-deploy.yml) builds and deploys on pushes to `main` or manual dispatch. The owner's production decision covers that publish step. Before an approved release identify the previous deployed commit, domain and rollback target; after release verify the same page and assets in the browser. Record the tested commit, environment and result and distinguish preview from publication.
 
-When inputs, generator or publish triggers change, update this skill in the same change. README and `docs/` are excluded from site generation by the current Jekyll configuration.
+When inputs, generator or publish triggers change, update this skill in the same change. README, `docs/`, `AGENTS.md` and the AOCI files are excluded from site generation by the current Jekyll configuration.

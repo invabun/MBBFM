@@ -209,6 +209,9 @@ exclude:
   - docs
   - tools
   - README.md
+  - AGENTS.md
+  - "aoci*.txt"
+  - .aoci
   - LICENSE
   - purgecss.js
   - "*.config.js"
