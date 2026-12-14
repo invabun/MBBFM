@@ -10,6 +10,11 @@
         <button type="button" aria-pressed="false" data-filter="{{ group.title | escape }}">{{ group.title }}</button>
       {% endfor %}
     </div>
+  {% else %}
+    <label class="search-body">
+      <input type="checkbox" data-full-text="{{ '/assets/js/data/search.json' | relative_url }}" autocomplete="off">
+      同时搜索正文
+    </label>
   {% endif %}
   <span role="status" aria-live="polite" data-status></span>
 </div>

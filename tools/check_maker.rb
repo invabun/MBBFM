@@ -5,6 +5,7 @@ require "nokogiri"
 require "yaml"
 require "uri"
 require "pathname"
+require "json"
 
 root = Pathname.new(ARGV.fetch(0, "_site")).expand_path
 load_data = ->(file) { YAML.safe_load_file("_data/#{file}.yml") }
@@ -38,6 +39,9 @@ links = nav.fetch("blog").css("ul.log a").map { |a| a["href"] }
 posts = root.glob("posts/*/index.html").map { |p| "/" + p.dirname.relative_path_from(root).to_s + "/" }
 abort "Missing or duplicated journal permalinks" unless links.sort == posts.sort && links == links.uniq
 abort "Missing articles from the Blogger archive" if links.length < 339
+search = nav.fetch("blog").at_css("[data-full-text]")["data-full-text"]
+entries = JSON.parse((root + search.delete_prefix("/")).read(encoding: "UTF-8"))
+abort "Search index differs from the journal" unless entries.map { |entry| entry.fetch("url") }.sort == posts.sort
 timeline = page.call("/archives/").css("ul.log a").map { |a| a["href"] }
 abort "Timeline differs from the journal" unless timeline == links
 tags = page.call("/tags/").css(".journal-index a").map { |a| URI::DEFAULT_PARSER.unescape(a["href"]) }

@@ -8,7 +8,8 @@
 
   for (const index of document.querySelectorAll('[data-index]')) {
     const tools = index.querySelector('[data-controls]');
-    const input = tools.querySelector('input');
+    const input = tools.querySelector('input[type="search"]');
+    const fullText = tools.querySelector('[data-full-text]');
     const buttons = Array.from(index.querySelectorAll('[data-filter]'));
     const empty = index.querySelector('[data-empty]');
     const matches = tools.querySelector('[data-status]');
@@ -18,18 +19,55 @@
       text: normal(el.textContent + ' ' + el.dataset.keywords)
     }));
     let filter = '';
+    let loaded = false;
+    let loading = false;
     function refresh() {
       const terms = normal(input.value).split(/\s+/).filter(Boolean);
       let count = 0;
-      for (const {el, topic, text} of items) {
-        const show = (!filter || filter === topic) && terms.every(word => text.includes(word));
+      for (const {el, topic, text, body, original} of items) {
+        const missing = terms.filter(word => !text.includes(word));
+        const show = (!filter || filter === topic) && (!missing.length ||
+          (fullText?.checked && loaded && missing.every(word => body.includes(word))));
         el.hidden = !show;
+        if (loaded) {
+          el.querySelector('.match')?.remove();
+          if (show && missing.length) {
+            const start = Math.max(0, body.indexOf(missing[0]) - 16);
+            const excerpt = document.createElement('span');
+            excerpt.className = 'match';
+            excerpt.textContent = (start ? '…' : '') + original.slice(start, start + 64) + (original.length > start + 64 ? '…' : '');
+            el.querySelector('a > span').append(excerpt);
+          }
+        }
         if (show) count++;
       }
       buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
-      matches.textContent = count + ' ' + index.dataset.unit;
-      empty.hidden = count !== 0;
+      matches.textContent = loading ? '正在载入正文…' : count + ' ' + index.dataset.unit;
+      empty.hidden = loading || count !== 0;
     }
+    // Load the existing static index only on request. Search terms stay local.
+    fullText?.addEventListener('change', async () => {
+      if (!fullText.checked || loaded) return refresh();
+      loading = fullText.disabled = true;
+      refresh();
+      try {
+        const response = await fetch(fullText.dataset.fullText, {cache: 'no-cache'});
+        if (!response.ok) throw new Error('Search index unavailable');
+        const byUrl = new Map((await response.json()).map(row => [row.url, row.content]));
+        for (const item of items) {
+          const url = item.el.querySelector('a').getAttribute('href');
+          item.original = (byUrl.get(url) || '').replace(/\s+/g, ' ').trim();
+          item.body = normal(item.original);
+        }
+        loaded = true;
+      } catch {
+        fullText.checked = false;
+      } finally {
+        loading = fullText.disabled = false;
+        refresh();
+        if (!loaded) matches.textContent = '正文暂时无法载入，仍可搜索标题和标签。';
+      }
+    });
     input.addEventListener('input', refresh);
     buttons.forEach(button => button.addEventListener('click', () => {
       filter = button.dataset.filter;
@@ -38,6 +76,7 @@
     index.querySelector('[data-reset]').addEventListener('click', () => {
       input.value = '';
       filter = '';
+      if (fullText) fullText.checked = false;
       refresh();
       input.focus();
     });
