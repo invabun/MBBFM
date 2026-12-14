@@ -6,7 +6,7 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 
 1. Check that the video appears on [Bruce's public channel](https://www.youtube.com/@MBBFM). Keep private, unlisted and unpublished work out of the site and its Git history.
 2. Run `python tools/fetch_youtube.py` with Python 3.9 or later. The public feed has a limited window. The command merges by video ID and keeps the older archive. Review the diff in `_data/youtube.yml`. Remove withdrawn entries manually. Views are snapshots and are not displayed as live statistics.
-3. Add the public ID to the right topic in `_data/maker.yml`. The optional homepage picks have their own artwork and short headline. A pick must match a public archive entry.
+3. In `_data/maker.yml`, give each new public ID a topic or put it in `archive_only` to keep it out of the personal site's video selection. Older production work stays in the feed history. The optional homepage picks have their own artwork and short headline. Each pick must be in the visible selection.
 4. To add a guide, check the official sources and the event, jurisdiction and date. Add a bilingual entry to `_data/warnings.yml` and a matching `before-you-pay/<slug>/index.html`. The slug, case ID and pick's guide key must agree. Keep the direct answer, practical steps, scenario disclaimer and links readable without JavaScript.
 5. Reuse a suitable share image or create a 1200 × 630 image and set `image` in the page front matter. The illustrations are local SVGs under `assets/maker/`. The optional `node tools/share_cards.cjs` command regenerates the committed previews with `@napi-rs/canvas` and a Simplified Chinese font. The production build needs neither Node nor a system font.
 

@@ -1,13 +1,14 @@
 <section class="wrap inner" data-index data-unit="条视频">
   <div class="page-title">
     <div><p class="kicker" lang="en">Video library</p><h1>视频</h1>
-      <p>这里收录了 {{ site.data.youtube | size }} 条视频。想查转账前的注意事项？<a href="{{ '/before-you-pay/' | relative_url }}">看防骗提醒</a>。</p>
+      <p>从日常交易到黑洞里的照片，这里是我挑出来想跟你分享的故事。<a href="{{ '/before-you-pay/' | relative_url }}">付款前查一查</a>。</p>
     </div>
     <a class="button primary" href="{{ site.data.maker.channel }}" rel="me">YouTube 频道 {% include maker-arrow.html tilted=true %}</a>
   </div>
   {% include maker-search.html hint="搜索标题、主题或日期" topics=true kind="视频" %}
   <div class="cards library">
     {% for video in site.data.youtube %}
+      {% if site.data.maker.archive_only contains video.id %}{% continue %}{% endif %}
       {% assign subject = '频道视频' %}
       {% for group in site.data.maker.topics %}
         {% if group.keys contains video.id %}{% assign subject = group.title %}{% break %}{% endif %}

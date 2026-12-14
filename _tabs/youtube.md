@@ -1,9 +1,9 @@
 ---
 layout: maker
 panel: videos
-image: /assets/maker/share-home.jpg
+image: /assets/maker/share-bruce.jpg
 title: 视频
-description: 浏览 Made by Bruce from Malaysia 频道的公开作品，涵盖防诈骗、3D 打印、数码产品、游戏和科普。
+description: 看 Bruce 的日常观察、科普视频和转账前用得上的防骗提醒，也可以按标题和主题查找视频。
 icon: fab fa-youtube
 order: 2
 ---

@@ -29,16 +29,19 @@ page = lambda do |url|
   doc
 end
 nav = maker.fetch("nav").to_h { |item| [item.fetch("id"), page.call(item.fetch("url"))] }
+archived = maker.fetch("archive_only", [])
+abort "Unknown archive-only entry" unless (archived - ids).empty? && archived == archived.uniq
+selection = videos.reject { |v| archived.include?(v.fetch("id")) }
 archive = nav.fetch("videos").css("a.video").map { |a| a["href"] }
-abort "Incomplete video library" unless archive == videos.map { |v| v.fetch("url") }
+abort "Incorrect video selection" unless archive == selection.map { |v| v.fetch("url") }
 links = nav.fetch("blog").css("ul.log a").map { |a| a["href"] }
 posts = root.glob("posts/*/index.html").map { |p| "/" + p.dirname.relative_path_from(root).to_s + "/" }
 abort "Missing or duplicated journal permalinks" unless links.sort == posts.sort && links == links.uniq
 abort "Missing articles from the Blogger archive" if links.length < 339
 topics = maker.fetch("topics").flat_map { |group| group.fetch("keys") }
-abort "Video topic mismatch" unless (topics - ids).empty? && topics.uniq == topics
+abort "Video topic mismatch" unless (topics - (ids - archived)).empty? && topics.uniq == topics
 maker.fetch("picks").each do |pick|
-  abort "Homepage video missing" unless ids.include?(pick.fetch("id"))
+  abort "Homepage video missing" unless (ids - archived).include?(pick.fetch("id"))
   next unless pick["guide"]
 
   abort "Homepage guide mismatch" unless warnings.fetch(pick["guide"]).fetch("video") == pick.fetch("id")
@@ -60,4 +63,4 @@ end
 %w[sitemap.xml feed.xml].each do |file|
   Nokogiri::XML((root + file).read) { |config| config.strict.nonet }
 end
-puts "Verified #{posts.size} articles, #{videos.size} videos, #{warnings.size} guides, canonical URLs, contact links, social images and feeds."
+puts "Verified #{posts.size} articles, #{selection.size} selected videos, #{warnings.size} guides, canonical URLs, contact links, social images and feeds."

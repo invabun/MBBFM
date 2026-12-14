@@ -23,7 +23,7 @@ async function main() {
   icon.getContext('2d').drawImage(mark, 0, 0, 180, 180);
   fs.writeFileSync(dir + 'touch.png', icon.toBuffer('image/png'));
   const cards = [
-    ['home', 'printer', 'Made by Bruce from Malaysia', '你好，我是', 'Bruce', '3D 打印、日常记录与防骗提醒'],
+    ['bruce', 'bruce', 'Made by Bruce from Malaysia', '你好，我是', 'Bruce', '生活故事、科学问题与防骗提醒'],
     ['safety', 'ticket', 'Before You Pay', '转账前，', '等一下', '付款之前，先看一眼。'],
     ['lunch', 'lunch', 'Before You Pay   /   03', '学校大单，', '要先垫钱？', '识别假冒学校采购'],
     ['ticket', 'ticket', 'Before You Pay   /   01', 'BTS 原价票，', '截图可信吗？', '新加坡站 · 演唱会假票']
@@ -52,7 +52,7 @@ async function main() {
     c.stroke();
     text(caption, 70, 238, 28, 700, 'Arial');
     text(one, 65, 350, 77);
-    const isHome = name === 'home';
+    const isHome = name === 'bruce';
     const size = isHome ? 114 : 77;
     const family = isHome ? 'Arial' : face;
     c.font = '700 ' + size + 'px "' + family + '"';

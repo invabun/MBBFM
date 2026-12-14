@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="590" height="418" viewBox="0 0 590 418">
+  <title>Stories and questions from Malaysia</title>
+  <defs>
+    <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.18" fill="#c3c5b7"/>
+    </pattern>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#9fccff"/><stop offset=".72" stop-color="#ddeeff"/><stop offset="1" stop-color="#ffe7bc"/>
+    </linearGradient>
+    <pattern id="floors" width="50" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 5h50" stroke="#334467" stroke-width="1.7"/>
+    </pattern>
+    <pattern id="lights" width="12" height="13" patternUnits="userSpaceOnUse">
+      <path d="M5 2v6" stroke="#fdf8ea" stroke-width="3"/>
+    </pattern>
+    <path id="spark" d="M0-17Q2-2 16 0 2 2 0 17-2 2-16 0-2-2 0-17Z"/>
+    <path id="puff" d="M0 0c0-9 7-17 17-16 8-29 51-25 55 2 14-5 28 2 29 14Z"/>
+    <path id="city" d="M118 263v-64h55v-39h27v35h27v28h99v-31h56v-29h23v-27h27v46h18v-18h22v40h23v60Z"/>
+    <path id="shape" d="M-23 211V128h4V94h4V67h4V52h5V33h3V21h6v12h3v19h5v15h4v27h4v34h4v83Z"/>
+    <g id="tower" stroke-width="2.8" stroke-linejoin="round">
+      <use xlink:href="#shape" fill="#fffaf0"/>
+      <path d="M1 26h2v7h3v19h5v15h4v27h4v34h4v83H1Z" fill="#82a5d2" stroke="none"/>
+      <use xlink:href="#shape" fill="url(#floors)"/>
+      <path d="M0 21V0M-6 33H6M-12 52h24M-16 67h32m-36 27h40m-44 34h48" stroke-width="3.3"/>
+      <path d="M-6 52v158M6 52v158" fill="none" stroke-width="1.8"/>
+      <circle cy="20" r="3.4" fill="#ffa269" stroke-width="2.2"/>
+    </g>
+    <clipPath id="sunrise"><path d="M112 274a197 197 0 1 1 379 0Z"/></clipPath>
+  </defs>
+  <rect x="4" y="14" width="578" height="379" rx="76" fill="url(#dots)"/>
+  <ellipse cx="292" cy="350" rx="255" ry="35" fill="#d9dcd2"/>
+  <g stroke="#191c2b" fill="none" stroke-width="3.7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Looking out over Kuala Lumpur -->
+    <g clip-path="url(#sunrise)">
+      <rect x="91" y="9" width="420" height="276" fill="url(#sky)" stroke="none"/>
+      <circle cx="348" cy="124" r="61" fill="#ffb062" stroke="none"/>
+      <circle cx="348" cy="124" r="52" fill="#ffdc84" stroke="none"/>
+      <use xlink:href="#puff" x="136" y="124" fill="#fffcf4" stroke-width="2.7"/>
+      <use xlink:href="#puff" transform="translate(300 133) scale(.74)" fill="#fffcf4" stroke-width="3"/>
+      <use xlink:href="#city" fill="#6687ce" stroke-width="3"/>
+      <use xlink:href="#city" fill="url(#lights)" stroke="none"/>
+      <path d="M326 249v-45l19-14v59m97 0v-40h44" fill="#c0d2fc" stroke-width="3"/>
+      <!-- KL Tower -->
+      <path d="m362 254 6-97h10l6 97Z" fill="#fcf5e8" stroke-width="3"/>
+      <path d="M373 131V89m-4 44v-22h8v22" fill="#ff9a5b" stroke-width="3"/>
+      <path d="m355 138 6-10h24l6 10-6 18h-24Z" fill="#ff9261" stroke-width="3"/>
+      <path d="M355 138h36l-3 8h-30Z" fill="#faf9f3" stroke-width="2.5"/>
+      <path d="M352 138h42m-35 18h28" stroke-width="3"/>
+      <path d="M92 240c44-37 111-6 147-18 54-19 87-28 139-9 46 17 89-29 124 3v65H92Z" fill="#92bf7e" stroke-width="3"/>
+    </g>
+    <!-- The twin towers and skybridge -->
+    <path d="m239 210 31-44 31 44" stroke-width="4"/>
+    <path d="M238 159h65v11h-65Z" fill="#daeaff" stroke-width="3"/>
+    <path d="M242 163h54" stroke-width="1.7"/>
+    <use xlink:href="#tower" x="235" y="36"/>
+    <use xlink:href="#tower" x="305" y="36"/>
+    <path d="M156 272q-17-29 10-34c-4-30 24-38 42-19 7-18 35-22 42 6q32-19 46 7c10-22 41-18 46 4 12-11 27-11 33-1 2-18 27-25 37-9 21-27 50-12 48 8 26-13 47 11 29 38Z" fill="#b8e36d" stroke-width="3.4"/>
+    <path d="m182 247 7-14m1 16 9-5m231 0 4-12m6 15 7-6" stroke-width="2.6"/>
+    <path d="M150 66q9-3 16 6 5-12 16-12m144-21q7-2 11 5 3-8 11-9" stroke-width="3.2"/>
+    <path d="M28 244c-10 53 70 67 72 28 1-18-22-15-19 6 5 30 58 13 92 35" stroke-dasharray="4 8" stroke-width="2.4"/>
+    <!-- An on-air microphone -->
+    <ellipse cx="134" cy="358" rx="84" ry="13" fill="#aeb9c3" stroke="none" opacity=".78"/>
+    <path d="M63 337q0-18 61-18t61 18v10q-5 14-61 14t-61-14Z" fill="#2044a2"/>
+    <ellipse cx="124" cy="336" rx="61" ry="17" fill="#7daaff"/>
+    <path d="M113 266h23v69q-11 6-23 0Z" fill="#5486f6"/>
+    <path d="M119 283v42" stroke="#a6c9ff" stroke-width="4"/>
+    <g transform="translate(109 180) rotate(-14)">
+      <path d="M-61 0v25c0 82 122 82 122 0V0" stroke-width="18"/>
+      <path d="M-61 0v25c0 82 122 82 122 0V0" stroke="#ffab62" stroke-width="10"/>
+      <path d="M-47 16v-57a47 47 0 0 1 94 0v57a47 47 0 0 1-94 0Z" fill="#4f83f3" stroke-width="4.4"/>
+      <path d="M-47-10v-32a47 47 0 0 1 94 0v32Z" fill="#8bbaff"/>
+      <path d="M-25-67h50m-59 13h68m-71 14h74m-74 14h74" stroke-width="6.3"/>
+      <path d="M-17-81q-17 7-22 23" stroke="#e9f6ff" stroke-width="3"/>
+      <path d="M-21 15h42" stroke-width="16"/>
+      <path d="M-16 15h16" stroke-width="6" stroke="#d4fd71"/>
+      <circle cy="41" r="8" fill="#fff9ea" stroke-width="3.1"/>
+      <circle cx="-61" r="12" fill="#fff4d9"/>
+      <circle cx="61" r="12" fill="#fff4d9"/>
+      <path d="m-64 3 6-6m116 6 6-6" stroke-width="3"/>
+    </g>
+    <path d="m34 91-15-10m30 0-9-19m24 16 3-21" stroke-width="4.4"/>
+    <!-- Question in the margin -->
+    <g transform="translate(450 91) rotate(10)">
+      <path d="M-60-9c0-66 122-65 122 5 0 30-21 53-64 50l-33 23 3-29Q-60 27-60-9Z" fill="#191c2b" transform="translate(4 5)"/>
+      <path d="M-60-9c0-66 122-65 122 5 0 30-21 53-64 50l-33 23 3-29Q-60 27-60-9Z" fill="#d4fd71" stroke-width="4.5"/>
+      <path d="M-16-14c2-21 37-21 34 0-1 11-18 10-18 22" stroke-width="10.5"/>
+      <circle cy="24" r="5.8" fill="#191c2b" stroke="none"/>
+    </g>
+    <!-- An open journal -->
+    <path d="m159 348 155 10 121-17 7 26-123 26-17 4-141-20Z" fill="#9aa4a6" stroke="none" opacity=".6"/>
+    <path d="M158 352 196 256l103 11 99-11 48 97-1 9-130 25h-24l-133-22Z" fill="#467cf5"/>
+    <path d="M160 351 196 255l105 11 99-14 45 100-130 23h-23Z" fill="#8fb0ff"/>
+    <path d="m168 349 30-91 102 6 100-11 37 91-2 8-128 21-13 1-126-19Z" fill="#ffdb98" stroke-width="3.2"/>
+    <path d="M169 346 203 247q66-13 97 18 32-31 93-20l41 98q-68-7-132 26-47-26-133-23Z" fill="#fffdf4" stroke-width="3.5"/>
+    <path d="M300 265 302 369" stroke-width="3.2"/>
+    <path d="M292 265q-29-20-86-13m102 13q30-21 78-16" stroke="#e1d9c6" stroke-width="3.3"/>
+    <path d="M203 312q37-3 71 10m-77 6q44-2 76 10m44-14q40-17 81-12m-76 28q41-15 84-14" stroke="#949db3" stroke-width="3.3"/>
+    <path d="M230 273q23 0 48 12m-50 5q23-1 49 11" stroke-width="3.8"/>
+    <path d="m205 269 5 7 12-12m-22 22 5 7 12-11" stroke="#38643b" stroke-width="4.3"/>
+    <path d="M262 353q11 2 18 6l-2 40-12-13-11 8Z" fill="#ff9265" stroke-width="3"/>
+    <!-- A pencil -->
+    <g transform="translate(321 314) rotate(-36)" stroke-width="3.1">
+      <path d="m0 0 21-10h107q14 0 14 10t-14 10H21Z" fill="#ffb346"/>
+      <path d="m0 0 21-10 7 10-7 10Z" fill="#ffdfad"/>
+      <path d="M0 0 10-5v10Z" fill="#191c2b"/>
+      <path d="M30 0h81" stroke-width="2.8"/>
+      <path d="M119-10h11q12 0 12 10t-12 10h-11Z" fill="#ff7961"/>
+      <path d="M109-10h11v20h-11Z" fill="#e7ecf5"/>
+    </g>
+    <!-- Bruce's cup -->
+    <path d="M470 242c-15-18 12-24 0-44m21 44c-10-16 12-20 7-32" stroke-width="3.3"/>
+    <ellipse cx="491" cy="352" rx="63" ry="17" fill="#939ea9" opacity=".48" stroke="none"/>
+    <path d="M526 281c50-17 53 53-6 53v-15c35 2 38-36 6-24Z" fill="#ffb369"/>
+    <path d="M446 270c0 44 6 64 9 70 8 18 62 18 70-3l10-67Z" fill="#ff9758"/>
+    <ellipse cx="490.5" cy="270" rx="44.5" ry="14.5" fill="#fffdf6"/>
+    <path d="M457 278c7-11 59-11 67 0-19 8-47 9-67 0Z" fill="#704434" stroke-width="2.5"/>
+    <path d="m468 306 1 8m32-8v8m-25 8c6 5 14 5 19-1"/>
+    <path d="M457 288l3 26" stroke="#ffe1a4" stroke-width="4"/>
+    <g stroke-width="2.9">
+      <use xlink:href="#spark" x="190" y="35" fill="#ffad5f"/>
+      <use xlink:href="#spark" x="36" y="290" fill="#d4fd71"/>
+      <use xlink:href="#spark" x="523" y="169" fill="#ffb35f"/>
+      <use xlink:href="#spark" transform="translate(545 58) scale(.75)" fill="#71a4ff"/>
+    </g>
+    <path d="M531 230q37-5 17-31" stroke-width="2.8" stroke-dasharray="3 7"/>
+  </g>
+</svg>

@@ -64,4 +64,26 @@
     document.querySelector('#email').textContent.trim(), '邮箱已复制');
   enableCopy(document.querySelector('[data-share]'), document.querySelector('[data-result]'),
     location.origin + location.pathname, '链接已复制');
+
+  // Readers coming from the original blog may use Chirpy's offline cache.
+  // Offer the same refresh action without interrupting a search or a reading.
+  const refreshButton = document.querySelector('#refresh-page');
+  if (refreshButton && navigator.serviceWorker?.controller) {
+    navigator.serviceWorker.getRegistration().then(registration => {
+      if (!registration || !registration.active?.scriptURL.endsWith('/sw.min.js')) return;
+      const ready = () => { refreshButton.hidden = !registration.waiting; };
+      const followInstall = () => {
+        const worker = registration.installing;
+        if (worker) worker.addEventListener('statechange', ready);
+      };
+      registration.addEventListener('updatefound', followInstall);
+      followInstall();
+      ready();
+      refreshButton.addEventListener('click', () => {
+        if (!registration.waiting) return location.reload();
+        navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), {once: true});
+        registration.waiting.postMessage('SKIP_WAITING');
+      });
+    }).catch(() => { /* The static site remains usable without offline storage. */ });
+  }
 })();
