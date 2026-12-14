@@ -33,4 +33,18 @@
     {% endfor %}
   </div>
   {% include maker-help.html %}
+  <section id="journal" class="journal-stories" aria-labelledby="stories-heading">
+    <div class="section-head">
+      <h2 id="stories-heading">防骗旧文 <span lang="en">From the blog</span></h2>
+      <a class="text-link" href="{{ '/blog/' | relative_url }}">全部日志 {% include maker-arrow.html %}</a>
+    </div>
+    <p>2015 年，我在 Mudah 卖手卷钢琴和二手 iPad，两次遇到骗子。隔年又收到一封可疑的银行邮件。下面是我当时写的日志，里面的判断和做法可能已经过时。</p>
+    <ul class="log">
+      {% for pair in site.data.maker.journal %}
+        {% assign entry = site.posts | where: 'url', pair[0] | first %}
+        {% assign headline = pair[1] %}
+        {% include maker-entry.html entry=entry headline=headline %}
+      {% endfor %}
+    </ul>
+  </section>
 </section>

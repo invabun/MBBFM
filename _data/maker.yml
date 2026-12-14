@@ -6,6 +6,12 @@ nav:
   - { id: blog, url: /blog/, title: 博客 }
   - { id: about, url: /about/, title: 关于我 }
 
+# Personal accounts from the journal, kept separate from the current guides.
+journal:
+  /posts/2016-10-16-blog-post/: 收到一封自称来自银行的邮件
+  /posts/80/: 在 Mudah 卖 iPad，和骗子聊了几句
+  /posts/mudah/: 在 Mudah 卖琴时收到的假付款通知
+
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:

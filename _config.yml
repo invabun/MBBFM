@@ -15,7 +15,7 @@ timezone: Asia/Kuala_Lumpur
 # ↓ --------------------------
 
 title: MBBFM # the main title
-maker_asset_version: 2
+maker_asset_version: 3
 
 tagline: Bruce 的个人站 # it will display as the subtitle
 
@@ -175,7 +175,10 @@ defaults:
       path: "" # An empty string here means all files in the project
       type: posts
     values:
-      layout: post
+      layout: maker
+      panel: post
+      section: blog
+      image: /assets/maker/share-bruce.jpg
       comments: true # Enable comments in posts.
       toc: true # Display TOC column in posts.
       # DO NOT modify the following parameter unless you are confident enough
@@ -189,7 +192,7 @@ defaults:
       path: ""
       type: tabs # see `site.collections`
     values:
-      layout: page
+      layout: maker
       permalink: /:title/
 
 sass:
@@ -218,8 +221,8 @@ exclude:
 jekyll-archives:
   enabled: [categories, tags]
   layouts:
-    category: category
-    tag: tag
+    category: maker
+    tag: maker
   permalinks:
     tag: /tags/:name/
     category: /categories/:name/

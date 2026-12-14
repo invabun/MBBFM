@@ -1,0 +1,16 @@
+<section class="wrap inner">
+  <div class="page-title">
+    <div>
+      <p class="kicker" lang="en">Tags</p>
+      <h1>日志标签</h1>
+      <p>按标签翻看旧文。没有标签的日志也能在<a href="{{ '/archives/' | relative_url }}">时间线</a>里找到。</p>
+    </div>
+    <a class="text-link" href="{{ '/blog/' | relative_url }}">全部日志 {% include maker-arrow.html %}</a>
+  </div>
+  <nav class="journal-index" aria-label="全部标签">
+    {% assign tags = site.tags | sort %}
+    {% for tag in tags %}
+      <a href="{{ tag[0] | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{{ tag[0] | escape }} <small>{{ tag[1].size }} 篇</small></a>
+    {% endfor %}
+  </nav>
+</section>

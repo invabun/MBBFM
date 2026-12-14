@@ -1,0 +1,48 @@
+{% assign story = site.data.maker.journal[page.url] %}
+{% assign minutes = content | strip_html | number_of_words: 'auto' | divided_by: 180 | at_least: 1 %}
+<article class="wrap journal-post">
+  <nav class="trail" aria-label="浏览日志">
+    <a href="{{ '/blog/' | relative_url }}">← 全部日志</a>
+    <div class="actions">
+      <a href="{{ '/archives/' | relative_url }}">时间线</a>
+      <a href="{{ '/tags/' | relative_url }}">标签</a>
+      <a href="{{ '/blog/#search' | relative_url }}">搜索 {% include maker-arrow.html tilted=true %}</a>
+    </div>
+  </nav>
+  <header>
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y.%m.%d' }}</time>
+      <a href="{{ '/about/' | relative_url }}">Bruce</a>
+      <span>约 {{ minutes }} 分钟阅读</span>
+    </div>
+    <h1>{{ page.title | strip | escape }}</h1>
+    {% if page.tags.size > 0 or story %}
+      <nav aria-label="文章标签" class="post-topics">
+        {% if story %}<a href="{{ '/before-you-pay/#journal' | relative_url }}">防骗旧文</a>{% endif %}
+        {% for tag in page.tags %}
+          <a href="{{ tag | slugify | url_encode | prepend: '/tags/' | append: '/' | relative_url }}">{{ tag | escape }}</a>
+        {% endfor %}
+      </nav>
+    {% endif %}
+  </header>
+  {% if story %}
+    <aside class="journal-note">这是我在 {{ page.date | date: '%Y' }} 年写的个人经历。文中提到的说法和判断仅反映当时的看法。<a href="{{ '/before-you-pay/' | relative_url }}">查看现在的防骗提醒 {% include maker-arrow.html %}</a></aside>
+  {% endif %}
+  <div class="prose">{{ content }}</div>
+  <div class="post-end">
+    <span>本文采用 <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> 授权</span>
+    <div class="actions">
+      {% assign share_title = page.title | strip | url_encode %}
+      {% assign share_url = page.url | absolute_url | url_encode %}
+      {% for platform in site.data.share.platforms %}
+        <a href="{{ platform.link | replace: 'TITLE', share_title | replace: 'URL', share_url | escape }}" rel="noopener noreferrer" target="_blank" aria-label="分享到 {{ platform.type }}">{{ platform.type | replace: 'Twitter', 'X' }}</a>
+      {% endfor %}
+      <button type="button" data-share hidden>复制链接</button>
+      <span role="status" data-result></span>
+    </div>
+  </div>
+  <nav class="post-turn" aria-label="继续阅读">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><span>← 上一篇</span>{{ page.previous.title | strip | escape }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>下一篇 →</span>{{ page.next.title | strip | escape }}</a>{% endif %}
+  </nav>
+</article>

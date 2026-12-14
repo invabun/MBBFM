@@ -1,6 +1,6 @@
 # Maintaining mbbfm.live
 
-This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with the existing Build and Deploy workflow. Check the Pages deployment for the commit you meant to ship. The footer and the legacy sidebar use `social.email` in `_config.yml`.
+This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with the existing Build and Deploy workflow. Check the Pages deployment for the commit you meant to ship. The shared footer uses `social.email` in `_config.yml`.
 
 ## Add a public video
 
@@ -13,9 +13,11 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 ## Maintain the journal
 
 - Keep existing filenames, dates and public permalinks. Use a unique slug for every new post. Use Kuala Lumpur time for publication dates.
+- Ordinary posts inherit the Maker layout, blog section and post panel from `_config.yml`. Chapters use the chapter panel. Tags, the timeline, pagination and the error page all use the same header and footer. Add new sections through `_layouts/maker.html` and keep shared styles in `assets/maker/site.css`.
+- The `journal` map in `_data/maker.yml` lists personal accounts by existing permalink with a short link label. They appear separately below the help section on the safety page. Use this list for historical context only. Current guides and verified sources stay in `_data/warnings.yml`.
 - Standalone journal posts are separate from the YouTube workflow. The site does not poll Blogger. For an existing article, compare the original public URL and Blogger ID before importing. The bulk importer creates numbered duplicates when run over an existing archive. For a continuing series, use the two June 2026 chapters as an example and retain the original paragraph order.
 - Blogger reused slugs. `_plugins/imported_routes.rb` keeps the previous public article at each affected URL and gives the other entries a dated URL. Do not change the ownership map when adding new articles.
-- `_plugins/imported_markup.rb` repairs legacy markup as pages are built. It retains the original files, avoids local file references, replaces obsolete Flash players and upgrades insecure asset URLs. Check external links separately. A secure URL does not establish that a third-party site still hosts an old resource.
+- `_plugins/imported_markup.rb` repairs legacy markup at build time. It removes pasted styles, preserves emphasis, replaces obsolete Flash players and upgrades insecure asset URLs. It resolves Blogger article links by month and slug after the public routes are assigned. Check ambiguous links against their original titles before adding exceptions. Check external links separately. A secure URL does not establish that a third-party site still hosts an old resource.
 
 ## Verify and deploy
 

@@ -38,6 +38,35 @@ links = nav.fetch("blog").css("ul.log a").map { |a| a["href"] }
 posts = root.glob("posts/*/index.html").map { |p| "/" + p.dirname.relative_path_from(root).to_s + "/" }
 abort "Missing or duplicated journal permalinks" unless links.sort == posts.sort && links == links.uniq
 abort "Missing articles from the Blogger archive" if links.length < 339
+timeline = page.call("/archives/").css("ul.log a").map { |a| a["href"] }
+abort "Timeline differs from the journal" unless timeline == links
+tags = page.call("/tags/").css(".journal-index a").map { |a| URI::DEFAULT_PARSER.unescape(a["href"]) }
+groups = root.glob("tags/*/index.html").map { |p| "/" + p.dirname.relative_path_from(root).to_s + "/" }
+abort "Missing or duplicated tag pages" unless tags.sort == groups.sort && tags == tags.uniq
+stories = maker.fetch("journal").keys
+promoted = nav.fetch("safety").css("#journal .log a").map { |a| a["href"] }
+abort "Journal references do not match the safety page" unless promoted == stories && (stories - posts).empty?
+
+# Cover generated archive pages, pagination and 404, as well as hand-written tabs.
+pages = root.glob("**/*.html")
+pages.each do |path|
+  doc = Nokogiri::HTML5.parse(path.read(encoding: "UTF-8"), max_tree_depth: 700)
+  url = "/" + path.relative_path_from(root).to_s.delete_suffix("index.html")
+  abort "Missing shared navigation on #{url}" unless doc.css(".site-top nav a").map { |a| a["href"] } == maker["nav"].map { |i| i["url"] }
+  abort "Inconsistent layout on #{url}" unless doc.at_css("link[href^='/assets/maker/site.css?']") &&
+    doc.at_css("#contact #email") && doc.css("main h1").one? && !doc.at_css("#sidebar")
+  if groups.include?(url)
+    members = doc.css("ul.log a").map { |a| a["href"] }
+    abort "Invalid group on #{url}" if members.empty? || !(members - posts).empty?
+  end
+  next unless posts.include?(url)
+  next if doc.at_css(".chapter-body")
+
+  abort "Missing journal layout on #{url}" unless doc.at_css(".journal-post .prose") && doc.at_css(".post-meta time")
+  abort "Blogger styles on #{url}" if doc.at_css(".prose [style], .prose style")
+  abort "Historical notice mismatch on #{url}" unless !!doc.at_css(".journal-note") == stories.include?(url)
+end
+puts "Checked shared layout on #{pages.size} pages, #{groups.size} tag groups and #{stories.size} journal links."
 topics = maker.fetch("topics").flat_map { |group| group.fetch("keys") }
 abort "Video topic mismatch" unless (topics - (ids - archived)).empty? && topics.uniq == topics
 maker.fetch("picks").each do |pick|

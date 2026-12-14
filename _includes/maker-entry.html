@@ -1,9 +1,10 @@
 {% assign note = include.entry %}
-<li{% if include.search %} data-item data-keywords="{{ note.date | date: '%Y-%m-%d' }} {{ note.tags | join: ' ' | escape }}"{% endif %}>
+{% assign story = site.data.maker.journal[note.url] %}
+<li{% if include.search %} data-item data-keywords="{{ note.date | date: '%Y-%m-%d' }} {{ note.tags | join: ' ' | escape }}{% if story %} 防骗 诈骗 骗子 骗局 {{ story | escape }}{% endif %}"{% endif %}>
   <a href="{{ note.url | relative_url }}">
     <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: '%Y.%m.%d' }}</time>
-    <span>{{ note.title | strip | escape }}</span>
-    {% if note.tags.size > 0 %}<small>{{ note.tags | first | escape }}</small>{% endif %}
+    <span>{{ include.headline | default: note.title | strip | escape }}</span>
+    {% if story %}<small>防骗旧文</small>{% elsif note.tags.size > 0 %}<small>{{ note.tags | first | escape }}</small>{% endif %}
     {% include maker-arrow.html tilted=true %}
   </a>
 </li>

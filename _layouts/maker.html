@@ -17,7 +17,7 @@
   <body>
     <a class="skip" href="#main">跳到正文</a>
     {% assign current = page.section | default: page.panel %}
-    {% if paginator.page > 1 %}{% assign current = 'blog' %}{% endif %}
+    {% if paginator.page > 1 or page.type == 'tag' or page.type == 'category' %}{% assign current = 'blog' %}{% endif %}
     <header class="wrap site-top">
       <a class="brand" href="{{ '/' | relative_url }}" aria-label="MBBFM 首页">
         <img src="{{ '/assets/maker/mark.svg' | relative_url }}" width="42" height="42" alt="">
@@ -25,7 +25,7 @@
       </a>
       <nav aria-label="主导航">
         {% for item in site.data.maker.nav %}
-          <a href="{{ item.url | relative_url }}"{% if current == item.id %} aria-current="{% if page.section %}true{% else %}page{% endif %}"{% endif %}>{{ item.title }}</a>
+          <a href="{{ item.url | relative_url }}"{% if current == item.id %} aria-current="{% if page.url == item.url %}page{% else %}true{% endif %}"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
       <a class="contact-link" href="#contact">商务合作 {% include maker-arrow.html tilted=true %}</a>
@@ -33,6 +33,8 @@
     <main id="main">
       {% if paginator.page > 1 %}
         {% include maker-pages.html %}
+      {% elsif page.type == 'tag' or page.type == 'category' %}
+        {% include maker-group.html %}
       {% elsif page.panel %}
         {% capture section_file %}maker-{{ page.panel }}.html{% endcapture %}
         {% include {{ section_file }} %}

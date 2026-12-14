@@ -1,0 +1,26 @@
+{% assign years = site.posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+<section class="wrap inner">
+  <div class="page-title">
+    <div>
+      <p class="kicker" lang="en">Archive</p>
+      <h1>日志时间线</h1>
+      <p>从 {{ years.last.name }} 年到 {{ years.first.name }} 年，共 {{ site.posts | size }} 篇日志。</p>
+    </div>
+    <div class="actions">
+      <a class="text-link" href="{{ '/blog/' | relative_url }}">全部日志 {% include maker-arrow.html %}</a>
+      <a class="text-link" href="{{ '/tags/' | relative_url }}">标签 {% include maker-arrow.html %}</a>
+    </div>
+  </div>
+  <nav class="journal-index years" aria-label="跳到年份">
+    {% for year in years %}<a href="#year-{{ year.name }}">{{ year.name }} <small>{{ year.size }} 篇</small></a>{% endfor %}
+  </nav>
+  {% for year in years %}
+    <section class="journal-year" id="year-{{ year.name }}">
+      <div class="section-head">
+        <h2>{{ year.name }} <span>{{ year.size }} 篇</span></h2>
+        <a class="text-link" href="#main">选择年份 ↑</a>
+      </div>
+      <ul class="log">{% for entry in year.items %}{% include maker-entry.html entry=entry %}{% endfor %}</ul>
+    </section>
+  {% endfor %}
+</section>

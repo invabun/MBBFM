@@ -2,16 +2,67 @@
 
 require "nokogiri"
 
+# The importer kept Blogger's year, month and slug in each filename. Resolve
+# links only after imported_routes has assigned the public URLs for collisions.
+last_import = "2025-04-02"
+blogger_links = {}
+Jekyll::Hooks.register :site, :pre_render do |site|
+  blogger_links.clear
+  site.posts.docs.group_by do |post|
+    File.basename(post.path, ".md").sub(/\A(\d{4})-(\d{2})-\d{2}-/, '/\1/\2/') + ".html"
+  end.each do |path, posts|
+    next unless posts.one? && posts.first.date.strftime("%F") <= last_import
+
+    blogger_links[path] = posts.first.url
+  end
+  site.tags.each_key do |tag|
+    blogger_links["/search/label/#{tag}"] = "/tags/#{Jekyll::Utils.slugify(tag)}/"
+  end
+  # Two posts reused November's slug. The October link names the Nov 1
+  # article explicitly. Chapter 1 links to Chapter 2 under both July aliases.
+  blogger_links["/2013/11/blog-post.html"] = "/posts/2013-11-01-blog-post/"
+  blogger_links["/2014/07/blog-post_4160.html"] = "/posts/2014-07-20-blog-post_20/"
+end
+
 # Fix the markup emitted by the Blogger import at render time. Leave the source
 # archives, excerpts and author-supplied image descriptions under version control.
 Jekyll::Hooks.register :posts, :post_convert do |post|
-  next if post.date.strftime("%F") > "2025-04-02" || !post.content.include?("<")
+  next if post.date.strftime("%F") > last_import || !post.content.include?("<")
 
   doc = Nokogiri::HTML5.fragment(post.content, max_tree_depth: 600)
+  # Keep the words, emphasis and anchors. Pasted fonts, hard-coded colours,
+  # fixed columns and Blogger badge styles must not override the reading theme.
+  doc.css("style").remove
+  doc.css("h1").each { |heading| heading.name = "h2" }
+  doc.css("[style], [align], [bgcolor], [border], [cellpadding], [cellspacing], [width], [height]").each do |node|
+    style = node["style"].to_s
+    node.add_class("emphasis") if style.match?(/font-weight:\s*(bold|[7-9]00)\b/i)
+    node.add_class("italic") if style.match?(/font-style:\s*italic/i)
+    node.add_class("underline") if style.match?(/text-decoration:\s*underline/i)
+    %w[style align bgcolor border cellpadding cellspacing].each { |key| node.remove_attribute(key) }
+    next if %w[img iframe].include?(node.name)
+
+    %w[width height].each { |key| node.remove_attribute(key) }
+  end
+  doc.css("span").reverse_each do |span|
+    span.replace(span.children) if span.attributes.empty?
+  end
+  doc.css("a[href]").each do |link|
+    path = link["href"][%r{\Ahttps?://ahbundance\.blogspot\.com(/[^?#]+)\z}, 1]
+    next unless path
+
+    local = blogger_links[Jekyll::URL.unescape_path(path)]
+    next unless local
+
+    link["href"] = post.site.config["baseurl"].to_s + local
+    link.remove_attribute("target")
+  end
   doc.css("a[name='more']:not([href])").each_with_index do |mark, i|
     mark.name = "span"
     mark.remove_attribute("name")
     mark["id"] = i.zero? ? "more" : "more-#{i}"
+    # Retain the fragment target without the empty lines around Blogger's cut.
+    mark.next_sibling.remove while mark.next_sibling&.name == "br"
   end
 
   # Windows-only image references were never accessible to readers. Recover
@@ -27,6 +78,8 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
       image.replace(Nokogiri::XML::Text.new(label, doc.document))
       next
     end
+    image["loading"] ||= "lazy"
+    image["decoding"] ||= "async"
     next unless image["alt"].nil?
 
     label = image["title"].to_s.strip
@@ -59,14 +112,19 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
 
   # Browsers can block mixed content on the HTTPS site. Only convert schemes
   # on real resource attributes, never URLs in quoted text or code examples.
-  doc.css("[href], [src], [data], param[value], [background], [poster], [style], [data-src], [data-href], [data-thumbnail-src]").each do |node|
+  doc.css("[href], [src], [data], param[value], [background], [poster], [data-src], [data-href], [data-thumbnail-src]").each do |node|
     %w[href src data value background poster data-src data-href data-thumbnail-src].each do |key|
       value = node[key]
       next unless value && value.match?(%r{\A(?:http:)?//}i)
 
       node[key] = value.sub(%r{\A(?:http:)?//}i, "https://").gsub(" ", "%20")
     end
-    node["style"] = node["style"].gsub(%r{(url\(\s*["']?)(?:http:)?//}i, '\1https://') if node["style"]
+  end
+  # Some imported entries have no paragraph break. Avoid embedding the whole
+  # post or inline script source three more times in the page metadata.
+  if post.data["description"].to_s.empty?
+    preview = doc.xpath(".//text()[not(ancestor::script)]").map(&:text).join.gsub(/[[:space:]]+/, " ").strip
+    post.data["description"] = preview.length > 140 ? "#{preview[0, 139]}…" : preview unless preview.empty?
   end
   post.content = doc.to_html
 end
