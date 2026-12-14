@@ -3,6 +3,7 @@
 Run with Python 3.9+. Only published feed entries for the channel below are
 eligible. Review the diff before publishing. No API key or account is needed.
 """
+import argparse
 from datetime import datetime, timedelta, timezone
 import json
 from pathlib import Path
@@ -67,12 +68,24 @@ def merge(existing, fresh):
     return "".join(merged + list(old.values()))
 
 
+def select_public(fresh, requested):
+    if requested is None:
+        return fresh
+    if not VIDEO_ID.fullmatch(requested) or requested not in fresh:
+        raise ValueError("The selected video is not listed in MBBFM's current public feed. No change made.")
+    return {requested: fresh[requested]}
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--video-id", help="Require this exact public video and update this entry only.")
+    options = parser.parse_args()
     request = urllib.request.Request(FEED_URL, headers={"User-Agent": "Mozilla/5.0 MBBFM/1.0"})
     with urllib.request.urlopen(request, timeout=25) as response:
         fresh = rows(response.read())
+    selected = select_public(fresh, options.video_id)
     before = OUT.read_text("utf-8")
-    after = merge(before, fresh)
+    after = merge(before, selected)
     if before != after:
         temp = OUT.with_suffix(".yml.tmp")
         temp.write_bytes(after.encode("utf-8"))

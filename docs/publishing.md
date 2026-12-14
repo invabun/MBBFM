@@ -4,8 +4,8 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 
 ## Add a public video
 
-1. Check that the video appears on [Bruce's public channel](https://www.youtube.com/@MBBFM). Keep private, unlisted and unpublished work out of the site and its Git history.
-2. Run `python tools/fetch_youtube.py` with Python 3.9 or later. The public feed has a limited window. The command merges by video ID and keeps the older archive. Review the diff in `_data/youtube.yml`. Remove withdrawn entries manually. Views are snapshots and are not displayed as live statistics.
+1. Bruce chooses the topic and publishes the video on YouTube himself. Prepare the website entry locally until it appears on [Bruce's public channel](https://www.youtube.com/@MBBFM). Keep private, unlisted and unpublished work out of the site and its Git history.
+2. Run `python tools/fetch_youtube.py --video-id VIDEO_ID` with the exact ID and Python 3.9 or later. The command checks the channel and stops without writing if it cannot find that ID in the public feed. The feed has a limited window. For older public videos, verify the listing directly on the channel. Omit the option only for a full refresh of recent public uploads. Review the diff in `_data/youtube.yml`. Remove withdrawn entries manually. Views are snapshots and are not displayed as live statistics.
 3. In `_data/maker.yml`, give each new public ID a topic or put it in `archive_only` to keep it out of the personal site's video selection. Older production work stays in the feed history. The optional homepage picks have their own artwork and short headline. Each pick must be in the visible selection.
 4. To add a guide, check the official sources and the event, jurisdiction and date. Add a bilingual entry to `_data/warnings.yml` and a matching `before-you-pay/<slug>/index.html`. The slug, case ID and pick's guide key must agree. Keep the direct answer, practical steps, scenario disclaimer and links readable without JavaScript.
 5. Reuse a suitable share image or create a 1200 × 630 image and set `image` in the page front matter. The illustrations are local SVGs under `assets/maker/`. The optional `node tools/share_cards.cjs` command regenerates the committed previews with `@napi-rs/canvas` and a Simplified Chinese font. The production build needs neither Node nor a system font.
@@ -13,6 +13,7 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 ## Maintain the journal
 
 - Keep existing filenames, dates and public permalinks. Use a unique slug for every new post. Use Kuala Lumpur time for publication dates.
+- Standalone journal posts are separate from the YouTube workflow. The site does not poll Blogger. For an existing article, compare the original public URL and Blogger ID before importing. The bulk importer creates numbered duplicates when run over an existing archive. For a continuing series, use the two June 2026 chapters as an example and retain the original paragraph order.
 - Blogger reused slugs. `_plugins/imported_routes.rb` keeps the previous public article at each affected URL and gives the other entries a dated URL. Do not change the ownership map when adding new articles.
 - `_plugins/imported_markup.rb` repairs legacy markup as pages are built. It retains the original files, avoids local file references, replaces obsolete Flash players and upgrades insecure asset URLs. Check external links separately. A secure URL does not establish that a third-party site still hosts an old resource.
 

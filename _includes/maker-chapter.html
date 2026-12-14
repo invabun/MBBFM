@@ -1,0 +1,27 @@
+{% assign chapters = site.posts | where: 'series', page.series | sort: 'chapter' %}
+<article class="wrap book">
+  <header>
+    <div class="trail">
+      <a href="{{ '/blog/' | relative_url }}">← 全部日志</a>
+      <a href="{{ page.original_url | escape }}" rel="noopener noreferrer">Blogger 原文 {% include maker-arrow.html tilted=true %}</a>
+    </div>
+    <div class="book-data">
+      <span>Bruce <span aria-hidden="true">·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y 年 %m 月 %d 日' }}</time></span>
+      <nav class="chapters" aria-label="{{ page.series | escape }}章节">
+        {% for part in chapters %}
+          <a href="{{ part.url | relative_url }}" aria-label="{{ part.chapter_name | escape }}"{% if part.url == page.url %} aria-current="page"{% endif %}>第 {{ part.chapter }} 章</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  {% unless content contains 'class="chapter-book"' %}<p class="chapter-book">{{ page.series | escape }}</p>{% endunless %}
+  <div class="chapter-body">{{ content }}</div>
+  <nav class="turn-page" aria-label="继续阅读">
+    {% for part in chapters %}
+      {% if part.url != page.url %}
+        <a href="{{ part.url | relative_url }}">{% if part.chapter < page.chapter %}← {% endif %}{{ part.chapter_name | escape }}{% if part.chapter > page.chapter %} {% include maker-arrow.html %}{% endif %}</a>
+      {% endif %}
+    {% endfor %}
+    <a href="#main">回到开头 ↑</a>
+  </nav>
+</article>

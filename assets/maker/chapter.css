@@ -1,0 +1,26 @@
+.book { max-width: 760px; padding: 32px 0 80px; }
+.book .trail { font-size: 15px; color: var(--ink-soft); }
+.book .trail svg { width: 1em; }
+.book-data, .chapters, .turn-page { display: flex; align-items: center; gap: 9px; }
+.book-data, .turn-page { justify-content: space-between; padding-block: 20px; border-block: 1px solid var(--hair); font-size: 15px; color: var(--ink-soft); }
+.book-data time { font-family: var(--sans); font-size: inherit; }
+.chapters a, .turn-page a { text-decoration: none; font-weight: 700; }
+.chapters a { padding: 5px 14px; border: 1px solid var(--hair); border-radius: 20px; }
+.chapters [aria-current] { background: var(--ink); color: var(--lime); border-color: var(--ink); }
+.chapter-book { color: var(--blue); font-weight: 700; letter-spacing: .18em; margin: 48px 0 5px; font-size: 17px; }
+.chapter-body h1 { font-size: clamp(29px, 4.2vw, 46px); letter-spacing: -.04em; margin-bottom: 34px; }
+.chapter-body p:not(.chapter-book) { margin-block: 0 1.05em; font-size: clamp(17px, 1.62vw, 20px); line-height: 1.95; color: #242734; overflow-wrap: anywhere; text-wrap: pretty; }
+.chapter-body h1 + p:not(.chapter-book) { text-wrap: balance; }
+.turn-page { margin-top: 48px; font-size: 17px; color: var(--ink); flex-wrap: wrap; }
+.turn-page a { padding: 5px 0; }
+.turn-page a:last-child { font-size: 14px; color: var(--sub); }
+@media (max-width: 540px) {
+  .book { padding: 23px 0 55px; }
+  .book .trail { margin-bottom: 24px; }
+  .book-data { font-size: 13px; gap: 14px 6px; flex-wrap: wrap; padding-block: 15px; }
+  .chapters { gap: 5px; }
+  .chapters a { padding: 6px 10px; }
+  .chapter-book { margin-top: 30px; font-size: 15px; }
+  .chapter-body h1 { margin-bottom: 26px; }
+  .turn-page { margin-top: 30px; }
+}
