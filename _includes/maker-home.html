@@ -1,0 +1,45 @@
+<section class="wrap hero" aria-labelledby="greeting">
+  <div class="intro">
+    <p class="location" lang="en">
+      <svg width="17" height="19" viewBox="0 0 18 21" aria-hidden="true"><path d="M9 20C7 17 1.5 13.7 1.5 8.5a7.5 7.5 0 1 1 15 0C16.5 13.7 11 17 9 20Z" stroke="currentColor" fill="#d4fd71" stroke-width="1.8"/><circle cx="9" cy="8.5" r="2.7" fill="currentColor"/></svg>
+      Made by Bruce from Malaysia
+    </p>
+    <h1 id="greeting">你好，我是 <span>Bruce</span></h1>
+    <p class="lead">我在马来西亚玩 3D 打印、修东西、拍视频。<br>最近在做一百个防骗提醒，希望你准备转账时，刚好能看到有用的那一条。</p>
+    <div class="actions">
+      <a class="button primary" href="{{ '/youtube/' | relative_url }}">{% include maker-play.html %} 看我的视频</a>
+      <a class="button secondary" href="{{ '/before-you-pay/' | relative_url }}">转账前查一查 {% include maker-arrow.html %}</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img width="590" height="418" fetchpriority="high" src="{{ '/assets/maker/printer.svg' | relative_url }}" alt="一台蓝色的 3D 打印机正用绿色线材打印字母 M，旁边有一杯咖啡。">
+  </div>
+</section>
+
+<section class="wrap block" aria-labelledby="videos-heading">
+  <div class="section-head">
+    <h2 id="videos-heading">精选视频 <span lang="en">Selected videos</span></h2>
+    <a class="text-link" href="{{ '/youtube/' | relative_url }}">全部视频 {% include maker-arrow.html %}</a>
+  </div>
+  <div class="cards">
+    {% for pick in site.data.maker.picks %}
+      {% assign selected = site.data.youtube | where: 'id', pick.id | first %}
+      {% if selected %}{% include maker-card.html clip=selected pick=pick %}{% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap block home-log" aria-labelledby="notes">
+  <div class="section-head">
+    <h2 id="notes">最近写过 <span lang="en">From the blog</span></h2>
+    <a class="text-link" href="{{ '/blog/' | relative_url }}">全部 {{ site.posts | size }} 篇 {% include maker-arrow.html %}</a>
+  </div>
+  <ul class="log">
+    {% for entry in site.posts limit: 4 %}{% include maker-entry.html entry=entry %}{% endfor %}
+  </ul>
+</section>
+<aside class="wrap home-author">
+  <img src="{{ site.avatar | relative_url }}" width="68" height="68" alt="Bruce" loading="lazy">
+  <div><p>从 2009 年的第一篇日志，到现在的 YouTube 频道。</p><p>無論你是第幾個腳印，感謝你的時間。</p></div>
+  <a class="text-link" href="{{ '/about/' | relative_url }}">关于我 {% include maker-arrow.html %}</a>
+</aside>

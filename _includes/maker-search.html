@@ -1,0 +1,19 @@
+<div class="tools" data-controls hidden>
+  <div class="field">
+    <svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+    <input type="search" placeholder="{{ include.hint }}" aria-label="{{ include.hint }}" autocomplete="off" spellcheck="false">
+  </div>
+  {% if include.topics %}
+    <div class="filters" role="group" aria-label="按主题筛选">
+      <button type="button" aria-pressed="true" data-filter="">全部</button>
+      {% for group in site.data.maker.topics %}
+        <button type="button" aria-pressed="false" data-filter="{{ group.title | escape }}">{{ group.title }}</button>
+      {% endfor %}
+    </div>
+  {% endif %}
+  <span role="status" aria-live="polite" data-status></span>
+</div>
+<div class="no-matches" hidden data-empty>
+  <p>没有找到符合条件的{{ include.kind }}，试试更短的关键词。</p>
+  <button type="button" class="button secondary" data-reset>显示全部</button>
+</div>

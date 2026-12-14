@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="270" viewBox="0 0 480 270">
+  <title>A school lunch order</title>
+  <defs>
+    <g id="window" stroke-width="3">
+      <rect width="24" height="37" rx="2" fill="#91c6ff"/>
+      <path d="M12 0v37M0 14h24"/>
+    </g>
+    <path id="leaf" d="M-13 1Q0-13 13 0-1 11-13 1Z" fill="#9ad04c"/>
+    <path id="cloud" d="M0 0a12 12 0 0 1 12-12c5-24 38-26 45-3 19-4 25 15 14 15Z" fill="#fff0cd"/>
+  </defs>
+  <path d="M0 0h480v270H0Z" fill="#ffbd81"/>
+  <circle cx="174" cy="130" r="116" fill="#ffdb92"/>
+  <use xlink:href="#cloud" x="12" y="73"/>
+  <use xlink:href="#cloud" x="353" y="67"/>
+  <use xlink:href="#cloud" transform="translate(268 44) scale(.64)"/>
+  <g fill="none" stroke="#191c2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-4 190c-1-31 17-54 45-47 12-40 54-28 58 2 22 0 29 32 30 46" fill="#85b565"/>
+    <path d="M-5 192h490v84H-5" fill="#ff9a65"/>
+    <path d="M63 108h250v85H63Z" fill="#ffe9bc"/>
+    <path d="m49 113 19-32h224l31 32Z" fill="#4073db"/>
+    <path d="M177 58V19"/>
+    <path d="M177 20c20-11 24 13 47 2l-4 22c-18 9-24-13-43-3Z" fill="#ff7057"/>
+    <path d="M130 96 177 58l48 38v97h-95Z" fill="#fff8e7"/>
+    <path d="m115 101 62-51 62 51-9 10-53-43-54 43Z" fill="#4a80fa"/>
+    <circle cx="177" cy="105" r="18" fill="#faf9f3"/>
+    <path d="M177 95v11l8 4" stroke-width="3.2"/>
+    <path d="M153 194v-47h48v47" fill="#ffb245"/>
+    <path d="M177 147v47m-8-24v5m16-5v5"/>
+    <use xlink:href="#window" x="84" y="132"/><use xlink:href="#window" x="244" y="132"/>
+    <path d="M141 147v-12h72v12Z" fill="#5b91ee"/>
+    <ellipse cx="311" cy="236" rx="139" ry="15" fill="#d87452" stroke="none"/>
+    <g transform="translate(357 104) rotate(10)">
+      <path d="M31 26 43-20l30-15" stroke-width="11"/><path d="M31 26 43-20l30-15" stroke="#faf9f3" stroke-width="4"/>
+      <path d="m9 28 14-27h41l14 27v88H9Z" fill="#fff9eb"/>
+      <path d="M9 28h48v88H9Z" fill="#ffdc52"/><path d="M57 28 64 1l14 27v88H57Z" fill="#f4964b"/>
+      <path d="m23 1-14 27h48l7-27Z" fill="#fff8e9"/>
+      <circle cx="34" cy="70" r="16" fill="#ff8247" stroke-width="3"/>
+      <use xlink:href="#leaf" transform="translate(37 51) rotate(-29) scale(.8)" stroke-width="3"/>
+    </g>
+    <g transform="translate(183 150) rotate(5)">
+      <path d="M11 15 161 2q18 0 21 13l12 31-9 28q-2 8-17 10L32 98Q19 99 15 90L-6 54Z" fill="#4965b6"/>
+      <path d="M22 0 152-10Q166-12 175-1l21 36q10 17-11 21L25 72Q8 73 3 62L-9 36Q-13 26 0 13Z" fill="#e1eeff"/>
+      <path d="M21 14 149 2q10-1 14 6l17 34L21 57 7 27Z" fill="#85ade6" stroke-width="3"/>
+      <path d="M27 51q-17-5-10-19 0-11 12-12 7-11 19-6 9-9 20-1 14-2 19 14 16 11 4 20Z" fill="#fffef7" stroke-width="3"/>
+      <path d="M35 32h3m10 8h2m11-13h4m7 9h2" stroke-width="2.6"/>
+      <path d="M91 15 106 50" stroke-width="3"/>
+      <path d="M109 37q-11-7-2-14-3-15 10-15 14-9 17 6 15 0 9 14 9 10-6 13Z" fill="#91c54a" stroke-width="3"/>
+      <circle cx="144" cy="29" r="14" fill="#ff7e48" stroke-width="3"/>
+      <path d="m141 17 4 7 5-6m-5 5-7-1" stroke-width="3"/>
+    </g>
+    <path d="m321 100-10-16m22 12 3-18m10 25 15-12M78 216h50m-22 12h41" stroke-width="3.7"/>
+  </g>
+</svg>

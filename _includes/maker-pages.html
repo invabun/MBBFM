@@ -1,0 +1,17 @@
+<section class="wrap inner">
+  <div class="page-title">
+    <div><p class="kicker">第 {{ paginator.page }} 页，共 {{ paginator.total_pages }} 页</p><h1>博客</h1></div>
+    <a class="text-link" href="{{ '/blog/' | relative_url }}">查看和搜索全部日志 {% include maker-arrow.html %}</a>
+  </div>
+  <ul class="log">{% for entry in paginator.posts %}{% include maker-entry.html entry=entry %}{% endfor %}</ul>
+  <div class="actions">
+    {% if paginator.previous_page %}
+      {% assign prev = paginator.previous_page_path %}
+      {% if paginator.previous_page == 1 %}{% assign prev = '/blog/' %}{% endif %}
+      <a class="button secondary" href="{{ prev | relative_url }}">上一页</a>
+    {% endif %}
+    {% if paginator.next_page %}
+      <a class="button secondary" href="{{ paginator.next_page_path | relative_url }}">下一页</a>
+    {% endif %}
+  </div>
+</section>

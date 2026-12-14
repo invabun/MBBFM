@@ -1,0 +1,36 @@
+<section class="wrap inner">
+  <div class="page-title">
+    <div><p class="kicker" lang="en">Before you pay</p>
+      <h1>转账前，等一下</h1>
+      <p>选一个你遇到的情境，先查清楚再付款。</p>
+    </div>
+    <a class="button secondary" href="#help">已经转账了？ {% include maker-arrow.html %}</a>
+  </div>
+  <nav class="quick" aria-label="按情境直接查看核实步骤">
+    {% for pair in site.data.warnings %}
+      {% assign item = pair[1] %}
+      {% assign published = site.data.youtube | where: 'id', item.video | first %}
+      {% if published %}
+        <a href="{{ pair[0] | prepend: '/before-you-pay/' | append: '/' | relative_url }}">{{ item.topic }} {% include maker-arrow.html %}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+  <div class="safety-list">
+    {% for pair in site.data.warnings %}
+      {% assign item = pair[1] %}
+      {% assign published = site.data.youtube | where: 'id', item.video | first %}
+      {% if published %}
+        <a class="safety-summary" href="{{ pair[0] | prepend: '/before-you-pay/' | append: '/' | relative_url }}">
+          <img width="480" height="270" src="{{ item.cover | prepend: '/assets/maker/' | append: '.svg' | relative_url }}" alt="">
+          <div>
+            <div class="kicker">{{ item.number }}　{{ item.topic }}</div>
+            <h2>{{ item.title }}</h2>
+            <p>{{ item.answer }}</p>
+            <span class="text-link">查看步骤 <span lang="en">/ Read in English</span> {% include maker-arrow.html %}</span>
+          </div>
+        </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% include maker-help.html %}
+</section>

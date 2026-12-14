@@ -1,0 +1,9 @@
+{% assign note = include.entry %}
+<li{% if include.search %} data-item data-keywords="{{ note.date | date: '%Y-%m-%d' }} {{ note.tags | join: ' ' | escape }}"{% endif %}>
+  <a href="{{ note.url | relative_url }}">
+    <time datetime="{{ note.date | date: '%Y-%m-%d' }}">{{ note.date | date: '%Y.%m.%d' }}</time>
+    <span>{{ note.title | strip | escape }}</span>
+    {% if note.tags.size > 0 %}<small>{{ note.tags | first | escape }}</small>{% endif %}
+    {% include maker-arrow.html tilted=true %}
+  </a>
+</li>

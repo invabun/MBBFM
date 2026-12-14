@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="270" viewBox="0 0 480 270">
+  <title>A photograph on the edge of a black hole</title>
+  <defs>
+    <radialGradient id="sky" cx=".61" cy=".5" r=".79"><stop stop-color="#583e9f"/><stop offset=".62" stop-color="#2d2761"/><stop offset="1" stop-color="#161c37"/></radialGradient>
+    <radialGradient id="halo"><stop offset=".58" stop-color="#ff8945"/><stop offset=".72" stop-color="#ff9161" stop-opacity=".53"/><stop offset="1" stop-color="#b0628c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ring"><stop stop-color="#f57069"/><stop offset=".37" stop-color="#ffdf84"/><stop offset=".76" stop-color="#fff7b1"/><stop offset="1" stop-color="#ff9f4a"/></linearGradient>
+    <pattern id="points" width="91" height="71" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="14" r="1.6" fill="#fff"/>
+      <circle cx="71" cy="44" r="1" fill="#c2d5ff"/>
+      <circle cx="49" cy="28" r="1.1" fill="#d9bcff"/>
+      <circle cx="29" cy="64" r="1.25" fill="#ffd173"/>
+      <circle cx="64" cy="7" r=".8" fill="#c2d5ff"/>
+    </pattern>
+    <path id="twinkle" d="M0-15Q1-1 13 0 1 1 0 15-2 1-14 0-2-1 0-15Z"/>
+  </defs>
+  <path d="M0 0h480v270H0Z" fill="url(#sky)"/>
+  <path d="M0 0h480v270H0Z" fill="url(#points)"/>
+  <g fill="#f9eac2">
+    <use xlink:href="#twinkle" x="200" y="43"/><use xlink:href="#twinkle" x="421" y="187"/>
+    <use xlink:href="#twinkle" x="102" y="187"/><use xlink:href="#twinkle" x="373" y="34"/>
+  </g>
+  <g transform="translate(300 133) rotate(-19)" fill="none" stroke-linecap="round">
+    <circle r="135" fill="url(#halo)"/>
+    <ellipse rx="164" ry="41" stroke="#eb7a64" stroke-width="3"/>
+    <ellipse rx="156" ry="35" stroke="#ff8d52" stroke-width="6"/>
+    <ellipse rx="141" ry="28" stroke="#ffb969" stroke-width="6"/>
+    <ellipse rx="130" ry="22" stroke="#ffe18c" stroke-width="8"/>
+    <path d="M-184 0C-150-49 143-63 177-7" stroke="#e384af" stroke-width="1.8"/>
+    <circle r="82" stroke="#ff8c53" stroke-width="6" stroke-dasharray="100 44 151 18 65 20 75 10"/>
+    <circle r="89" stroke="#ffb45a" stroke-width="1.7" stroke-dasharray="124 9 10 48 112 100 78 90"/>
+    <circle r="70" fill="#0a0e20" stroke="url(#ring)" stroke-width="11"/>
+    <circle r="62" stroke="#ff9269" stroke-width="2.8"/>
+    <path d="M-153 4C-111-24-111-68-16-72 92-77 80-9 142 5" stroke="#ffcc79" stroke-width="4"/>
+    <path d="M-158 3C-113 43 114 50 160 2M-134 3C-110 28 100 42 144 2" stroke="url(#ring)" stroke-width="8"/>
+    <path d="M-119 4C-100 24 102 28 132 3" stroke="#fff8db" stroke-width="6"/>
+    <path d="M-161 4C-125 51 131 63 167-3" stroke="#ff8448" stroke-width="4"/>
+    <path d="M-125 38q74 25 147 17m30-2q46-2 81-18" stroke="#ed967c" stroke-width="2"/>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round" stroke="#191c2b" stroke-width="4" fill="none" transform="translate(77 44) rotate(18)">
+    <path d="M-11 56h-20m24 14-13 7m5-47-16-5" stroke="#b8baff" stroke-width="3"/>
+    <rect x="5" y="4" width="108" height="119" rx="5" fill="#191c2b"/>
+    <rect width="108" height="119" rx="5" fill="#fffbe9"/>
+    <path d="M12 13h84v79H12Z" fill="#89c6fe" stroke-width="3"/>
+    <circle cx="73" cy="36" r="13" fill="#ffbb56" stroke-width="3"/>
+    <path d="m12 73 29-33 40 51H12Z" fill="#98bf6b" stroke-width="3"/>
+    <path d="m48 92 30-35 18 18v17Z" fill="#d4fd71" stroke-width="3"/>
+    <path d="M40 106h30" stroke="#c0bfae" stroke-width="3"/>
+  </g>
+  <path d="M101 204c80 27 112-5 78-18-23-9-45 17 29 14" stroke="#ede5ff" fill="none" stroke-width="2.5" stroke-dasharray="4 8" stroke-linecap="round"/>
+</svg>

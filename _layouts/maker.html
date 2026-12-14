@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#faf9f3">
+    {% seo %}
+    <link rel="icon" type="image/svg+xml" href="{{ '/assets/maker/mark.svg' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/assets/maker/touch.png' | relative_url }}">
+    <link rel="alternate" type="application/atom+xml" title="MBBFM 博客" href="{{ '/feed.xml' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/maker/site.css' | relative_url }}">
+    <script defer src="{{ '/assets/maker/site.js' | relative_url }}"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    {% assign current = page.section | default: page.panel %}
+    {% if paginator.page > 1 %}{% assign current = 'blog' %}{% endif %}
+    <header class="wrap site-top">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="MBBFM 首页">
+        <img src="{{ '/assets/maker/mark.svg' | relative_url }}" width="42" height="42" alt="">
+        <span>MBBFM</span>
+      </a>
+      <nav aria-label="主导航">
+        {% for item in site.data.maker.nav %}
+          <a href="{{ item.url | relative_url }}"{% if current == item.id %} aria-current="{% if page.section %}true{% else %}page{% endif %}"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+      <a class="contact-link" href="#contact">商务合作 {% include maker-arrow.html tilted=true %}</a>
+    </header>
+    <main id="main">
+      {% if paginator.page > 1 %}
+        {% include maker-pages.html %}
+      {% elsif page.panel %}
+        {% capture section_file %}maker-{{ page.panel }}.html{% endcapture %}
+        {% include {{ section_file }} %}
+      {% else %}
+        {{ content }}
+      {% endif %}
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <div class="contact-inner">
+          <div>
+            <p class="kicker" lang="en">Business enquiries</p>
+            <h2>商务合作</h2>
+            <p>有想一起做的项目？欢迎写信给我。</p>
+          </div>
+          <div class="email">
+            <a id="email" href="mailto:{{ site.social.email | escape }}">{{ site.social.email | escape }}</a>
+            <button hidden id="copy" type="button" aria-label="复制商务邮箱" title="复制邮箱">
+              <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg>
+            </button>
+            <span id="copy-result" role="status"></span>
+          </div>
+        </div>
+        <div class="signoff">
+          <span lang="en">© {{ site.time | date: '%Y' }} Made by Bruce from Malaysia</span>
+          <div>
+            <a href="{{ site.data.maker.channel }}" rel="me">YouTube</a>
+            <a href="https://github.com/{{ site.github.username }}" rel="me">GitHub</a>
+            <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+            <a href="#main" aria-label="回到页顶">回到顶部 ↑</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

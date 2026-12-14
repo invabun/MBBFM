@@ -1,0 +1,51 @@
+school-orders:
+  number: "03"
+  topic: 学校采购
+  title: 学校订 300 份午餐，要餐厅先垫钱买饮料，怎么办？
+  title_en: A school wants 300 lunches. Should I pay its drinks supplier first?
+  video: b4C7dWpZ6V4
+  cover: lunch
+  answer: 先别垫钱。自己找学校官网上的总机，转接负责采购的人，核实订单和付款安排。别用对方发来的号码查证。
+  answer_en: Don’t advance any money. Find the school’s main number independently, ask for its purchasing office and confirm the order and payment terms.
+  story: 你接到一笔大单。菜单谈好了，对方又指定一种你店里没有的饮料，说供货商已经找好，只差你先转一笔钱。就算他发来了汇款截图，钱也未必已经到账。
+  steps:
+    - zh: 把订单和代付款分开。先不替客户向陌生供应商转账。
+      en: Keep the order separate from any request to pay someone else.
+    - zh: 从学校官网找总机，问采购部门有没有这笔订单、经办人是谁、谁负责付款。
+      en: Call the number on the school’s own website. Confirm who placed the order and who will pay.
+    - zh: 打开自己的银行应用查入账记录。截图代替不了银行记录，到账也不能证明指定供应商可信。
+      en: Check your own bank records. A screenshot proves little, and even a payment does not verify a third party.
+  say: 您好，我接到一笔以贵校名义订的 300 份午餐。能转接采购负责人，让我核对订单和付款方式吗？
+  say_en: Could you put me through to purchasing? I’d like to verify a lunch order placed in the school’s name and confirm who pays.
+  note: 300 份午餐和饮料是模拟情境，未指涉任何实际下单的学校。
+  sources:
+    - label: 古晋中华第一中学 · 防范诈骗提醒
+      url: https://chms1.edu.my/2025/%E9%98%B2%E8%8C%83%E8%AF%88%E9%AA%97%E6%8F%90%E9%86%92/
+    - label: 新加坡警察部队 · 假冒大宗订单诈骗
+      url: https://www.police.gov.sg/Media-Hub/News/2025/07/20250728_police_advisory_on_fake_bulk_order_scams
+bts-tickets:
+  number: "01"
+  topic: 演唱会假票
+  title: BTS 新加坡站原价让票，有订单截图就能进场吗？
+  title_en: Can I get into BTS in Singapore with a seller’s order screenshot?
+  video: lW3Ff1juJQE
+  video_en: b2Qiwn2NsNg
+  cover: ticket
+  answer: 不能靠截图确认入场资格。2026 年 BTS 新加坡站的官方条款禁止转售，原价转让也包括在内。别向私下卖家转账，先查官方售票页。
+  answer_en: No. A screenshot does not prove admission. The 2026 BTS Singapore shows prohibit resale even at face value. Check the authorised ticketing page before paying.
+  story: 卖家有座位号、有订单，价钱也没涨。想一想，就算这张截图是真的，他能发给你，能不能也发给另一个人？
+  steps:
+    - zh: 自己打开主办方或授权售票平台，查清这场演出的转售和入场规定。
+      en: Visit the organiser or authorised ticketing platform yourself. Read the rules for this show.
+    - zh: 这次新加坡场不允许转售。对方说是原价、朋友临时去不了，也别私下付款。
+      en: This Singapore event bars resale. A last-minute change of plans does not change that rule.
+    - zh: 对方若催你付订金、转名费或补款，先停下来。向官方售票平台核实，别点卖家发来的收款链接。
+      en: Stop if someone asks for a deposit or transfer fee. Use official support and avoid payment links sent by sellers.
+  say: 我先自己查官方售票规定。这一场不允许转售，我就不私下买了。
+  say_en: I’ve checked the official ticket terms. This show doesn’t allow resale, so I won’t buy privately.
+  note: 这里说的是 2026 年 BTS WORLD TOUR ‘ARIRANG’ 新加坡站。其他演出请单独查当场规则。
+  sources:
+    - label: Ticketmaster Singapore · 2026 BTS 新加坡站售票条款
+      url: https://ticketmaster.sg/activity/detail/26sg_bts
+    - label: 新加坡警察部队 · BTS 演唱会假票提醒
+      url: https://www.police.gov.sg/Media-Hub/News/2026/06/20260610_police_advisory_on_scams_involving_the_sale_of_bts_world_tour_arirang_concert_tickets

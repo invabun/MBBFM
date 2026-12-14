@@ -1,0 +1,15 @@
+<section class="wrap inner" data-index data-unit="篇日志">
+  <div class="page-title">
+    <div>
+      <p class="kicker" lang="en">Since {{ site.posts.last.date | date: '%Y' }}</p>
+      <h1>博客</h1>
+      <p>从以前的部落格搬来的 {{ site.posts | size }} 篇日志。有创业的起伏，也有游戏卡关时的碎碎念。</p>
+    </div>
+    <div class="actions">
+      <a class="text-link" href="{{ '/archives/' | relative_url }}">时间线 {% include maker-arrow.html %}</a>
+      <a class="text-link" href="{{ '/tags/' | relative_url }}">标签 {% include maker-arrow.html %}</a>
+    </div>
+  </div>
+  {% include maker-search.html hint="搜索标题、标签或年份" kind="日志" %}
+  <ul class="log">{% for entry in site.posts %}{% include maker-entry.html entry=entry search=true %}{% endfor %}</ul>
+</section>

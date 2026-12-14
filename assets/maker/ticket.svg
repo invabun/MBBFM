@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="270" viewBox="0 0 480 270">
+  <title>Two concert tickets</title>
+  <defs>
+    <path id="paper" d="M10 0h245q9 0 9 9v29a16 16 0 0 0 0 32v31q0 9-9 9H10q-10 0-10-10V70a16 16 0 0 0 0-32V10Q0 0 10 0Z"/>
+    <path id="spark" d="M0-18Q3-1 17 0 3 1 0 18-3 1-17 0-3-1 0-18Z"/>
+    <pattern id="code" patternUnits="userSpaceOnUse" width="24" height="90">
+      <path d="M1 0v90m5-90v90M21 0v90" stroke-width="2.7" stroke="#191c2b"/><path d="M13 0v90" stroke-width="5.3" stroke="#191c2b"/>
+    </pattern>
+  </defs>
+  <path d="M0 0h480v270H0Z" fill="#bea6fa"/>
+  <path d="M-10 0h44l151 270H87ZM224 270 453 0h35L358 270Z" fill="#dacaff"/>
+  <path d="M24 0h51l120 270ZM245 270 385 0h28Zm121 0 118-123v55Z" fill="#ceb9ff"/>
+  <g fill="none" stroke="#191c2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(84 97) rotate(-17)">
+      <use xlink:href="#paper" fill="#1b1e2e" transform="translate(2 7)"/>
+      <use xlink:href="#paper" fill="#829eff"/>
+      <path d="M199 4v100" stroke-dasharray="6 8" stroke-width="3"/>
+      <path d="M32 23h114m19 0h6M33 38h87" stroke-width="5"/>
+      <path d="M213 17h32v73h-32Z" fill="url(#code)" stroke="none"/>
+    </g>
+    <g transform="translate(125 83) rotate(8)">
+      <use xlink:href="#paper" fill="#191c2b" transform="translate(4 9)"/>
+      <use xlink:href="#paper" fill="#fffbe9"/>
+      <path d="M200 5v100" stroke-dasharray="6 9" stroke-width="3"/>
+      <path d="M31 20h50m57 0h41M34 86h20m12 0h8m15 0h34m15 0h40" stroke-width="4.5"/>
+      <use xlink:href="#spark" transform="translate(109 20) scale(.66)" fill="#ffab64" stroke-width="3"/>
+      <text x="31" y="70" font-size="42" letter-spacing="-1" font-weight="1000" font-family="Arial Black,Arial,sans-serif" stroke-width="1.8" fill="#191c2b">TICKET</text>
+      <path d="M215 18h27v72h-27Z" fill="url(#code)" stroke="none"/>
+    </g>
+    <use xlink:href="#spark" x="64" y="134" fill="#fff7c5"/>
+    <use xlink:href="#spark" x="411" y="80" fill="#d4fd71"/>
+    <use xlink:href="#spark" x="347" y="246" transform="translate(88 51) scale(.75)" fill="#fff5b8"/>
+    <use xlink:href="#spark" x="141" y="222" fill="#ffad74"/>
+    <g transform="translate(61 30) rotate(11)">
+      <path d="M3 39V9l36-9v30M3 17l36-9" stroke-width="5.2"/>
+      <ellipse cx="-5" cy="41" rx="9" ry="6" fill="#191c2b"/><ellipse cx="32" cy="32" rx="9" ry="6" fill="#191c2b"/>
+    </g>
+    <path d="m425 183 6-35q2 11 13 14" stroke-width="5"/>
+    <ellipse cx="417" cy="184" rx="10" ry="7" fill="#191c2b" transform="rotate(-18 417 184)"/>
+    <path d="m98 206-16 5m13-19-21-4m23-8-13-11m269-95 19-9m-25-3 13-17"/>
+    <path d="m246 235 11 8m-36 3-10 12m-39-213 5-14m-31 22-10-10" stroke-width="5"/>
+  </g>
+</svg>

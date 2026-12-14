@@ -1,0 +1,31 @@
+# Maintaining mbbfm.live
+
+This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with the existing Build and Deploy workflow. Check the Pages deployment for the commit you meant to ship. The footer and the legacy sidebar use `social.email` in `_config.yml`.
+
+## Add a public video
+
+1. Check that the video appears on [Bruce's public channel](https://www.youtube.com/@MBBFM). Keep private, unlisted and unpublished work out of the site and its Git history.
+2. Run `python tools/fetch_youtube.py` with Python 3.9 or later. The public feed has a limited window. The command merges by video ID and keeps the older archive. Review the diff in `_data/youtube.yml`. Remove withdrawn entries manually. Views are snapshots and are not displayed as live statistics.
+3. Add the public ID to the right topic in `_data/maker.yml`. The optional homepage picks have their own artwork and short headline. A pick must match a public archive entry.
+4. To add a guide, check the official sources and the event, jurisdiction and date. Add a bilingual entry to `_data/warnings.yml` and a matching `before-you-pay/<slug>/index.html`. The slug, case ID and pick's guide key must agree. Keep the direct answer, practical steps, scenario disclaimer and links readable without JavaScript.
+5. Reuse a suitable share image or create a 1200 × 630 image and set `image` in the page front matter. The illustrations are local SVGs under `assets/maker/`. The optional `node tools/share_cards.cjs` command regenerates the committed previews with `@napi-rs/canvas` and a Simplified Chinese font. The production build needs neither Node nor a system font.
+
+## Maintain the journal
+
+- Keep existing filenames, dates and public permalinks. Use a unique slug for every new post. Use Kuala Lumpur time for publication dates.
+- Blogger reused slugs. `_plugins/imported_routes.rb` keeps the previous public article at each affected URL and gives the other entries a dated URL. Do not change the ownership map when adding new articles.
+- `_plugins/imported_markup.rb` repairs legacy markup as pages are built. It retains the original files, avoids local file references, replaces obsolete Flash players and upgrades insecure asset URLs. Check external links separately. A secure URL does not establish that a third-party site still hosts an old resource.
+
+## Verify and deploy
+
+Use a task branch and Ruby 3.3 with Bundler. Run the following commands in the repository root.
+
+```sh
+bundle install
+bash tools/test.sh
+bundle exec ruby tools/check_maker.rb _site
+```
+
+The test script recreates the generated `_site` directory. Run `bash tools/run.sh` for a local preview. Test on a phone-sized viewport and a desktop. Open a post, a featured video and both languages of each new guide. Check the email and copy buttons. Inspect the staged diff, especially video IDs and external URLs.
+
+After the authorized release, verify the workflow and [live site](https://mbbfm.live/) including a deep link and the HTTPS redirect. To undo a release, revert the corresponding content commit on the current branch and deploy the revert. Do not reset the branch or remove the custom domain.

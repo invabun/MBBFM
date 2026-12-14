@@ -1,0 +1,45 @@
+{% assign item = site.data.warnings[page.case_id] %}
+{% assign film = site.data.youtube | where: 'id', item.video | first %}
+{% assign english = site.data.youtube | where: 'id', item.video_en | first %}
+<article class="wrap inner detail">
+  <div class="trail">
+    <a href="{{ '/before-you-pay/' | relative_url }}">← 全部防骗提醒</a>
+    <a href="#help">已经转账了？</a>
+  </div>
+  <div class="intro-guide">
+    <div>
+      <p class="kicker">{{ item.number }}　{{ item.topic }} · <span lang="en">Before you pay</span></p>
+      <h1>{{ item.title }}</h1>
+      <p class="answer">{{ item.answer }}</p>
+      <div class="actions">
+        <a class="button primary" href="{{ film.url }}" target="_blank" rel="noopener noreferrer">{% include maker-play.html %} 看短片</a>
+        <a class="text-link" href="#english" lang="en">English guide ↓</a>
+      </div>
+    </div>
+    <img src="{{ item.cover | prepend: '/assets/maker/' | append: '.svg' | relative_url }}" width="480" height="270" alt="">
+  </div>
+  <div class="reader">
+    <p>{{ item.story }}</p>
+    <h2>付款前，先做这三件事</h2>
+    <ol>{% for step in item.steps %}<li>{{ step.zh }}</li>{% endfor %}</ol>
+    <h2>可以这样说</h2>
+    <blockquote>“{{ item.say }}”</blockquote>
+    <p class="fine">{{ item.note }}</p>
+    <section id="english" lang="en">
+      <h2>{{ item.title_en }}</h2>
+      <p>{{ item.answer_en }}</p>
+      <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
+      <blockquote>“{{ item.say_en }}”</blockquote>
+      {% if english %}<a class="text-link" href="{{ english.url }}">Watch the English video {% include maker-arrow.html tilted=true %}</a>{% endif %}
+    </section>
+    <h2>官方资料 <span lang="en">Sources</span></h2>
+    <ul class="sources">
+      {% for ref in item.sources %}<li><a href="{{ ref.url | escape }}">{{ ref.label }} {% include maker-arrow.html tilted=true %}</a></li>{% endfor %}
+    </ul>
+    <div class="share">
+      <button hidden data-share type="button" class="button secondary">复制本页链接</button>
+      <span role="status" data-result></span>
+    </div>
+  </div>
+  {% include maker-help.html %}
+</article>
