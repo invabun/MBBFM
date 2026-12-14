@@ -34,7 +34,7 @@
       {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
       {% if english %}<a class="text-link" href="{{ english.url }}">Watch the English video {% include maker-arrow.html tilted=true %}</a>{% endif %}
     </section>
-    <h2>官方资料 <span lang="en">Sources</span></h2>
+    <h2>{{ item.sources_title | default: '官方资料' }} <span lang="en">Sources</span></h2>
     <ul class="sources">
       {% for ref in item.sources %}<li><a href="{{ ref.url | escape }}">{{ ref.label }} {% include maker-arrow.html tilted=true %}</a></li>{% endfor %}
     </ul>

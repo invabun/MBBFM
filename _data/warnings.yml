@@ -54,6 +54,38 @@ school-orders:
       url: https://chms1.edu.my/2025/%E9%98%B2%E8%8C%83%E8%AF%88%E9%AA%97%E6%8F%90%E9%86%92/
     - label: 新加坡警察部队 · 假冒大宗订单诈骗
       url: https://www.police.gov.sg/Media-Hub/News/2025/07/20250728_police_advisory_on_fake_bulk_order_scams
+used-fridge-deposit:
+  number: "02"
+  topic: "二手冰箱订金"
+  title: "买二手冰箱，店是真的，就能先付订金吗？"
+  title_en: "The fridge shop is real. Does the seller work there?"
+  video: "znzYdy2sx6I"
+  cover: "fridge"
+  answer: "先别私下转订金。店面照和名片都可能被人拿来用。自己找店家的电话，打过去核对销售员、报价和收款人。"
+  answer_en: "Hold off on the deposit. Anyone can copy a shop photo or a business card. Find the shop’s number yourself and call to check the salesperson, the price and who should receive the money."
+  story: "有人打电话到台湾高雄一家电器行，问订金已经付了，怎么还没送货？店员一听名字，才发现店里根本没有这位销售员。据 TVBS 在 2020 年 7 月的报道，店家说有人把真名片上的电话换成自己的，在 Facebook 冒名卖二手家电。店家已报警。"
+  story_en: "Buyers called an appliance shop in Kaohsiung, Taiwan, to ask why their orders hadn’t arrived after they paid a deposit. The shop had no employee by that name. In July 2020, the shop told TVBS that someone had changed the phone number on a genuine business card and used it to sell second-hand appliances on Facebook. The shop reported the case to police."
+  steps:
+    - zh: "别拨聊天或名片里的号码。如果卖家自称是品牌经销商，自己到品牌官网查门店电话。找不到可靠号码，可以到店里问。"
+      en: "Set aside the number in the chat or on the card. If the seller claims to be a dealer, look up the shop on the brand’s own website. If you can’t find a reliable number, visit the shop."
+    - zh: "打给店家，请店员查这位销售员和这份报价，再请他照订单念出收款人。只要有一项对不上，先别付。"
+      en: "Call the shop to confirm the salesperson and the quote. Ask staff to read out the payee’s name on the order. If anything differs, hold the payment."
+    - zh: "在平台买，就在平台内下单和付款。先看这笔交易有没有买家保障。对方催你私下转账，说只剩最后一台，也可以等。"
+      en: "If you’re buying through a marketplace, check whether buyer protection covers this purchase and pay through the platform. Don’t let a ‘last one left’ message rush you into a direct transfer."
+  say: "你好，有人说是你们店的，在卖一台二手冰箱。你们有这位销售员吗？这份报价是你们开的吗？订单上写的收款人是谁？"
+  say_en: "Hi, someone selling a used fridge says they work at your shop. Can you confirm the salesperson’s name and the quote? Who is listed as the payee on the order?"
+  note: "短片里的交易是模拟情境。高雄的案例来自独立新闻报道。如果卖家催你，可以回一句「麻烦把报价放进店里的正式订单，我核实了再付。」"
+  note_en: "The video uses a fictional example. The Kaohsiung case was reported separately. If the seller presses you, try saying “Please put the quote on a formal order from the shop. I’ll pay once I’ve checked it.”"
+  sources_title: "案例与官方资料"
+  sources:
+    - label: "台湾 TVBS · 高雄电器行遭冒名，买家付了订金却没收到货（2020 年 7 月 20 日）"
+      url: "https://news.tvbs.com.tw/local/1357123"
+    - label: "新加坡 ScamShield · 网购时如何识别私下转账的风险"
+      url: "https://www.scamshield.gov.sg/i-want-protection-from-scams/learn-to-recognise-scams/e-commerce-scams/"
+    - label: "新加坡警察部队 · 免费赠送二手物品却要先付运费的骗局"
+      url: "https://www.police.gov.sg/media-hub/news/2023/09/20230918_police_advisory_on_resurgence_of_scams_involving_freecycling"
+    - label: "马来西亚皇家警察 · 提防以超低价吸引买家的网购骗局"
+      url: "https://www.rmp.gov.my/content/besmartstayalert-letsfightscammertogether-artikel-pilihan-harga-murah-tidak-masuk-akal-jadi-modus-operandi-penipuan-dalam-talian-pengarah-jsjk?lang=en"
 bts-tickets:
   number: "01"
   topic: 演唱会假票
