@@ -22,7 +22,7 @@
     <a class="text-link" href="{{ '/youtube/' | relative_url }}">全部视频 {% include maker-arrow.html %}</a>
   </div>
   <div class="cards">
-    {% for pick in site.data.maker.picks %}
+    {% for pick in site.data.maker.picks limit: 3 %}
       {% assign selected = site.data.youtube | where: 'id', pick.id | first %}
       {% if selected %}{% include maker-card.html clip=selected pick=pick %}{% endif %}
     {% endfor %}

@@ -1,3 +1,34 @@
+supplier-bank-details:
+  number: "04"
+  topic: "商务电邮诈骗"
+  title: "供应商换收款账号，我该打给谁核实？"
+  title_en: "My supplier emailed new bank details. Who should I call to check?"
+  video: "INHLvxyfOu0"
+  cover: "supplier"
+  answer: "收到新账号，打回旧号码。先别转账。用你以前核实过、一直在用的号码联系供应商，别拨这封邮件里的电话。"
+  answer_en: "Pause the payment. Call your usual supplier contact on a number you already know and trust, such as the one on your original contract. Avoid the number in the email."
+  story: "一封邮件里，上星期送的货、发票号码、金额，全都对得上。只有收款账号换了。你打电话问，对方也说没错。先想一想，电话号码从哪儿来的？如果号码就在这封邮件里，写信和接电话的可能是同一个人。"
+  story_en: The invoice number, amount and delivery details all match. You call and someone confirms the change. Where did you find that number? If it came from the email, the person who wrote it could also be the one answering your call.
+  steps:
+    - zh: "先把这笔款项搁下。邮件里的电话、链接和附件都可能来自对方，暂时别用它们查证。"
+      en: "Put the payment on hold. Set aside the phone number, links and attachments in the message."
+    - zh: "翻出原合约或通讯录，拨以前核实过的号码，找熟悉的联系人。请对方从公司记录中读出收款户名和账号，自己逐项核对。"
+      en: "Use a previously verified number to reach your usual contact. Ask them to read the account name and number from their records so you can compare them."
+    - zh: "就算对方确认换了账号，也按公司原有流程请另一位同事复核。联系不上或资料对不上，先别转。"
+      en: "Have a colleague double-check the change under your normal approval process. If you can’t reach the supplier or anything differs, hold the payment."
+  say: "我收到一封更改收款账号的邮件，是你们发的吗？可以请你照公司记录，把收款户名和账号念给我核对吗？"
+  say_en: "Did you send a request to change your bank details? Could you read the account name and number from your records so I can check them?"
+  note: "短片中的 RM12,000、五年合作关系和号码尾数均为情境模拟。新加坡警方于 2026 年 5 月 20 日通报，当年 1 月 1 日以来已接报至少 66 宗更改供应商收款资料的相关案件。"
+  note_en: The RM12,000 payment, five-year business relationship and partial numbers are illustrative. On 20 May 2026, the Singapore Police Force reported at least 66 cases involving requests to change vendors’ bank details since 1 January that year.
+  sources:
+    - label: "新加坡警察部队 · 要求更改供应商银行资料的骗案（2026 年 5 月 20 日）"
+      url: "https://www.police.gov.sg/Media-Hub/News/2026/05/20260520_police_advisory_on_business_email_compromise_scams_involving_requests_to_update_vendors"
+    - label: "新加坡警察部队 · 用已有联络资料另行核对（2026 年 12 月 2 日）"
+      url: "https://www.police.gov.sg/media-hub/news/2026/12/20261202_police_advisory_on_business_email_compromise_scams"
+    - label: "马来西亚皇家警察 · 认识商务电邮诈骗（BEC）"
+      url: "https://www.rmp.gov.my/content/posting-pilihan-kenali-bec?lang=ms"
+    - label: "台湾彰化县警察局刑事警察大队 · 变更汇款账号的风险"
+      url: "https://www.chpb.gov.tw/cic/Announcement/C092300?ID=d1ad0c54-7ef0-44b8-8694-2432d270e9a1&PageIndex=1&PageType=1"
 school-orders:
   number: "03"
   topic: 学校采购

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none">
+  <title>Check a new bank account by calling an established contact</title>
+  <path fill="#9acbf9" d="M0 0h480v270H0z"/>
+  <circle cx="248" cy="136" r="123" fill="#cde6fa"/>
+  <path d="M0 200c73-17 92 8 155 5 91-6 241-39 325-17v88H0Z" fill="#6ca5d4"/>
+  <g stroke="#191c2b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="234" cy="233" rx="199" ry="12" fill="#487ca8" stroke="none"/>
+    <g transform="translate(44 36) rotate(-8 92 99)">
+      <rect x="5" y="6" width="157" height="185" rx="10" fill="#3c618b"/>
+      <rect width="157" height="185" rx="10" fill="#fff9ed"/>
+      <path d="M17 20h44v18H17z" fill="#ffbe80"/>
+      <path d="M82 21h55M102 34h35M19 61h119M19 79h50M105 79h31M19 96h69M105 96h31"/>
+      <path d="M16 115h124v43H16z" fill="#ffdaa9"/>
+      <path d="M27 129h52m-52 13h77M117 129h12m-12 13h12" stroke-width="3.5"/>
+    </g>
+    <g transform="translate(125 142) rotate(6 74 43)">
+      <rect width="144" height="88" rx="9" fill="#ffd580"/>
+      <path d="m5 82 67-46 67 46" fill="#ffc05d"/>
+      <path d="M2 6 64 52q8 6 16 0l62-46Q141 0 133 0H10Q3 0 2 6Z" fill="#ffe7b9"/>
+      <circle cx="140" cy="0" r="24" fill="#ff8061"/>
+      <path d="m140-12 0 14m0 9v1" stroke-width="6"/>
+    </g>
+    <g transform="translate(292 28) rotate(9 60 102)">
+      <rect x="5" y="4" width="117" height="203" rx="23" fill="#29394f"/>
+      <rect width="117" height="203" rx="22" fill="#faf9f3"/>
+      <rect x="10" y="12" width="97" height="177" rx="13" fill="#d4fd71" stroke-width="3.3"/>
+      <path d="M40 12h37v3q0 7-7 7H47q-7 0-7-7Z" fill="#191c2b"/>
+      <circle cx="58.5" cy="87" r="35" fill="#faf9f3"/>
+      <path d="m37 70 6-5q4-3 7 2l6 10q1 3-5 8 5 10 15 13 4-7 8-5l9 5q5 3 0 8l-5 5c-9 7-31-8-39-24q-6-11-2-17Z" stroke-width="3.2" fill="#308267"/>
+      <path d="M33 140h51M43 151h31M46 178h25"/>
+      <path d="m88 50 6 6 11-14" stroke="#184935" stroke-width="5.2"/>
+    </g>
+    <path d="M213 99q16-47 67-43M264 41l18 15-22 12" stroke-width="5"/>
+    <path d="m432 90 16-6m-17-12 9-13m-17 46 16 4M25 94l-13-3m13-10-8-11" stroke-width="4.5"/>
+  </g>
+</svg>

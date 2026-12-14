@@ -28,8 +28,10 @@
     <section id="english" lang="en">
       <h2>{{ item.title_en }}</h2>
       <p>{{ item.answer_en }}</p>
+      {% if item.story_en %}<p>{{ item.story_en }}</p>{% endif %}
       <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
       <blockquote>“{{ item.say_en }}”</blockquote>
+      {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
       {% if english %}<a class="text-link" href="{{ english.url }}">Watch the English video {% include maker-arrow.html tilted=true %}</a>{% endif %}
     </section>
     <h2>官方资料 <span lang="en">Sources</span></h2>

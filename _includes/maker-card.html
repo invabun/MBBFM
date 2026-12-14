@@ -8,7 +8,7 @@
   {% assign headline = feature.headline %}
   {% assign poster = feature.cover | prepend: '/assets/maker/' | append: '.svg' | relative_url %}
 {% endif %}
-<article class="card"{% if include.topic %} data-item data-topic="{{ include.topic | escape }}" data-keywords="{{ clip.title | escape }} {{ include.topic | escape }} {{ clip.date }}"{% endif %}>
+<article class="card"{% if include.topic %} data-item data-topic="{{ include.topic | escape }}" data-keywords="{{ clip.title | escape }} {{ include.topic | escape }} {{ clip.date }}{% if feature.keywords %} {{ feature.keywords | escape }}{% endif %}"{% endif %}>
   <a class="video" href="{{ clip.url | escape }}" rel="noopener noreferrer" target="_blank" aria-label="在 YouTube 播放《{{ headline | escape }}》，在新标签页打开">
     <div class="cover{% if feature %} custom{% endif %}">
       <img width="480" height="270" alt="" src="{{ poster | escape }}" loading="lazy" referrerpolicy="no-referrer">

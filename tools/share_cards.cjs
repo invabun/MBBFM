@@ -25,6 +25,7 @@ async function main() {
   const cards = [
     ['bruce', 'bruce', 'Made by Bruce from Malaysia', '你好，我是', 'Bruce', '生活故事、科学问题与防骗提醒'],
     ['safety', 'ticket', 'Before You Pay', '转账前，', '等一下', '付款之前，先看一眼。'],
+    ['supplier', 'supplier', 'Before You Pay   /   04', '供应商换账号，', '打给谁确认？', '收到新账号，打回旧号码。'],
     ['lunch', 'lunch', 'Before You Pay   /   03', '学校大单，', '要先垫钱？', '识别假冒学校采购'],
     ['ticket', 'ticket', 'Before You Pay   /   01', 'BTS 原价票，', '截图可信吗？', '新加坡站 · 演唱会假票']
   ];
