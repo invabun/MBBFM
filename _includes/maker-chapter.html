@@ -3,7 +3,9 @@
   <header>
     <div class="trail">
       <a href="{{ '/blog/' | relative_url }}">← 全部日志</a>
-      <a href="{{ page.original_url | escape }}" rel="noopener noreferrer">Blogger 原文 {% include maker-arrow.html tilted=true %}</a>
+      {% if page.original_url and page.original_url != empty %}
+        <a href="{{ page.original_url | escape }}" rel="noopener noreferrer">Blogger 原文 {% include maker-arrow.html tilted=true %}</a>
+      {% endif %}
     </div>
     <div class="book-data">
       <span>Bruce <span aria-hidden="true">·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%Y 年 %m 月 %d 日' }}</time></span>
