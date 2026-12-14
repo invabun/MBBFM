@@ -77,8 +77,12 @@
         if (worker) worker.addEventListener('statechange', ready);
       };
       registration.addEventListener('updatefound', followInstall);
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        refreshButton.hidden = false;
+      });
       followInstall();
       ready();
+      registration.update().catch(() => {});
       refreshButton.addEventListener('click', () => {
         if (!registration.waiting) return location.reload();
         navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), {once: true});

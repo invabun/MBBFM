@@ -18,6 +18,8 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 
 ## Verify and deploy
 
+The site overrides the theme's offline worker in `assets/js/dist/sw.min.js`. Keep its deployed path at `/sw.min.js` so earlier visitors receive the update. It checks the network before serving offline pages. When changing the maker CSS or JavaScript, increment `maker_asset_version` in `_config.yml`.
+
 Use a task branch and Ruby 3.3 with Bundler. Run the following commands in the repository root.
 
 ```sh
@@ -25,6 +27,8 @@ bundle install
 bash tools/test.sh
 bundle exec ruby tools/check_maker.rb _site
 ```
+
+When working on the offline cache, also run `node tools/check_worker.cjs _site` with Node 18 or later. The test simulates online and disconnected readers without changing a browser profile.
 
 The test script recreates the generated `_site` directory. Run `bash tools/run.sh` for a local preview. Test on a phone-sized viewport and a desktop. Open a post, a featured video and both languages of each new guide. Check the email and copy buttons. Inspect the staged diff, especially video IDs and external URLs.
 
