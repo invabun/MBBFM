@@ -1,3 +1,46 @@
+cash-on-delivery-parcel:
+  number: '05'
+  topic: 货到付款包裹
+  title: 家人说有包裹，门口这箱要帮他付钱吗？
+  title_en: A parcel for your family. Should you pay at the door?
+  cover: parcel
+  answer: 先别急着付。家里有人等快递，门口这箱却可能是另一单。请下单的人打开原订单，核对完整运单号、付款方式和应付金额。联系不上或对不上，先别收，也别付。
+  answer_en: Someone in your family may be expecting a parcel, but is it this one? Ask them to check the original order. Match the full tracking number, payment method and amount due. If you can’t reach them or anything differs, hold off on accepting or paying.
+  story: 2026 年 8 月 1 日，马来西亚《星报》报道，一位爸爸以为送到家的包裹是孩子买的，就付了 RM69。直到晚上，他才知道家里根本没人下单。报道中，新山南区警方表示当时尚未接获相关报案。
+  story_en: On 1 August 2026, Malaysia’s The Star reported that a father paid RM69 for a parcel, thinking his children had ordered it. That night he learned nobody in the family had. Police in Johor Bahru South said they had received no such reports at the time.
+  steps:
+  - zh: 先问「你买的是什么？要给钱吗？」只问「有买东西吗」，家人可能想到另一笔订单。
+    en: Ask what they ordered and whether any payment is due. A simple ‘yes’ to ‘Did you order something?’ may refer to another delivery.
+  - zh: 请下单的人自己打开购物平台，找到这笔订单的物流详情。把完整运单号和包裹面单逐位核对。片中只展示末四位，实际核实时要看全号。
+    en: Have the buyer open the shopping app or website directly and find the shipment details. Compare the full tracking number with the label. The film shows just four digits for illustration.
+  - zh: 再看付款方式和金额。订单上已付款，送件时却要再收费，先停下来查清楚。家人联系不上、没订过、资料有出入，都先别收，也别付。
+    en: Check the payment status and exact amount due. If a prepaid order arrives with a payment request, pause. Decline the parcel for now if nobody can confirm it or the details differ.
+  say: 不好意思，我还没确认是哪一单，今天先不收，也不付。谢谢。
+  say_en: I haven’t been able to confirm this order, so I’ll decline the parcel for now. Thank you.
+  note: 台湾刑事警察局另有报案记录。一名男子误以为家人代订，到便利店付款取件，查问后发现没人买过，随后报警。短片里的家庭对白、照片、胶带颜色与号码是模拟情境。货到付款是一种付款方式，不能单凭它认定送货员参与诈骗。
+  note_en: In a separate case recorded by Taiwan’s Criminal Investigation Bureau, a man paid at a convenience store, then reported the incident after learning nobody had ordered the item. The dialogue, photo, tape colours and tracking numbers in the film are illustrative. A request for cash on delivery alone doesn’t establish that the courier is involved.
+  sources_title: 报道、报案记录与快递公司指引
+  sources:
+  - label: 马来西亚《星报》 · 一位父亲为陌生包裹付了 RM69（2026 年 8 月 1 日）
+    url: https://www.thestar.com.my/news/nation/2026/08/01/mystery-cod-parcel-scams-making-the-rounds
+  - label: 台湾刑事警察局 · 误以为家人代订，付款取件后报案（新闻资料 PDF）
+    url: https://www.ey.gov.tw/File/D59ECD63187B0F44
+  - label: Ninja Van 马来西亚 · 如何拒收可疑的货到付款包裹
+    url: https://www.ninjavan.co/en-my/support/consignee-support/parcel-scams-advisory
+  - label: Ninja Van 新加坡 · 预先告诉家人预计送达的物品
+    url: https://www.ninjavan.co/en-sg/support/consignee-support/parcel-scams-advisory
+  messages:
+  - label: 已付款
+    zh: 爸，今天会送一箱洗衣液。钱已经付了，不用再给。如果有人要收钱，先别收，打给我。
+    en: Dad, there’s a box of laundry detergent coming today. I’ve paid. If anyone asks for money, please don’t accept it. Call me first.
+  - label: 货到付款
+    zh: 爸，今天送来的洗衣液要付 RM32。收到时打给我，我们先对一下完整运单号。对不上就先别收。
+    en: Dad, the detergent is cash on delivery for RM32. Call me when it arrives so we can check the full tracking number. If it doesn’t match, please don’t accept it.
+  video: EQlCPMsFbEc
+  family_title: 出门前，告诉家人是哪一箱
+  family_title_en: Tell your family which box to expect
+  paid: 保留外箱、面单、付款凭据和聊天记录。用快递公司或购物平台的官方渠道尽快报告，问能否拦下代收款或申请退款，并向警方报案。若通过银行或电子钱包付款，立即联系银行或支付机构。退款要看实际情况。
+  paid_en: Keep the box, shipping label, proof of payment and messages. Contact the courier or shopping platform through its official channels straight away. Ask whether it can stop the payment or offer a refund, and report the incident to the police. For a bank or e-wallet payment, contact the provider immediately. Refunds are not guaranteed.
 supplier-bank-details:
   number: "04"
   topic: "商务电邮诈骗"

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none">
+  <title>A parcel label and a prepaid order with different tracking numbers</title>
+  <path d="M0 0h480v270H0z" fill="#ffb8c4"/>
+  <circle cx="241" cy="145" r="143" fill="#ffdfcb"/>
+  <path d="M0 196q125 20 246 2t234 1v71H0z" fill="#db869b"/>
+  <ellipse cx="235" cy="232" rx="201" ry="14" fill="#b86980"/>
+  <g stroke="#191c2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(60,25) rotate(-8 65 105)">
+      <rect x="5" y="5" width="132" height="211" rx="23" fill="#62627b"/>
+      <rect width="131" height="210" rx="21" fill="#191c2b"/>
+      <rect x="7" y="7" width="117" height="196" rx="15" fill="#fffaf0" stroke-width="2"/>
+      <path d="M44 8h43v9q-1 4-5 4H49q-5 0-5-4z" fill="#191c2b"/>
+      <circle cx="66" cy="69" r="30" fill="#72ddbf"/>
+      <path d="M50 69l12 10 20-23" stroke-width="6"/>
+      <path d="M28 116h73M28 129h42" stroke-width="4"/>
+      <path d="M28 146v20m6-20v20m11-20v20m17-20v20m15-20v20m-24-20v20m38-20v20m9-20v20" stroke-width="3"/>
+      <path d="M38 146v20m32-20v20m14-20v20" stroke-width="5"/>
+      <path d="M48 191h36" stroke-width="4"/>
+    </g>
+    <g transform="translate(222,91) rotate(3 90 67)">
+      <path d="M0 13l44-33h147l-44 33z" fill="#ffde98"/>
+      <path d="M0 13h147v117H0z" fill="#fbb668"/>
+      <path d="M147 13l44-33V99l-44 31z" fill="#bc7345"/>
+      <path d="M71 13l44-33h28l-44 33v33l-7-7-7 7-7-7-7 7z" fill="#ff8d95" stroke-width="3"/>
+      <path d="M158 41l22-16m-22 25 22-16" stroke-width="3"/>
+      <rect x="14" y="50" width="69" height="62" rx="5" fill="#fffbf1" stroke-width="3"/>
+      <path d="M23 62h29m-29 9h50m-49 9v22m5-22v22m12-22v22m11-22v22m6-22v22m14-22v22" stroke-width="3"/>
+      <path d="M35 80v22m29-22v22m-17-22v22" stroke-width="5"/>
+      <path d="M107 101V77m-6 6 6-6 6 6m14 18V77m-6 6 6-6 6 6m-28 26h24" stroke-width="3"/>
+    </g>
+    <g transform="translate(186,117) rotate(-9 28 28)">
+      <circle r="34" cx="28" cy="28" fill="#ffcd58"/>
+      <path d="M12 21h32M12 35h32M40 9 16 47" stroke-width="6"/>
+    </g>
+    <path d="M234 40l7 15m18-5 7-16m-51 42-14-5M416 43l9-15m5 32 15-1M23 93l12 2m-5-23 8 8" stroke-width="4"/>
+  </g>
+</svg>

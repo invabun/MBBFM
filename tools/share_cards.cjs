@@ -25,6 +25,7 @@ async function main() {
   const cards = [
     ['bruce', 'bruce', 'Made by Bruce from Malaysia', '你好，我是', 'Bruce', '生活故事、科学问题与防骗提醒'],
     ['safety', 'ticket', 'Before You Pay', '转账前，', '等一下', '付款之前，先看一眼。'],
+    ['parcel', 'parcel', 'Before You Pay   /   05', '家人的包裹，', '先付钱吗？', '核对完整运单号和应付金额。'],
     ['supplier', 'supplier', 'Before You Pay   /   04', '供应商换账号，', '打给谁确认？', '收到新账号，打回旧号码。'],
     ['lunch', 'lunch', 'Before You Pay   /   03', '学校大单，', '要先垫钱？', '识别假冒学校采购'],
     ['fridge', 'fridge', 'Before You Pay   /   02', '二手冰箱，', '先付订金？', '店是真的，卖家呢？'],

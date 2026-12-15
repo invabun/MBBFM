@@ -4,7 +4,7 @@
 <article class="wrap inner detail">
   <div class="trail">
     <a href="{{ '/before-you-pay/' | relative_url }}">← 全部防骗提醒</a>
-    <a href="#help">已经转账了？</a>
+    {% if item.paid %}<a href="#paid">已经付钱了？</a>{% else %}<a href="#help">已经转账了？</a>{% endif %}
   </div>
   <div class="intro-guide">
     <div>
@@ -24,6 +24,11 @@
     <ol>{% for step in item.steps %}<li>{{ step.zh }}</li>{% endfor %}</ol>
     <h2>可以这样说</h2>
     <blockquote>“{{ item.say }}”</blockquote>
+    {% if item.family_title %}
+      <h2>{{ item.family_title }}</h2>
+      {% for message in item.messages %}<p><strong>{{ message.label }}</strong>　{{ message.zh }}</p>{% endfor %}
+    {% endif %}
+    {% if item.paid %}<h2 id="paid">已经付钱了怎么办？</h2><p>{{ item.paid }}</p>{% endif %}
     <p class="fine">{{ item.note }}</p>
     <section id="english" lang="en">
       <h2>{{ item.title_en }}</h2>
@@ -31,6 +36,11 @@
       {% if item.story_en %}<p>{{ item.story_en }}</p>{% endif %}
       <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
       <blockquote>“{{ item.say_en }}”</blockquote>
+      {% if item.family_title_en %}
+        <h3>{{ item.family_title_en }}</h3>
+        {% for message in item.messages %}<p>{{ message.en }}</p>{% endfor %}
+      {% endif %}
+      {% if item.paid_en %}<h3>Already paid?</h3><p>{{ item.paid_en }}</p>{% endif %}
       {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
       {% if english %}<a class="text-link" href="{{ english.url }}">Watch the English video {% include maker-arrow.html tilted=true %}</a>{% endif %}
     </section>
