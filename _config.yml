@@ -15,7 +15,7 @@ timezone: Asia/Kuala_Lumpur
 # ↓ --------------------------
 
 title: MBBFM # the main title
-maker_asset_version: 3
+maker_asset_version: 4
 
 tagline: Bruce 的个人站 # it will display as the subtitle
 

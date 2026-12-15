@@ -1,10 +1,10 @@
 channel: https://www.youtube.com/@MBBFM
 nav:
-  - { id: home, url: /, title: 首页 }
-  - { id: videos, url: /youtube/, title: 视频 }
-  - { id: safety, url: /before-you-pay/, title: 防骗提醒 }
-  - { id: blog, url: /blog/, title: 博客 }
-  - { id: about, url: /about/, title: 关于我 }
+  - { id: home, url: /, title: 首页, title_en: Home }
+  - { id: videos, url: /youtube/, title: 视频, title_en: Videos }
+  - { id: safety, url: /before-you-pay/, title: 防骗提醒, title_en: Guides }
+  - { id: blog, url: /blog/, title: 博客, title_en: Blog }
+  - { id: about, url: /about/, title: 关于我, title_en: About }
 
 # Personal accounts from the journal, kept separate from the current guides.
 journal:

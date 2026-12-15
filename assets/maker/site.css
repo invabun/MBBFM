@@ -383,3 +383,34 @@ footer a:hover, .contact-inner .kicker { color: var(--lime); }
   .post-turn a { font-size: 16px; }
   .post-turn .next { grid-column: 1; text-align: left; }
 }
+
+/* Before You Pay. Keep the action, script and sources available without JS. */
+.guide-index .tools { justify-content: flex-start; gap: 10px 16px; margin: 14px 0 24px; }
+.guide-index .tools [data-status] { margin-left: 0; }
+.guide-index .field { width: min(100%, 452px); }
+.guide-index .tools [data-status] { font-size: 15px; }
+.guide-index .tools button, .phrase-action button { border: 0; color: var(--blue); background: transparent; cursor: pointer; padding: 5px 0; font-size: 16px; font-weight: 670; }
+.guide-index .tools button:hover, .phrase-action button:hover { text-decoration: underline; }
+.guide-index .no-matches { margin-block: 16px; }
+.guide-media, .phrase-action { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 20px; }
+.guide-media { margin-top: 17px; font-size: 16px; }
+.guide-media a { color: var(--blue); }
+.guide-media .text-link svg { width: 20px; height: 20px; }
+.phrase-action { gap: 8px 16px; }
+.sample-phrase blockquote { margin-bottom: 3px; }
+.related-checks { border-top: 1px solid var(--hair); padding-top: 18px; }
+.related-checks a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 0; }
+.related-checks svg { flex: 0 0 18px; }
+.detail :is(h2, section)[id] { scroll-margin-top: 24px; }
+html[lang="en"] .help :lang(en) { font-size: inherit; }
+html[lang="en"] .help li strong { font-size: 28px; }
+html[lang="en"] .help li > span, html[lang="en"] .help .fine { font-size: 14px; }
+@media (max-width: 680px) {
+  .guide-index .tools .fine { width: 100%; }
+  .guide-index .field { width: 100%; }
+  .guide-index .quick { gap: 7px; }
+  .guide-index .quick a { padding: 7px 12px; font-size: 14px; }
+  .detail .actions { gap: 12px 18px; }
+  .guide-media { margin-top: 12px; }
+  .intro-guide img { max-width: 320px; justify-self: center; }
+}

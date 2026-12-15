@@ -1,57 +1,100 @@
 {% assign item = site.data.warnings[page.case_id] %}
+{% assign find = site.data.guide_lookup[page.case_id] %}
 {% assign film = site.data.youtube | where: 'id', item.video | first %}
 {% assign english = site.data.youtube | where: 'id', item.video_en | first %}
+{% assign guide_root = '/before-you-pay/' %}{% if en_page %}{% assign guide_root = '/en/before-you-pay/' %}{% endif %}
 <article class="wrap inner detail">
-  <div class="trail">
-    <a href="{{ '/before-you-pay/' | relative_url }}">← 全部防骗提醒</a>
-    {% if item.paid %}<a href="#paid">已经付钱了？</a>{% else %}<a href="#help">已经转账了？</a>{% endif %}
-  </div>
+  <nav class="trail" aria-label="{% if en_page %}Guide links{% else %}指南导航{% endif %}">
+    <a href="{{ guide_root | relative_url }}">← {% if en_page %}Before You Pay{% else %}全部防骗提醒{% endif %}</a>
+    <a href="{% if item.paid %}#paid{% else %}#help{% endif %}">{% if en_page %}Already paid?{% elsif item.paid %}已经付钱了？{% else %}已经转账了？{% endif %}</a>
+  </nav>
   <div class="intro-guide">
     <div>
-      <p class="kicker">{{ item.number }}　{{ item.topic }} · <span lang="en">Before you pay</span></p>
-      <h1>{{ item.title }}</h1>
-      <p class="answer">{{ item.answer }}</p>
+      <p class="kicker">{{ item.number }}　{% if en_page %}{{ find.en }}{% else %}{{ item.topic }} · <span lang="en">Before you pay</span>{% endif %}</p>
+      <h1>{% if en_page %}{{ item.title_en }}{% else %}{{ item.title }}{% endif %}</h1>
+      <p class="answer">{% if en_page %}{{ item.answer_en }}{% else %}{{ item.answer }}{% endif %}</p>
       <div class="actions">
-        <a class="button primary" href="{{ film.url }}" target="_blank" rel="noopener noreferrer">{% include maker-play.html %} 看短片</a>
-        <a class="text-link" href="#english" lang="en">English guide ↓</a>
+        <a class="button primary" href="#check">{% if en_page %}3 checks{% else %}三步核实{% endif %} {% include maker-arrow.html %}</a>
+        <a class="text-link" href="#say">{% if en_page %}What to say{% else %}可以怎么说{% endif %}</a>
+        {% if en_page %}
+          <a class="text-link" href="{{ zh_path | relative_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+        {% elsif translated %}
+          <a class="text-link" href="{{ en_path | relative_url }}" lang="en" hreflang="en">English</a>
+        {% else %}
+          <a class="text-link" href="#english" lang="en">English ↓</a>
+        {% endif %}
+      </div>
+      <div class="guide-media">
+        <a class="text-link" href="{{ film.url }}" target="_blank" rel="noopener noreferrer">{% include maker-play.html %} {% if en_page %}Watch in Mandarin{% if item.captions_en %} · English captions{% endif %}{% else %}看中文短片{% endif %}</a>
+        {% if english %}<a class="text-link" href="{{ english.url }}" lang="en" rel="noopener noreferrer">Watch in English {% include maker-arrow.html tilted=true %}</a>{% endif %}
+        <a href="#sources">{% if en_page %}Sources{% else %}查出处{% endif %}</a>
       </div>
     </div>
     <img src="{{ item.cover | prepend: '/assets/maker/' | append: '.svg' | relative_url }}" width="480" height="270" alt="">
   </div>
   <div class="reader">
-    <p>{{ item.story }}</p>
-    <h2>付款前，先做这三件事</h2>
-    <ol>{% for step in item.steps %}<li>{{ step.zh }}</li>{% endfor %}</ol>
-    <h2>可以这样说</h2>
-    <blockquote>“{{ item.say }}”</blockquote>
+    <h2 id="check">{% if en_page %}Three things to check before paying{% else %}付款前，先做这三件事{% endif %}</h2>
+    <ol>{% for step in item.steps %}<li>{% if en_page %}{{ step.en }}{% else %}{{ step.zh }}{% endif %}</li>{% endfor %}</ol>
+    <h2 id="say">{% if en_page %}What to say{% else %}可以这样说{% endif %}</h2>
+    {% if en_page %}{% assign line = item.say_en %}{% else %}{% assign line = item.say %}{% endif %}
+    {% include maker-phrase.html line=line %}
     {% if item.family_title %}
-      <h2>{{ item.family_title }}</h2>
-      {% for message in item.messages %}<p><strong>{{ message.label }}</strong>　{{ message.zh }}</p>{% endfor %}
+      <h2>{% if en_page %}{{ item.family_title_en }}{% else %}{{ item.family_title }}{% endif %}</h2>
+      {% for example in item.messages %}
+        {% if en_page %}{% assign line = example.en %}{% else %}{% assign line = example.zh %}{% endif %}
+        <h3>{% if en_page %}{% if forloop.first %}Already paid{% else %}Cash on delivery{% endif %}{% else %}{{ example.label }}{% endif %}</h3>
+        {% include maker-phrase.html line=line %}
+      {% endfor %}
     {% endif %}
-    {% if item.paid %}<h2 id="paid">已经付钱了怎么办？</h2><p>{{ item.paid }}</p>{% endif %}
-    <p class="fine">{{ item.note }}</p>
-    <section id="english" lang="en">
-      <h2>{{ item.title_en }}</h2>
-      <p>{{ item.answer_en }}</p>
-      {% if item.story_en %}<p>{{ item.story_en }}</p>{% endif %}
-      <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
-      <blockquote>“{{ item.say_en }}”</blockquote>
-      {% if item.family_title_en %}
-        <h3>{{ item.family_title_en }}</h3>
-        {% for message in item.messages %}<p>{{ message.en }}</p>{% endfor %}
-      {% endif %}
-      {% if item.paid_en %}<h3>Already paid?</h3><p>{{ item.paid_en }}</p>{% endif %}
-      {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
-      {% if english %}<a class="text-link" href="{{ english.url }}">Watch the English video {% include maker-arrow.html tilted=true %}</a>{% endif %}
-    </section>
-    <h2>{{ item.sources_title | default: '官方资料' }} <span lang="en">Sources</span></h2>
+    {% if item.paid %}
+      <h2 id="paid">{% if en_page %}Already paid for the parcel?{% else %}已经付钱了怎么办？{% endif %}</h2>
+      <p>{% if en_page %}{{ item.paid_en }}{% else %}{{ item.paid }}{% endif %}</p>
+      <a class="text-link" href="#help">{% if en_page %}Bank and scam helplines{% else %}各地求助与银行防诈电话{% endif %} {% include maker-arrow.html %}</a>
+    {% endif %}
+    {% if find.question %}
+      <h2>{% if en_page %}{{ find.qen }}{% else %}{{ find.question }}{% endif %}</h2>
+      <p>{% if en_page %}{{ find.aen }}{% else %}{{ find.response }}{% endif %}</p>
+    {% endif %}
+    <h2>{% if en_page %}What happened?{% else %}事情是怎么发生的？{% endif %}</h2>
+    <p>{% if en_page %}{{ item.story_en }}{% else %}{{ item.story }}{% endif %}</p>
+    <p class="fine">{% if en_page %}{{ item.note_en }}{% else %}{{ item.note }}{% endif %}</p>
+    <h2 id="sources">{% if en_page %}Sources{% else %}{{ item.sources_title | default: '官方资料' }} <span lang="en">Sources</span>{% endif %}</h2>
     <ul class="sources">
-      {% for ref in item.sources %}<li><a href="{{ ref.url | escape }}">{{ ref.label }} {% include maker-arrow.html tilted=true %}</a></li>{% endfor %}
+      {% for ref in item.sources %}
+        <li><a href="{{ ref.url | escape }}">{% if en_page %}{{ find.ref[forloop.index0] | default: ref.label }}{% else %}{{ ref.label }}{% endif %} {% include maker-arrow.html tilted=true %}</a></li>
+      {% endfor %}
     </ul>
+    {% unless en_page %}
+      <section id="english" lang="en">
+        <h2>{{ item.title_en }}</h2>
+        <p>{{ item.answer_en }}</p>
+        {% if translated %}
+          <a class="text-link" href="{{ en_path | relative_url }}" hreflang="en">Read the full English guide {% include maker-arrow.html %}</a>
+        {% else %}
+          {% if item.story_en %}<p>{{ item.story_en }}</p>{% endif %}
+          <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
+          <blockquote>“{{ item.say_en }}”</blockquote>
+          {% if item.paid_en %}<h3>Already paid?</h3><p>{{ item.paid_en }}</p>{% endif %}
+          {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
+        {% endif %}
+      </section>
+    {% endunless %}
     <div class="share">
-      <button hidden data-share type="button" class="button secondary">复制本页链接</button>
+      <button hidden data-share type="button" class="button secondary">{% if en_page %}Copy guide link{% else %}复制本页链接{% endif %}</button>
       <span role="status" data-result></span>
     </div>
+    {% if find.related %}
+      <nav class="related-checks" aria-label="{% if en_page %}Related checks{% else %}相关核实步骤{% endif %}">
+        <h2>{% if en_page %}Other payment checks{% else %}你可能也遇过{% endif %}</h2>
+        {% for other in find.related %}
+          {% assign next_guide = site.data.warnings[other] %}
+          {% assign listed = site.data.youtube | where: 'id', next_guide.video | first %}
+          {% if next_guide and listed %}
+            <a href="{{ other | prepend: guide_root | append: '/' | relative_url }}">{% if en_page %}{{ next_guide.title_en }}{% else %}{{ next_guide.title }}{% endif %} {% include maker-arrow.html %}</a>
+          {% endif %}
+        {% endfor %}
+      </nav>
+    {% endif %}
   </div>
   {% include maker-help.html %}
 </article>

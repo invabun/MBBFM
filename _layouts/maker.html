@@ -1,10 +1,32 @@
 <!doctype html>
-<html lang="zh-Hans">
+{% assign en_page = false %}{% if page.lang == 'en' %}{% assign en_page = true %}{% endif %}
+<html lang="{% if en_page %}en{% else %}zh-Hans{% endif %}">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#faf9f3">
     {% seo %}
+    {% if page.panel == 'safety' or page.panel == 'guide' %}
+      {% assign zh_path = page.url | remove_first: '/en/' | prepend: '/' | replace: '//', '/' %}
+      {% assign en_path = zh_path | prepend: '/en' %}
+      {% assign translated = site.pages | where: 'url', en_path | first %}
+      {% if translated %}
+        <link rel="alternate" hreflang="zh-Hans" href="{{ zh_path | absolute_url }}">
+        <link rel="alternate" hreflang="en" href="{{ en_path | absolute_url }}">
+        <link rel="alternate" hreflang="x-default" href="{{ zh_path | absolute_url }}">
+      {% endif %}
+      {% if page.panel == 'guide' %}
+        {% assign home_path = '/before-you-pay/' %}{% assign trail_title = '转账前，等一下' %}
+        {% if en_page %}{% assign home_path = '/en/before-you-pay/' %}{% assign trail_title = 'Before You Pay' %}{% endif %}
+        <script type="application/ld+json">
+        {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+          {"@type":"ListItem","position":1,"name":"MBBFM","item":{{ '/' | absolute_url | jsonify }}},
+          {"@type":"ListItem","position":2,"name":{{ trail_title | jsonify }},"item":{{ home_path | absolute_url | jsonify }}},
+          {"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}
+        ]}
+        </script>
+      {% endif %}
+    {% endif %}
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/maker/mark.svg' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/maker/touch.png' | relative_url }}">
     <link rel="alternate" type="application/atom+xml" title="MBBFM 博客" href="{{ '/feed.xml' | relative_url }}">
@@ -15,20 +37,30 @@
     <script defer src="{{ '/assets/maker/site.js' | relative_url }}?v={{ site.maker_asset_version }}"></script>
   </head>
   <body>
-    <a class="skip" href="#main">跳到正文</a>
+    <a class="skip" href="#main">{% if en_page %}Skip to content{% else %}跳到正文{% endif %}</a>
     {% assign current = page.section | default: page.panel %}
     {% if paginator.page > 1 or page.type == 'tag' or page.type == 'category' %}{% assign current = 'blog' %}{% endif %}
     <header class="wrap site-top">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="MBBFM 首页">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="{% if en_page %}MBBFM home{% else %}MBBFM 首页{% endif %}">
         <img src="{{ '/assets/maker/mark.svg' | relative_url }}" width="42" height="42" alt="">
         <span>MBBFM</span>
       </a>
+      {% if en_page %}
+      <nav aria-label="Navigation">
+        {% for item in site.data.maker.nav %}
+          {% assign target = item.url %}{% if item.id == 'safety' %}{% assign target = '/en/before-you-pay/' %}{% endif %}
+          <a href="{{ target | relative_url }}"{% if current == item.id %} aria-current="{% if page.url == target %}page{% else %}true{% endif %}"{% endif %}>{{ item.title_en | default: item.title }}</a>
+        {% endfor %}
+      </nav>
+      <a class="contact-link" href="#contact">Contact {% include maker-arrow.html tilted=true %}</a>
+      {% else %}
       <nav aria-label="主导航">
         {% for item in site.data.maker.nav %}
           <a href="{{ item.url | relative_url }}"{% if current == item.id %} aria-current="{% if page.url == item.url %}page{% else %}true{% endif %}"{% endif %}>{{ item.title }}</a>
         {% endfor %}
       </nav>
       <a class="contact-link" href="#contact">商务合作 {% include maker-arrow.html tilted=true %}</a>
+      {% endif %}
     </header>
     <main id="main">
       {% if paginator.page > 1 %}
@@ -47,12 +79,12 @@
         <div class="contact-inner">
           <div>
             <p class="kicker" lang="en">Business enquiries</p>
-            <h2>商务合作</h2>
-            <p>有想一起做的项目？欢迎写信给我。</p>
+            {% if en_page %}<h2>Contact Bruce</h2>{% else %}<h2>商务合作</h2>{% endif %}
+            <p>{% if en_page %}For business enquiries, email Bruce.{% else %}有想一起做的项目？欢迎写信给我。{% endif %}</p>
           </div>
           <div class="email">
             <a id="email" href="mailto:{{ site.social.email | escape }}">{{ site.social.email | escape }}</a>
-            <button hidden id="copy" type="button" aria-label="复制商务邮箱" title="复制邮箱">
+            <button hidden id="copy" type="button" aria-label="{% if en_page %}Copy business email{% else %}复制商务邮箱{% endif %}" title="{% if en_page %}Copy email{% else %}复制邮箱{% endif %}">
               <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V3H3v13h2"/></svg>
             </button>
             <span id="copy-result" role="status"></span>
@@ -64,11 +96,11 @@
             <a href="{{ site.data.maker.channel }}" rel="me">YouTube</a>
             <a href="https://github.com/{{ site.github.username }}" rel="me">GitHub</a>
             <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-            <a href="#main" aria-label="回到页顶">回到顶部 ↑</a>
+            <a href="#main" aria-label="{% if en_page %}Back to top{% else %}回到页顶{% endif %}">{% if en_page %}Back to top ↑{% else %}回到顶部 ↑{% endif %}</a>
           </div>
         </div>
       </div>
     </footer>
-    <button type="button" id="refresh-page" hidden>有新版内容，点此刷新</button>
+    <button type="button" id="refresh-page" hidden>{% if en_page %}A newer version is available. Refresh{% else %}有新版内容，点此刷新{% endif %}</button>
   </body>
 </html>

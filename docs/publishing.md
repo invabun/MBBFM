@@ -10,6 +10,12 @@ This is Bruce's personal Jekyll site. GitHub Pages builds the main branch with t
 4. To add a guide, check the official sources and the event, jurisdiction and date. Add a bilingual entry to `_data/warnings.yml` and a matching `before-you-pay/<slug>/index.html`. The slug, case ID and pick's guide key must agree. Keep the direct answer, practical steps, scenario disclaimer and links readable without JavaScript.
 5. Reuse a suitable share image or create a 1200 × 630 image and set `image` in the page front matter. The illustrations are local SVGs under `assets/maker/`. The optional `node tools/share_cards.cjs` command regenerates the committed previews with `@napi-rs/canvas` and a Simplified Chinese font. The production build needs neither Node nor a system font.
 
+### Before You Pay in two languages
+
+Use the same slug in `before-you-pay/<slug>/index.html`, `en/before-you-pay/<slug>/index.html` and the keys of `_data/warnings.yml` and `_data/guide_lookup.yml`. Give the English page its own natural title, description and image alt text. Set `lang: en` and reuse the checked video ID. The shared layout sets the canonical URL, language alternatives and breadcrumbs. The earlier Chinese URLs and their `#english` anchors remain valid.
+
+Keep the immediate answer, three checks, call script, case boundaries and source links in the rendered HTML. In the lookup data, add one real follow-up question and answer in both languages, source labels in the same order as the links, search terms used by readers and related public guide slugs. Use only relevant synonyms. The search runs locally and has no analytics or query URL. Check a realistic question in each target language and try an unrelated search too. Copying a sample only places that sample on the reader’s clipboard.
+
 ## Maintain the journal
 
 - Keep existing filenames, dates and public permalinks. Use a unique slug for every new post. Use Kuala Lumpur time for publication dates.

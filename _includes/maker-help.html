@@ -1,4 +1,14 @@
 <section id="help" class="help">
+  {% if en_page %}
+  <h2>Already transferred money?</h2>
+  <p>Contact your bank immediately using an official channel. Keep the messages and payment records, then report the incident to the police. Don’t email this site any account numbers, identity documents or verification codes.</p>
+  <ul>
+    <li><a href="https://www.malaysia.gov.my/en/categories/safety-community-and-law--order/cybersecurity/nsrc-997-hotline">Malaysia · NSRC <strong>997</strong></a><span>Report online financial fraud urgently</span></li>
+    <li><a href="https://www.scamshield.gov.sg/check-for-scams/scamshield-helpline/">Singapore · ScamShield <strong>1799</strong></a><span>Ask about a suspected scam. File a police report separately.</span></li>
+    <li><a href="https://www.npa.gov.tw/ch/app/faq/view?id=2144&amp;module=faq&amp;serno=A1078837">Taiwan <strong>165</strong></a><span>Anti-fraud advice and reporting</span></li>
+  </ul>
+  <p class="fine">Use the number for your location. <a href="https://www.abm.org.my/safe-online-banking/directory/">Find your Malaysian bank’s fraud hotline</a>.</p>
+  {% else %}
   <h2>已经转账，怀疑被骗了？</h2>
   <p>立即通过银行的官方渠道联系银行，保存聊天和交易记录，尽快报警。请勿把银行账号、身份证件或验证码发到本站邮箱。</p>
   <p lang="en">Contact your bank immediately using its official channels. Keep the messages and transaction records and report the incident to the police. Keep private information out of email to this site.</p>
@@ -7,5 +17,6 @@
     <li><a href="https://www.scamshield.gov.sg/check-for-scams/scamshield-helpline/">新加坡 <span lang="en">Singapore · ScamShield</span> <strong>1799</strong></a><span>咨询查证，报案请另联络警方</span></li>
     <li><a href="https://www.npa.gov.tw/ch/app/faq/view?id=2144&amp;module=faq&amp;serno=A1078837">台湾 <span lang="en">Taiwan</span> <strong>165</strong></a><span>反诈骗咨询专线</span></li>
   </ul>
-  <p class="fine">号码适用于各自所在地区。<a href="https://www.abm.org.my/press-releases/banking-industry-launches-national-scam-awareness-campaign/">查看马来西亚银行公会的建议</a></p>
+  <p class="fine">号码适用于各自所在地区。<a href="https://www.abm.org.my/safe-online-banking/directory/">马来西亚银行公会 · 查各银行防诈热线</a></p>
+  {% endif %}
 </section>

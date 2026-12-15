@@ -56,7 +56,10 @@ pages = root.glob("**/*.html")
 pages.each do |path|
   doc = Nokogiri::HTML5.parse(path.read(encoding: "UTF-8"), max_tree_depth: 700)
   url = "/" + path.relative_path_from(root).to_s.delete_suffix("index.html")
-  abort "Missing shared navigation on #{url}" unless doc.css(".site-top nav a").map { |a| a["href"] } == maker["nav"].map { |i| i["url"] }
+  targets = maker["nav"].map do |entry|
+    url.start_with?("/en/before-you-pay/") && entry["id"] == "safety" ? "/en/before-you-pay/" : entry["url"]
+  end
+  abort "Missing shared navigation on #{url}" unless doc.css(".site-top nav a").map { |a| a["href"] } == targets
   abort "Inconsistent layout on #{url}" unless doc.at_css("link[href^='/assets/maker/site.css?']") &&
     doc.at_css("#contact #email") && doc.css("main h1").one? && !doc.at_css("#sidebar")
   if groups.include?(url)
@@ -92,6 +95,37 @@ warnings.each do |slug, item|
   end
   sources = guide.css(".sources a").map { |a| a["href"] }
   abort "Missing official sources" unless sources.any? && sources.all? { |href| href.start_with?("https://") }
+end
+lookup = load_data.call("guide_lookup")
+abort "Guide search data out of date" unless lookup.keys.sort == warnings.keys.sort
+([""] + warnings.keys).each do |slug|
+  zh = "/before-you-pay/" + (slug.empty? ? "" : "#{slug}/")
+  en = "/en#{zh}"
+  { "zh-Hans" => zh, "en" => en }.each do |lang, url|
+    doc = page.call(url)
+    abort "Incorrect page language on #{url}" unless doc.at_css("html")["lang"] == lang
+    { "zh-Hans" => zh, "en" => en, "x-default" => zh }.each do |code, alt|
+      link = doc.at_css("link[hreflang='#{code}']")
+      abort "Missing alternate #{code} on #{url}" unless link && link["href"] == "https://mbbfm.live#{alt}"
+    end
+    if slug.empty?
+      links = doc.css(".safety-list a[data-item]")
+      abort "No situation search at #{url}" unless links.size == warnings.size && doc.at_css("[data-guides] #guide-query")
+      abort "Missing lookup terms" if links.any? { |a| a["data-aliases"].to_s.strip.empty? || !a["href"].start_with?(url) }
+      next
+    end
+    item, terms = warnings.fetch(slug), lookup.fetch(slug)
+    suffix = lang == "en" ? "_en" : ""
+    source_links = doc.css(".sources a")
+    abort "Source mismatch #{url}" unless source_links.map { |a| a["href"] } == item["sources"].map { |r| r["url"] }
+    abort "Missing English labels #{url}" unless source_links.size == terms.fetch("ref").size
+    abort "Wrong source video #{url}" unless doc.css(".guide-media a").any? { |a| a["href"].include?(item["video"]) }
+    abort "Missing phrase #{url}" unless doc.at_css("[data-phrase-line]").text == item.fetch("say#{suffix}")
+    abort "Missing answer #{url}" unless doc.at_css(".answer").text == item.fetch("answer#{suffix}") && doc.css("#check + ol li").length == 3
+    names = doc.css('script[type="application/ld+json"]').map { |el| JSON.parse(el.text)["@type"] }
+    abort "Missing guide breadcrumb #{url}" unless names.count("BreadcrumbList") == 1
+    abort "Missing related links #{url}" unless doc.css(".related-checks a").size == 2
+  end
 end
 %w[sitemap.xml feed.xml].each do |file|
   Nokogiri::XML((root + file).read) { |config| config.strict.nonet }

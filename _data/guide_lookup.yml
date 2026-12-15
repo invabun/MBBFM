@@ -1,0 +1,54 @@
+cash-on-delivery-parcel:
+  short: "家人代收包裹"
+  en: "COD parcels"
+  question: "家人说有买，为什么还要对运单？"
+  response: "家人等的可能是另一箱。请他先从原订单读出完整运单号，你对着面单看。再查钱付过没有、还要付多少。"
+  qen: "They did order something. Why check the tracking number?"
+  aen: "They may be expecting another box. Compare the full tracking number on this label with the original order. Check whether it was prepaid and how much, if anything, is due."
+  aliases: "货到付款 貨到付款 货到付 幽灵包裹 幽靈包裹 到付 快遞 快递 包裹 代收 代付 取货付款 取貨付款 cod cash on delivery parcel courier delivery bayar semasa terima barang sampai bayar penghantaran bungkusan tracking waybill ninja van package packages prepaid parcels cash-on-delivery unrequested unsolicited bayar depan pintu 运单 運單 未下单 代領 取件"
+  ref: ["The Star, Malaysia · A father paid RM69 for an unexpected parcel, 1 August 2026","Taiwan Criminal Investigation Bureau · A separate report about an unsolicited parcel (PDF, Chinese)","Ninja Van Malaysia · Declining a suspicious parcel","Ninja Van Singapore · Tell family members which packages to expect"]
+  related: ["used-fridge-deposit","school-orders"]
+
+supplier-bank-details:
+  short: "供应商换银行户口"
+  en: "Supplier bank changes"
+  question: "发票号码、金额都对，还要打电话吗？"
+  response: "要。即使邮件里写对了上一笔生意，也不能靠这封邮件确认新户口。请拨旧合约里核实过的电话，找熟悉的经办人确认。"
+  qen: "The invoice number and amount match. Do I still need to call?"
+  aen: "Yes. Accurate details about an earlier delivery do not verify the new bank account. Call a familiar contact on a trusted number from before the change request."
+  aliases: "供应商 供應商 供货商 供貨商 生意合作 收款账号 收款賬號 收款帳號 银行户口 銀行戶口 換帳號 换账号 换户口 银行账号 银行账户 银行帐号 换银行 電郵 變更匯款 發票 BEC invoice supplier vendor email payment account number new bank details change pembekal tukar akaun bank invois pembayaran emel 换帐号 更改银行 更改收款 收款户口 换账户 付款给供应商 invoicing business compromise"
+  ref: ["Singapore Police Force · Requests to change vendors’ payment details, 20 May 2026","Singapore Police Force · Business email compromise, 2 December 2026","Royal Malaysia Police · Business email compromise (Malay)","Changhua County Police, Taiwan · Requests to change payment accounts (Chinese)"]
+  related: ["school-orders","used-fridge-deposit"]
+
+school-orders:
+  short: "学校订餐要垫钱"
+  en: "School orders"
+  question: "学校发来转账截图，可以先替它付供应商吗？"
+  response: "先别垫钱。自己查银行入账记录，再从学校官网找总机，问采购部门是否真有这笔订单、谁负责付款。"
+  qen: "A school sent a payment screenshot. Can I pay its supplier?"
+  aen: "Hold off. Check your own bank records. Call the school using a number you found on its official website. Ask purchasing to confirm the order and who pays the supplier."
+  aliases: "学校 學校 冒充校长 校長 教师 老师 老師 订餐 訂餐 团餐 團餐 午餐 大订单 大單 採購 垫付 墊付 垫钱 墊錢 采购订单 餐厅 餐廳 饮料 飲料 school catering bulk order purchasing teacher lunch advance procurement tempahan sekolah makanan katering pesan minuman 订饭 餐饮 餐飲 大宗订单 冒充学校 校方 餐盒 便當 便当 膳食 饭盒 待入账 bulk-orders"
+  ref: ["Chung Hua Middle School No. 1, Kuching · Impersonation and advance payment requests","Singapore Police Force · Fake bulk orders targeting businesses, 28 July 2025"]
+  related: ["supplier-bank-details","cash-on-delivery-parcel"]
+
+used-fridge-deposit:
+  short: "买二手货先付订金"
+  en: "Second-hand goods"
+  question: "店址查得到，名片也有电话，还要查什么？"
+  response: "另外找店家公开的电话，问店里有没有这位销售员、报过这个价吗、钱该付给谁。只看名片，可能又打回卖家自己那里。"
+  qen: "I found the shop and have a business card. Is that enough?"
+  aen: "Find the shop’s number independently. Ask whether this person works there, whether the shop made that offer and who should receive your payment. A copied card can carry a different phone number."
+  aliases: "冰箱 雪柜 雪櫃 雪橱 冰櫥 冷藏柜 二手 二手貨 二手货 定金 訂金 押金 订金 店家 名片 二手电器 二手家電 预付款 二手买卖 面交 家私 fridge refrigerator used second hand secondhand deposit appliance seller shop facebook marketplace mudah carousell peti sejuk terpakai barang terpakai duit muka penjual 卖家 卖二手 家电 电器 二手买卖 二手家私"
+  ref: ["TVBS, Taiwan · Appliance shop impersonated in Kaohsiung, 20 July 2020 (Chinese)","ScamShield Singapore · Paying securely when shopping online","Singapore Police Force · Requests for delivery fees on free items","Royal Malaysia Police · Unusually cheap online offers"]
+  related: ["cash-on-delivery-parcel","bts-tickets"]
+
+bts-tickets:
+  short: "演唱会让票"
+  en: "Concert tickets"
+  question: "卖家只收原价，也不能买吗？"
+  response: "2026 年 BTS 新加坡站的售票条款也禁止原价转售。其他场次先看各自的官方规则，别凭座位号或订单截图转账。"
+  qen: "What if the seller only wants face value?"
+  aen: "The 2026 BTS Singapore ticket terms also prohibit resale at face value. Other events have their own rules. Check the official terms for the exact show before paying."
+  aliases: "bts 防弹少年团 防彈少年團 演唱会 演唱會 原价票 原價票 票务 黃牛 黄牛 让票 讓票 转票 轉票 门票 門票 假票 代购票 轉讓票 購票 票券 ticketmaster tickets concert resale transfer screenshot singapore seating arirang tiket konsert jual semula ticket screenshots 演唱会门票 買門票 假門票 代购 搶票 concert-ticket event resale"
+  ref: ["Ticketmaster Singapore · 2026 BTS Singapore event and resale rules","Singapore Police Force · BTS concert ticket scams, 10 June 2026"]
+  related: ["used-fridge-deposit","cash-on-delivery-parcel"]

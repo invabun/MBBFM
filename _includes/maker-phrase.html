@@ -1,0 +1,7 @@
+<div class="sample-phrase" data-phrase>
+  <blockquote><span data-phrase-line>{{ include.line | escape }}</span></blockquote>
+  <div class="phrase-action">
+    <button hidden type="button" class="text-link" data-phrase-copy>{% if en_page %}Copy these words{% else %}复制这句话{% endif %}</button>
+    <span role="status" class="fine" data-phrase-result></span>
+  </div>
+</div>

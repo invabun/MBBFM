@@ -1,5 +1,6 @@
 cash-on-delivery-parcel:
   number: '05'
+  captions_en: true
   topic: 货到付款包裹
   title: 家人说有包裹，门口这箱要帮他付钱吗？
   title_en: A parcel for your family. Should you pay at the door?
@@ -43,6 +44,7 @@ cash-on-delivery-parcel:
   paid_en: Keep the box, shipping label, proof of payment and messages. Contact the courier or shopping platform through its official channels straight away. Ask whether it can stop the payment or offer a refund, and report the incident to the police. For a bank or e-wallet payment, contact the provider immediately. Refunds are not guaranteed.
 supplier-bank-details:
   number: "04"
+  captions_en: true
   topic: "商务电邮诈骗"
   title: "供应商换收款账号，我该打给谁核实？"
   title_en: "My supplier emailed new bank details. Who should I call to check?"
@@ -77,6 +79,8 @@ school-orders:
   topic: 学校采购
   title: 学校订 300 份午餐，要餐厅先垫钱买饮料，怎么办？
   title_en: A school wants 300 lunches. Should I pay its drinks supplier first?
+  story_en: The menu is settled. Then the caller asks for a drink you don’t sell and offers a supplier’s number. They send a transfer screenshot but want you to pay the supplier right away. The school order and the request for money need separate checks.
+  note_en: The order for 300 meals and the drinks are illustrative. In Kuching, Chung Hua Middle School No. 1 has warned businesses that people were placing orders in its name. It said it had reported similar activity to police the previous year.
   video: b4C7dWpZ6V4
   cover: lunch
   answer: 先别垫钱。自己找学校官网上的总机，转接负责采购的人，核实订单和付款安排。别用对方发来的号码查证。
@@ -91,7 +95,7 @@ school-orders:
       en: Check your own bank records. A screenshot proves little, and even a payment does not verify a third party.
   say: 您好，我接到一笔以贵校名义订的 300 份午餐。能转接采购负责人，让我核对订单和付款方式吗？
   say_en: Could you put me through to purchasing? I’d like to verify a lunch order placed in the school’s name and confirm who pays.
-  note: 300 份午餐和饮料是模拟情境，未指涉任何实际下单的学校。
+  note: 300 份午餐和饮料是模拟情境。马来西亚古晋中华第一中学在 2025 年发布通告，提醒商家有人冒用学校名义订货，并说前一年遇到类似情况时已报警。
   sources:
     - label: 古晋中华第一中学 · 防范诈骗提醒
       url: https://chms1.edu.my/2025/%E9%98%B2%E8%8C%83%E8%AF%88%E9%AA%97%E6%8F%90%E9%86%92/
@@ -136,6 +140,8 @@ bts-tickets:
   title_en: Can I get into BTS in Singapore with a seller’s order screenshot?
   video: lW3Ff1juJQE
   video_en: b2Qiwn2NsNg
+  story_en: The price looks fair. The seller shows a seat number and an order. Even a genuine screenshot could be sent to several buyers. Only the ticketing terms for that event can tell you whether resale is allowed.
+  note_en: This example covers the 2026 BTS WORLD TOUR ‘ARIRANG’ in Singapore. Look up the specific rules for any other date, city or event.
   cover: ticket
   answer: 不能靠截图确认入场资格。2026 年 BTS 新加坡站的官方条款禁止转售，原价转让也包括在内。别向私下卖家转账，先查官方售票页。
   answer_en: No. A screenshot does not prove admission. The 2026 BTS Singapore shows prohibit resale even at face value. Check the authorised ticketing page before paying.

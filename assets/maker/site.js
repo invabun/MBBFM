@@ -6,8 +6,26 @@
     return value.normalize('NFKC').toLocaleLowerCase().replace(/[.\-/]/g, ' ').trim();
   }
 
+  const inEnglish = document.documentElement.lang === 'en';
+  // Only the safety directory uses phrase matching. Never transmit search terms.
+  function guideScore(query, text, aliases) {
+    const phrase = normal(query).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+    if (!phrase) return query.trim() ? 0 : 1;
+    if (text.includes(phrase)) return 100;
+    const tokens = new Set(phrase.replace(/(\p{Script=Han})/gu, ' $1 ').split(/\s+/));
+    let score = 0;
+    for (const term of aliases) {
+      if (term.length < 2 || ['on', 'semasa', 'money', 'pay', 'order'].includes(term)) continue;
+      if (/\p{Script=Han}/u.test(term) ? phrase.includes(term) : tokens.has(term)) {
+        score += Math.min(5, term.length);
+      }
+    }
+    return score;
+  }
+
   for (const index of document.querySelectorAll('[data-index]')) {
     const tools = index.querySelector('[data-controls]');
+    const guides = index.hasAttribute('data-guides');
     const input = tools.querySelector('input[type="search"]');
     const fullText = tools.querySelector('[data-full-text]');
     const buttons = Array.from(index.querySelectorAll('[data-filter]'));
@@ -16,6 +34,7 @@
     const items = Array.from(index.querySelectorAll('[data-item]'), el => ({
       el,
       topic: el.dataset.topic,
+      aliases: guides ? new Set(normal(el.dataset.aliases || '').split(/\s+/)) : null,
       text: normal(el.textContent + ' ' + el.dataset.keywords)
     }));
     let filter = '';
@@ -24,9 +43,11 @@
     function refresh() {
       const terms = normal(input.value).split(/\s+/).filter(Boolean);
       let count = 0;
-      for (const {el, topic, text, body, original} of items) {
+      const scores = guides && items.map(i => guideScore(input.value, i.text, i.aliases));
+      const minScore = guides && Math.max(1, Math.max(...scores) * 0.58);
+      for (const [i, {el, topic, text, body, original}] of items.entries()) {
         const missing = terms.filter(word => !text.includes(word));
-        const show = (!filter || filter === topic) && (!missing.length ||
+        const show = guides ? scores[i] >= minScore : (!filter || filter === topic) && (!missing.length ||
           (fullText?.checked && loaded && missing.every(word => body.includes(word))));
         el.hidden = !show;
         if (loaded) {
@@ -43,6 +64,8 @@
       }
       buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === filter)));
       matches.textContent = loading ? '正在载入正文…' : count + ' ' + index.dataset.unit;
+      if (guides && inEnglish && count === 1) matches.textContent = '1 guide';
+      if (guides) index.querySelector('[data-reset]').hidden = !input.value;
       empty.hidden = loading || count !== 0;
     }
     // Load the existing static index only on request. Search terms stay local.
@@ -94,15 +117,19 @@
         await navigator.clipboard.writeText(value);
         message.textContent = success;
       } catch {
-        message.textContent = '请手动复制';
+        message.textContent = inEnglish ? 'Please copy the text manually.' : '请手动复制';
       }
       timer = setTimeout(() => { message.textContent = ''; }, 3000);
     });
   }
   enableCopy(document.querySelector('#copy'), document.querySelector('#copy-result'),
-    document.querySelector('#email').textContent.trim(), '邮箱已复制');
+    document.querySelector('#email').textContent.trim(), inEnglish ? 'Email copied' : '邮箱已复制');
   enableCopy(document.querySelector('[data-share]'), document.querySelector('[data-result]'),
-    location.origin + location.pathname, '链接已复制');
+    location.origin + location.pathname, inEnglish ? 'Link copied' : '链接已复制');
+  for (const group of document.querySelectorAll('[data-phrase]')) {
+    enableCopy(group.querySelector('[data-phrase-copy]'), group.querySelector('[data-phrase-result]'),
+      group.querySelector('[data-phrase-line]').textContent.trim(), inEnglish ? 'Copied' : '已复制');
+  }
 
   // Readers coming from the original blog may use Chirpy's offline cache.
   // Offer the same refresh action without interrupting a search or a reading.
