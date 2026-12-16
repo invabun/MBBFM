@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      changed_urls: ${{ steps.discovery.outputs.urls }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -34,6 +36,17 @@ jobs:
         env:
           JEKYLL_ENV: "production"
 
+      - name: Check published links, metadata and sitemap
+        run: bundle exec ruby tools/check_maker.rb _site
+
+      - name: Prepare IndexNow for changed public pages
+        if: github.ref == 'refs/heads/main'
+        id: discovery
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.MBBFM_INDEXNOW_KEY }}
+        run: python3 tools/indexnow.py prepare
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -49,3 +62,18 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Check out the submission tool
+        if: needs.build.outputs.changed_urls
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: tools
+
+      - name: Notify IndexNow after deployment
+        if: needs.build.outputs.changed_urls
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.MBBFM_INDEXNOW_KEY }}
+          CHANGED_URLS: ${{ needs.build.outputs.changed_urls }}
+        run: python3 tools/indexnow.py submit

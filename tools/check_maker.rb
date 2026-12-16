@@ -51,11 +51,33 @@ stories = maker.fetch("journal").keys
 promoted = nav.fetch("safety").css("#journal .log a").map { |a| a["href"] }
 abort "Journal references do not match the safety page" unless promoted == stories && (stories - posts).empty?
 
+# Every sitemap URL must have exactly one public, indexable HTML destination.
+origin = "https://mbbfm.live"
+robots = (root + "robots.txt").read
+abort "Missing sitemap directive" unless robots.lines.map(&:strip).include?("Sitemap: #{origin}/sitemap.xml")
+abort "All crawlers blocked" if robots.match?(%r{^Disallow:\s*/\s*$}i)
+sitemap = Nokogiri::XML((root + "sitemap.xml").read) { |cfg| cfg.strict.nonet }
+locations = sitemap.xpath("//s:url/s:loc", "s" => "http://www.sitemaps.org/schemas/sitemap/0.9").map(&:text)
+abort "Duplicate sitemap locations" unless locations.uniq == locations
+canonicals = []
+home = nav.fetch("home")
+website = home.css('script[type="application/ld+json"]').map { |el| JSON.parse(el.text) }.select { |data| data["@type"] == "WebSite" }
+abort "Wrong site identity" unless website.one? && website.first.values_at("name", "url") == ["MBBFM", "#{origin}/"]
+abort "Missing Google verification" unless home.at_css('head meta[name="google-site-verification"]')&.[]("content").to_s.length > 0
+
 # Cover generated archive pages, pagination and 404, as well as hand-written tabs.
 pages = root.glob("**/*.html")
 pages.each do |path|
   doc = Nokogiri::HTML5.parse(path.read(encoding: "UTF-8"), max_tree_depth: 700)
   url = "/" + path.relative_path_from(root).to_s.delete_suffix("index.html")
+  noindex = doc.css('head meta[name="robots"]').any? { |meta| meta["content"].to_s.match?(/\b(noindex|none)\b/i) }
+  abort "Unexpected indexing directive at #{url}" if noindex != (url == "/404.html")
+  unless noindex
+    hrefs = doc.css('head link[rel="canonical"]').map { |link| link["href"] }
+    abort "Canonical mismatch at #{url}" unless hrefs.one? && URI::DEFAULT_PARSER.unescape(hrefs.first) == origin + url
+    canonicals << hrefs.first
+    abort "Missing page title on #{url}" unless doc.css("head title").one? && !doc.at_css("head title").text.strip.empty?
+  end
   targets = maker["nav"].map do |entry|
     url.start_with?("/en/before-you-pay/") && entry["id"] == "safety" ? "/en/before-you-pay/" : entry["url"]
   end
@@ -73,6 +95,8 @@ pages.each do |path|
   abort "Blogger styles on #{url}" if doc.at_css(".prose [style], .prose style")
   abort "Historical notice mismatch on #{url}" unless !!doc.at_css(".journal-note") == stories.include?(url)
 end
+abort "Sitemap and public URLs differ" unless locations.sort == canonicals.sort
+puts "Verified #{locations.size} unique sitemap URLs, indexing directives and site identity."
 puts "Checked shared layout on #{pages.size} pages, #{groups.size} tag groups and #{stories.size} journal links."
 topics = maker.fetch("topics").flat_map { |group| group.fetch("keys") }
 abort "Video topic mismatch" unless (topics - (ids - archived)).empty? && topics.uniq == topics
@@ -127,7 +151,5 @@ abort "Guide search data out of date" unless lookup.keys.sort == warnings.keys.s
     abort "Missing related links #{url}" unless doc.css(".related-checks a").size == 2
   end
 end
-%w[sitemap.xml feed.xml].each do |file|
-  Nokogiri::XML((root + file).read) { |config| config.strict.nonet }
-end
+Nokogiri::XML((root + "feed.xml").read) { |config| config.strict.nonet }
 puts "Verified #{posts.size} articles, #{selection.size} selected videos, #{warnings.size} guides, canonical URLs, contact links, social images and feeds."

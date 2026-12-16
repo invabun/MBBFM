@@ -18,7 +18,8 @@
     <h3>{{ headline | escape }}</h3>
   </a>
   {% if feature.guide %}
-    <a class="guide-link" href="{{ feature.guide | prepend: '/before-you-pay/' | append: '/' | relative_url }}">查看核实步骤 {% include maker-arrow.html %}</a>
+    {% assign guide_topic = site.data.guide_lookup[feature.guide].short %}
+    <a class="guide-link" href="{{ feature.guide | prepend: '/before-you-pay/' | append: '/' | relative_url }}">{{ guide_topic | escape }}，怎么查？ {% include maker-arrow.html %}</a>
   {% elsif feature.notes %}
     <a class="guide-link" href="{{ feature.notes | relative_url }}">看拍摄手记和时间点 {% include maker-arrow.html %}</a>
   {% endif %}

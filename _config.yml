@@ -17,10 +17,14 @@ timezone: Asia/Kuala_Lumpur
 title: MBBFM # the main title
 maker_asset_version: 4
 
-tagline: Bruce 的个人站 # it will display as the subtitle
+tagline: Made by Bruce from Malaysia · 防骗提醒、生活故事与科普
 
 description: >- # used by seo meta and the atom feed
   我是来自马来西亚的 Bruce。我把生活中遇到的疑问拍成视频，分享转账前能用上的防骗提醒，也在这里保存从 2009 年开始写的日志。
+
+author:
+  name: Bruce
+  url: https://mbbfm.live/about/
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -45,7 +49,7 @@ social:
 
 # Site Verification Settings
 webmaster_verifications:
-  google: # fill in your Google verification code
+  google: "gFAuIB0WcqKiYE0EYjtktbGvNiQoj_2C_DHqhCRcqGE"
   bing: # fill in your Bing verification code
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
@@ -147,6 +151,8 @@ pwa:
       # - "/example"  # URLs match `<SITE_URL>/example/*` will not be cached by the PWA
 
 paginate: 10
+paginate_path: "/page:num/"
+seo_paginator_message: "第 %<current>s 页 · "
 
 # The base URL of your site
 baseurl: ""
@@ -194,6 +200,8 @@ defaults:
     values:
       layout: maker
       permalink: /:title/
+      seo:
+        type: CollectionPage
 
 sass:
   style: compressed

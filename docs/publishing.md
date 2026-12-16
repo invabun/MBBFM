@@ -43,3 +43,11 @@ When working on the offline cache, also run `node tools/check_worker.cjs _site` 
 The test script recreates the generated `_site` directory. Run `bash tools/run.sh` for a local preview. Test on a phone-sized viewport and a desktop. Open a post, a featured video and both languages of each new guide. Check the email and copy buttons. Inspect the staged diff, especially video IDs and external URLs.
 
 After the authorized release, verify the workflow and [live site](https://mbbfm.live/) including a deep link and the HTTPS redirect. To undo a release, revert the corresponding content commit on the current branch and deploy the revert. Do not reset the branch or remove the custom domain.
+
+## Search discovery
+
+Keep the public Google verification tag in `_config.yml`. Check the [HTTPS property](https://search.google.com/search-console?resource_id=https%3A%2F%2Fmbbfm.live%2F) for page indexing and actual search queries. Submit the [sitemap](https://mbbfm.live/sitemap.xml) once. Google can reread it as the site changes. Use URL inspection for a few important pages, not the entire archive.
+
+Build from full Git history. The search metadata hook uses the site files and the two guide pages to date changes. When substantially revising an existing guide only in shared data, update `last_modified_at` on the affected language pages with the actual edit time, including the time zone. Remove a stale manual override when the page changes again. Do not reset dates for a deployment.
+
+On main, Pages checks that the sitemap matches the indexable pages. It builds the IndexNow proof from the repository secret `MBBFM_INDEXNOW_KEY` and compares new and updated URLs with the previous live sitemap. After deployment it checks the public sitemap and proof before notifying IndexNow. Keep the proof value out of Git and logs. Check the notification step for HTTP 200 (received) or 202 (received pending key verification). Neither guarantees indexing. A notification failure does not roll back the site.
