@@ -19,5 +19,7 @@
   </a>
   {% if feature.guide %}
     <a class="guide-link" href="{{ feature.guide | prepend: '/before-you-pay/' | append: '/' | relative_url }}">查看核实步骤 {% include maker-arrow.html %}</a>
+  {% elsif feature.notes %}
+    <a class="guide-link" href="{{ feature.notes | relative_url }}">看拍摄手记和时间点 {% include maker-arrow.html %}</a>
   {% endif %}
 </article>

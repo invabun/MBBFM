@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none">
+  <title>A large 3D printer with cracks running across its glass bed</title>
+  <path fill="#ffd18d" d="M0 0h480v270H0z"/>
+  <circle cx="227" cy="146" r="159" fill="#ffedbe"/>
+  <path fill="#ee9566" d="M0 201q161-25 480-14v83H0z"/>
+  <ellipse cx="243" cy="234" rx="208" ry="18" fill="#c36e53"/>
+  <g stroke="#191c2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#69728a" d="M96-9h20v160H96zm273 0h20v160h-20z"/>
+    <path fill="#191c2b" d="M66 19h352v16H66z"/>
+    <path stroke="#bbc7d3" stroke-width="3" d="M71 24h340"/>
+    <path fill="#625e81" d="m52 196 69-73 240-3 68 77v26c-98 12-275 12-377-1z"/>
+    <path fill="#25273c" d="M41 188 110 99h262l68 89v19l-209 9-190-9z"/>
+    <path fill="#69beb9" d="M40 181 110 94h262l68 87v13l-201 9-199-9z"/>
+    <path fill="#b9f4ee" d="M40 181 110 94h262l68 87-201 9z"/>
+    <path d="m100 145 25-31h68m142 49 57-3-24-32M91 164l45 2" stroke="white" stroke-width="6"/>
+    <g stroke-width="2.8">
+      <path d="m187 95 30 22-4 10 32 8 30 16 35 2 59 31m-95-90-6 16-23 25-27 9-68 3-61 36m106 5 13-22 37-31 65-17 43-3 19-18m-133 93 12-19-6-36-64-8-92-7m324 40-60-7-23-13-75-5"/>
+      <path d="m208 166-12-13 22-9-8-6 3-11m112 30-15-4 20-13 8-9-28-13 13-24m-172 53 8-13 23-7 3-13-17-19m163 81-21-23m-42-43-21 2-11-17" stroke-width="1.8"/>
+      <path fill="#498c9c" d="m219 129 29-3 28 8-11 9-30-1z"/>
+    </g>
+    <path fill="#ffc047" d="M142 75h27v13l-13 13-14-13z"/>
+    <rect x="112" y="2" width="86" height="73" rx="10" fill="#fa785e"/>
+    <path d="M176 14h11v45h-11z" fill="#e55243" stroke-width="2.8"/>
+    <circle cx="145" cy="38" r="23" fill="#faf9f3"/>
+    <path d="M144 21c1 9 9 13 17 9M129 46c9-2 12-6 15-15m11 21c-6-10-8-11-17-12" stroke-width="6"/>
+    <circle cx="145" cy="38" r="5" fill="#879eb6"/>
+    <path d="m265 80 17-30m4 34 20-12m-74 6-6-19" stroke-width="5"/>
+    <path d="M100 215h25m9 0h11" stroke="#d4fd71"/>
+    <path fill="#c2f4ee" d="m45 240 23-15 15 18zm357-2 36-16-9 22zm-25 12 9-13 12 8z"/>
+  </g>
+</svg>

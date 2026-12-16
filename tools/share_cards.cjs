@@ -29,6 +29,7 @@ async function main() {
     ['supplier', 'supplier', 'Before You Pay   /   04', '供应商换账号，', '打给谁确认？', '收到新账号，打回旧号码。'],
     ['lunch', 'lunch', 'Before You Pay   /   03', '学校大单，', '要先垫钱？', '识别假冒学校采购'],
     ['fridge', 'fridge', 'Before You Pay   /   02', '二手冰箱，', '先付订金？', '店是真的，卖家呢？'],
+    ['glass-bed', 'glass-bed', 'Workshop notes   /   3D printing', '刚取下打印件，', '玻璃就碎了', '大号打印机上的一整片玻璃。'],
     ['ticket', 'ticket', 'Before You Pay   /   01', 'BTS 原价票，', '截图可信吗？', '新加坡站 · 演唱会假票']
   ];
   for (const [name, graphic, caption, one, two, bottom] of cards) {

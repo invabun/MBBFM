@@ -1,0 +1,56 @@
+---
+layout: maker
+section: videos
+title: 取下打印件，整片玻璃都碎了｜3D 打印实拍
+description: 大号 3D 打印机的玻璃平台，早有几处小缺口。这回取下打印件，整片玻璃碎了。Bruce 分享事后实拍、原声和四个片段的时间点。
+video_id: cusP1OYP37g
+moments:
+  - { seconds: 0, label: 到底是哪台打印机？ }
+  - { seconds: 16, label: 我为什么在平台上铺玻璃？ }
+  - { seconds: 35, label: 凑近看，玻璃裂成什么样了？ }
+  - { seconds: 46, label: 地上那一箱，扫完了吗？ }
+image:
+  path: /assets/maker/share-glass-bed.jpg
+  width: 1200
+  height: 630
+  alt: 3D 打印机上布满裂纹的玻璃平台示意图。
+---
+{% assign film = site.data.youtube | where: 'id', page.video_id | first %}
+<article class="wrap inner detail">
+  <nav class="trail" aria-label="视频导航">
+    <a href="{{ '/youtube/' | relative_url }}">← 全部视频</a>
+    <a href="#english" lang="en">English ↓</a>
+  </nav>
+  <div class="intro-guide">
+    <div>
+      <p class="kicker">我遇到的问题　·　3D 打印</p>
+      <h1>取下打印件，整片玻璃都碎了</h1>
+      <p class="answer">以前这里崩一点，那里缺一角。我想过它迟早会碎，没想到这么快。</p>
+      <div class="actions">
+        <a class="button primary" href="{{ film.url | escape }}" rel="noopener noreferrer" target="_blank">在 YouTube 看现场 {% include maker-arrow.html tilted=true %}</a>
+        <a class="text-link" href="#moments">跳到片段 ↓</a>
+      </div>
+      <div class="guide-media"><span class="fine">2026.11.23 实拍 · 英文原声，中英字幕</span></div>
+    </div>
+    <img src="{{ '/assets/maker/glass-bed.svg' | relative_url }}" width="480" height="270" alt="打印机玻璃平台开裂的示意图">
+  </div>
+  <div class="reader">
+    <h2>为什么要铺这块玻璃？</h2>
+    <p>这台打印机够大，我得想办法让整个打印面够平。我就在平台上铺了一块玻璃。</p>
+    <p>拍的时候，玻璃已经碎了。我怀疑是有个地方粘得太牢。不过，单看这些裂纹，还说不准到底是什么原因。</p>
+    <p>凑近一看，嘿，碎得还挺漂亮。再看看地上那只纸箱。都扫了这么多了，还得接着扫。</p>
+    <h2 id="moments">想看哪一段？</h2>
+    <p>点时间，从那一段开始看。</p>
+    <ul class="sources">
+      {% for mark in page.moments %}
+        <li><a href="https://www.youtube.com/watch?v={{ film.id }}&amp;t={{ mark.seconds }}s" rel="noopener noreferrer" target="_blank">00:{{ mark.seconds | prepend: "0" | slice: -2, 2 }}　{{ mark.label }} {% include maker-arrow.html tilted=true %}</a></li>
+      {% endfor %}
+    </ul>
+    <section id="english" lang="en">
+      <h2>One print off, one glass bed gone</h2>
+      <p>I laid glass on this big 3D printer to get a flat surface. A few chips had already come off the edges. I figured it might break one day. I just didn’t think it would be this soon.</p>
+      <p>I suspect the print stuck a little too well in one spot. I only filmed the aftermath, so the footage can’t tell us for sure. Look at that box on the floor. That’s how much I’d swept up, and there was still more to go.</p>
+      <p><a href="{{ film.url | escape }}" rel="noopener noreferrer" target="_blank">Watch with my original workshop audio {% include maker-arrow.html tilted=true %}</a></p>
+    </section>
+  </div>
+</article>
