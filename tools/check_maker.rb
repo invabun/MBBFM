@@ -60,6 +60,7 @@ sitemap = Nokogiri::XML((root + "sitemap.xml").read) { |cfg| cfg.strict.nonet }
 locations = sitemap.xpath("//s:url/s:loc", "s" => "http://www.sitemaps.org/schemas/sitemap/0.9").map(&:text)
 abort "Duplicate sitemap locations" unless locations.uniq == locations
 canonicals = []
+metadata = { "title" => {}, 'meta[name="description"]' => {} }
 home = nav.fetch("home")
 website = home.css('script[type="application/ld+json"]').map { |el| JSON.parse(el.text) }.select { |data| data["@type"] == "WebSite" }
 abort "Wrong site identity" unless website.one? && website.first.values_at("name", "url") == ["MBBFM", "#{origin}/"]
@@ -76,7 +77,13 @@ pages.each do |path|
     hrefs = doc.css('head link[rel="canonical"]').map { |link| link["href"] }
     abort "Canonical mismatch at #{url}" unless hrefs.one? && URI::DEFAULT_PARSER.unescape(hrefs.first) == origin + url
     canonicals << hrefs.first
-    abort "Missing page title on #{url}" unless doc.css("head title").one? && !doc.at_css("head title").text.strip.empty?
+    metadata.each do |selector, seen|
+      elements = doc.css("head #{selector}")
+      value = (elements.first&.[]("content") || elements.first&.text).to_s.strip
+      abort "Expected one nonempty #{selector} on #{url}" unless elements.one? && !value.empty?
+      warn "Shared #{selector} on #{seen[value]} and #{url}" if seen.key?(value)
+      seen[value] = url
+    end
   end
   targets = maker["nav"].map do |entry|
     url.start_with?("/en/before-you-pay/") && entry["id"] == "safety" ? "/en/before-you-pay/" : entry["url"]

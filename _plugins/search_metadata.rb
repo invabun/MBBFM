@@ -28,7 +28,7 @@ module MakerSearch
   def self.archive(page, entries, name)
     months = entries.map(&:date).minmax.map { |date| date.strftime("%Y 年 %-m 月") }.uniq
     sample = entries.first(2).map { |post| "《#{post.data['title'].to_s.strip}》" }.join("、")
-    page.data["description"] = "Bruce 的#{name}，#{months.join(' 至 ')}，共 #{entries.size} 篇。包括#{sample}。"
+    page.data["description"] = "#{name}收录了 Bruce 在 #{months.join('至 ')}写的 #{entries.size} 篇日志，包括#{sample}。"
     page.data["seo"] = { "type" => "CollectionPage" }
     page.data["image"] ||= "/assets/maker/share-bruce.jpg"
   end
@@ -61,9 +61,10 @@ Jekyll::Hooks.register :site, :pre_render do |site|
     if page.is_a?(Jekyll::Page) && page.pager && page.pager.page > 1
       entries = page.pager.posts
       page.data["title"] = "Bruce 的博客 · #{entries.first.date.strftime('%Y 年 %-m 月')}"
-      MakerSearch.archive(page, entries, "博客日志")
+      MakerSearch.archive(page, entries, "本页")
     elsif page.is_a?(Jekyll::Archives::Archive) && !page.posts.empty?
-      MakerSearch.archive(page, page.posts, "「#{page.title}」日志")
+      page.data["title_category"] = "博客标签"
+      MakerSearch.archive(page, page.posts, "「#{page.title}」标签下")
     elsif page.data["case_id"]
       # The two language pages share their checks and sources. Adding another
       # case to the YAML or editing its template need not change this pair.

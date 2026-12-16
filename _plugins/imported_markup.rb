@@ -124,6 +124,12 @@ Jekyll::Hooks.register :posts, :post_convert do |post|
   # post or inline script source three more times in the page metadata.
   if post.data["description"].to_s.empty?
     preview = doc.xpath(".//text()[not(ancestor::script)]").map(&:text).join.gsub(/[[:space:]]+/, " ").strip
+    # Some entries are just a player or a linked thumbnail. A homepage
+    # description tells readers nothing about the video in the archive.
+    if preview.empty? && doc.at_css('iframe[src*="youtube.com/embed/"], a[href*="youtube.com/watch"]')
+      date = post.date.strftime("%Y 年 %-m 月 %-d 日")
+      preview = "Bruce 在 #{date}的日志中分享了视频《#{post.data.fetch('title').strip}》。"
+    end
     post.data["description"] = preview.length > 140 ? "#{preview[0, 139]}…" : preview unless preview.empty?
   end
   post.content = doc.to_html
