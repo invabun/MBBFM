@@ -1,0 +1,7 @@
+#AOCI-ROOT-MANIFEST: 1
+#Format-Version: cognition-volumes/v1
+#Locale: en-US
+#Project: MBBFM is a Chinese Jekyll publication built with Chirpy. It serves a custom homepage, blog, topic and archive listings and a video feed.
+#Global-Invariants: Preserve article permalinks and the Asia/Kuala_Lumpur publishing timezone. Use Git for individual posts and media. Review feed rewrites. Keep project instructions outside generated pages. A push to main or a manually dispatched Pages workflow can publish.
+#Volume: id=meta kind=meta path=aoci.meta.txt format=meta-v1 depends=- state=enabled
+#Volume: id=code kind=code path=aoci.code.txt format=object-fras-v2 depends=meta state=enabled

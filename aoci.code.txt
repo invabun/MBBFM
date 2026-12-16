@@ -1,0 +1,137 @@
+#AOCI-CODE-VOLUME: 1
+
+===/<repository>/===
+.editorconfig[FC4T]: F:Specifies UTF-8, LF, two-space indentation and file-specific style rules. | R:- | A:- | S:Markdown preserves trailing spaces.
+.gitattributes[FC5T]: F:Sets text and binary behavior plus explicit line endings for scripts and the agent map. | R:code:AGENTS.md | A:- | S:Preserve the shell and Windows command file exceptions.
+.gitignore[FC4T]: F:Excludes dependency caches, local editor state and generated Jekyll output. | R:code:Gemfile | A:_site, Gemfile.lock | S:Review newly tracked public assets separately.
+.gitmodules[FC5T]: F:Declares the upstream Chirpy static-assets repository for assets/lib. | R:code:_config.yml | A:assets/lib | S:Confirm a gitlink and the self-host setting before relying on a checked-out assets directory.
+.nojekyll[FV4T]: F:Marks direct Pages content to bypass the default Jekyll pass. | R:code:.github/workflows/pages-deploy.yml | A:- | S:The Actions workflow still builds the site explicitly.
+AGENTS.md[SG9T]: F:Routes editorial, template and publication tasks to the maker panels, content inputs and verification steps. | R:code:docs/skills/operate-mbbfm/SKILL.md,code:docs/publishing.md,code:_layouts/maker.html | A:develop, case_id, maker | S:Main pushes and manual Pages runs can publish. Confirm the exact release and keep private media out of Git.
+CNAME[FV6T]: F:Declares the publication's custom domain. | R:code:_config.yml | A:mbbfm.live | S:Confirm the live Pages domain separately from source configuration.
+Gemfile[FV7T]: F:Declares Chirpy, Nokogiri, HTMLProofer and platform-specific Ruby dependencies. | R:code:.github/workflows/pages-deploy.yml,code:tools/test.sh | A:jekyll-theme-chirpy, nokogiri, html-proofer | S:Keep build and validation gems compatible with the workflow Ruby version.
+LICENSE[SC4T]: F:Records the starter project's MIT licensing terms. | R:code:README.md | A:- | S:Preserve the original copyright and permission notice.
+README.md[SG6T]: F:Links the publication operating guide and explains the Chirpy starter layout and theme usage. | R:code:docs/skills/operate-mbbfm/SKILL.md,code:Gemfile | A:- | S:Use the repository configuration and workflow for current publishing behavior.
+_config.yml[FC9M]: F:Sets locale, timezone, site URLs, maker panels, asset version, pagination and Jekyll exclusions. | R:code:_layouts/maker.html,code:assets/maker/site.css,code:.github/workflows/pages-deploy.yml | A:maker_asset_version, defaults, timezone, exclude | S:Preserve published paths. Exclude project instructions and AOCI files from the published artifact.
+index.html[EU8T]: F:Selects the home panel and sets metadata for the publication root. | R:code:_layouts/maker.html,code:_includes/maker-home.html | A:home, / | S:Keep the homepage canonical URL distinct from paginated lists.
+
+===/<repository>/.devcontainer/===
+devcontainer.json[FV5T]: F:Selects a Jekyll development image with editor extensions and a post-create script. | R:code:.devcontainer/post-create.sh | A:postCreateCommand | S:Its Git trust configuration is scoped to the container workspace.
+post-create.sh[XV5T]: F:Bootstraps shell plugins and formatting tools in the development container. | R:code:.devcontainer/devcontainer.json | A:- | S:Changes shell configuration and fetches external tools. Run only inside the intended container.
+
+===/<repository>/.github/workflows/===
+pages-deploy.yml[OV9T]: F:Builds with full history, checks the public site and deploys the Pages artifact before optional indexing. | R:code:tools/check_maker.rb,code:tools/indexnow.py,code:_config.yml,code:Gemfile | A:push, main, workflow_dispatch, github-pages | S:A main push or manual dispatch can publish. Keep IndexNow proof material out of Git. Failed notification does not undo the deployment.
+
+===/<repository>/_data/===
+contact.yml[FU5T]: F:Defines contact options for the theme sidebar. | R:code:_includes/sidebar.html,code:_config.yml | A:contact | S:Check the active layout before changing contact links.
+guide_lookup.yml[FL8T]: F:Provides bilingual questions, answers, search aliases and compact labels keyed by guide slug. | R:code:_data/warnings.yml,code:_includes/maker-safety.html,code:_includes/maker-guide.html | A:question, response, short, en | S:Use the same case key as the page and warning data. Keep translated labels paired with their source links.
+maker.yml[FB9T]: F:Maps navigation and journal links, featured video cards, topic membership and archive-only IDs. | R:code:tools/fetch_youtube.py,code:_includes/maker-home.html,code:_includes/maker-videos.html | A:channel, nav, journal, picks, archive_only, topics | S:Every listed video must resolve to a public feed item. Keep archive-only IDs out of the visible selection.
+share.yml[FC5T]: F:Defines social sharing platforms, icons and URL templates for articles. | R:code:_config.yml | A:platforms, TITLE, URL | S:Retain placeholder spelling for the theme replacement step.
+warnings.yml[FB9M]: F:Supplies bilingual Before You Pay cases, checklists, video links, response scripts and sources. | R:code:_data/guide_lookup.yml,code:_includes/maker-guide.html,code:_includes/maker-safety.html | A:case_id, before-you-pay | S:Verify guidance against current official sources. Both language pages share the case key and need accurate dates after substantive changes.
+
+===/<repository>/_includes/===
+maker-about.html[AU5T]: F:Presents the author and public channel link. | R:code:_data/maker.yml | A:channel | S:-
+maker-archives.html[AU7T]: F:Builds the journal timeline from dated entries grouped into archive sections. | R:code:_includes/maker-entry.html,code:_tabs/archives.md | A:site.posts | S:Keep dated article links stable across pagination changes.
+maker-arrow.html[LU4T]: F:Provides the shared inline arrow graphic for navigation. | R:code:_layouts/maker.html | A:- | S:-
+maker-blog.html[AU7T]: F:Renders the journal listing, heading and search controls. | R:code:_includes/maker-search.html,code:_includes/maker-entry.html,code:_tabs/blog.md | A:site.posts | S:Keep the original article list readable when scripts are unavailable.
+maker-card.html[AU7T]: F:Renders a public video tile with optional featured artwork and a matching guide link. | R:code:_data/maker.yml,code:_data/guide_lookup.yml,code:_includes/maker-play.html | A:clip, pick, topic | S:Match featured artwork and related guides to the exact public video ID.
+maker-chapter.html[AU7T]: F:Shows a serial chapter, original link and navigation through its series. | R:code:_layouts/maker.html,code:assets/maker/chapter.css | A:series, chapter, original_url | S:Keep chapter navigation aligned with the published sequence.
+maker-entry.html[AU6T]: F:Renders one linked journal row with optional personal-history labeling. | R:code:_data/maker.yml,code:_includes/maker-blog.html | A:maker.journal | S:Journal labels depend on the established public permalink.
+maker-group.html[AU6T]: F:Displays the current category or tag archive and its article entries. | R:code:_layouts/maker.html,code:_includes/maker-entry.html | A:page.posts, page.type | S:-
+maker-guide.html[AU9S]: F:Builds an individual bilingual case page with checks, example phrases, public video and sources. | R:code:_data/warnings.yml,code:_data/guide_lookup.yml,code:_includes/maker-phrase.html,code:_includes/maker-help.html | A:case_id, en_page, help | S:Retain an actionable text version without scripts or video playback. Match the corresponding case and language before rendering source labels.
+maker-help.html[AU8T]: F:Displays language-specific help and reporting information on safety pages. | R:code:_includes/maker-guide.html,code:_includes/maker-safety.html | A:help, en_page | S:Verify jurisdiction, official links and dates before changing contact information.
+maker-home.html[AU8T]: F:Assembles the introduction, featured public videos and recent journal entries. | R:code:_data/maker.yml,code:_includes/maker-card.html,code:_includes/maker-entry.html | A:maker.picks, site.data.youtube | S:Require a corresponding public feed ID for every featured item.
+maker-pages.html[AU6T]: F:Renders paginated journal pages with article links and navigation. | R:code:_layouts/maker.html,code:_includes/maker-entry.html | A:paginator | S:Check earlier and later page destinations after changing pagination.
+maker-phrase.html[AU6T]: F:Shows an escaped sample phrase with a progressively enabled copy control. | R:code:_includes/maker-guide.html,code:assets/maker/site.js | A:line, data-phrase, data-phrase-line | S:Keep the phrase legible and selectable without clipboard access.
+maker-play.html[LU4T]: F:Supplies the inline play icon on linked public video previews. | R:code:_includes/maker-card.html | A:- | S:-
+maker-post.html[AU8T]: F:Renders journal content, attribution, tags, share links and adjacent entries. | R:code:_data/maker.yml,code:_plugins/imported_markup.rb,code:_data/share.yml | A:page.url, page.tags, page.previous | S:Preserve original public links and use journal labels only for the corresponding personal accounts.
+maker-safety.html[AU9T]: F:Lists the bilingual Before You Pay cases, help links, video references and personal journal examples. | R:code:_data/warnings.yml,code:_data/guide_lookup.yml,code:_includes/maker-help.html,code:assets/maker/site.js | A:en_page, maker.journal | S:Keep historical accounts separate from current guidance. Each case must have working language-specific links without JavaScript.
+maker-search.html[AU7T]: F:Builds the optional local query input and topic selectors. | R:code:assets/maker/site.js,code:_data/maker.yml | A:data-controls, search, include.topics | S:Keep controls hidden until local filtering is available.
+maker-tags.html[AU6T]: F:Renders the topic directory linking to individual tag archives. | R:code:_tabs/tags.md,code:_includes/maker-group.html | A:site.tags | S:-
+maker-videos.html[AU8T]: F:Renders the public video catalogue with topic filtering and featured card metadata. | R:code:_data/maker.yml,code:_includes/maker-search.html,code:_includes/maker-card.html,code:tools/fetch_youtube.py | A:site.data.youtube, topics, archive_only | S:Exclude archived IDs from visible cards without removing them from the feed history.
+sidebar.html[AU5S]: F:Renders the theme sidebar, contact links and tab navigation. | R:code:_data/contact.yml,code:_layouts/maker.html | A:site.data.contact | S:The maker layout has its own navigation and footer.
+
+===/<repository>/_plugins/===
+imported_markup.rb[LU8S]: F:Rewrites imported archive links and normalizes Blogger formatting at render time. | R:code:_plugins/imported_routes.rb,code:_includes/maker-post.html | A:pre_render, Nokogiri | S:Resolve final public destinations after collision handling. Preserve fragments, user content and explicit image descriptions.
+imported_routes.rb[DR8T]: F:Assigns stable dated URLs to colliding Blogger slugs before rendering. | R:code:_plugins/imported_markup.rb,code:tools/check_maker.rb | A:post_read, permalink | S:Preserve established public winners and explicit permalinks. Never use render order to settle collisions.
+search_metadata.rb[DO8T]: F:Derives article, guide and archive metadata from Git history and page relationships. | R:code:docs/publishing.md,code:tools/check_maker.rb,code:.github/workflows/pages-deploy.yml | A:MakerSearch, history, archive, last_modified_at | S:Use full history. Do not substitute build times for content dates. Honor accurate manual dates for changes to shared guide data.
+
+===/<repository>/_tabs/===
+about.md[EU7T]: F:Sets metadata and selects the author profile panel. | R:code:_layouts/maker.html,code:_includes/maker-about.html | A:about, /about/ | S:Preserve the established tab URL when changing labels.
+archives.md[EU7T]: F:Sets metadata and selects the dated archive panel. | R:code:_layouts/maker.html,code:_includes/maker-archives.html | A:archives, /archives/ | S:Preserve the established tab URL when changing labels.
+before-you-pay.md[EU7T]: F:Sets metadata and selects the Chinese Before You Pay directory panel. | R:code:_layouts/maker.html,code:_includes/maker-safety.html | A:safety, /before-you-pay/ | S:Preserve the established tab URL when changing labels.
+blog.md[EU7T]: F:Sets metadata and selects the journal listing panel. | R:code:_layouts/maker.html,code:_includes/maker-blog.html | A:blog, /blog/ | S:Preserve the established tab URL when changing labels.
+tags.md[EU7T]: F:Sets metadata and selects the tag directory panel. | R:code:_layouts/maker.html,code:_includes/maker-tags.html | A:tags, /tags/ | S:Preserve the established tab URL when changing labels.
+youtube.md[EU7T]: F:Sets metadata and selects the public video catalogue panel. | R:code:_layouts/maker.html,code:_includes/maker-videos.html | A:videos, /youtube/ | S:Preserve the established tab URL when changing labels.
+
+===/<repository>/docs/skills/operate-mbbfm/===
+SKILL.md[SW8T]: F:Defines the editorial checklist for journal posts, videos and bilingual guides. | R:code:docs/publishing.md,code:tools/fetch_youtube.py,code:tools/check_maker.rb,code:.github/workflows/pages-deploy.yml | A:--video-id, archive_only, last_modified_at | S:Use the public channel as the video source and preserve the historical archive. A preview does not authorize publishing.
+
+===/<repository>/tools/===
+check_maker.rb[TQ9S]: F:Checks generated pages, bilingual URLs, links, metadata and sitemap destinations offline. | R:code:.github/workflows/pages-deploy.yml,code:_layouts/maker.html,code:_plugins/search_metadata.rb | A:_site, sitemap.xml | S:Run after building. Every sitemap URL must identify exactly one indexable page.
+check_worker.cjs[TQ7T]: F:Simulates service worker registration and network, cache and offline responses with Node. | R:code:docs/publishing.md | A:check, emit, _site | S:Use the generated worker. Confirm current responses, real 404s, offline fallback and cache scope without a browser profile.
+download_images.py[XW6S]: F:Downloads supported remote images and rewrites successful references in local posts to assets/img/blog. | R:code:tools/import_blogspot.py | A:url_to_filename, download_image, process_post, main | S:Review both post and asset changes. Failed downloads should keep the existing URL.
+fetch_youtube.py[II8T]: F:Validates the channel Atom feed and merges selected public video entries into the local YAML archive. | R:code:_data/maker.yml,code:_includes/maker-videos.html,code:docs/publishing.md | A:rows, merge, select_public, --video-id | S:Preserve older entries missing from the recent feed. Check the requested public ID and review the diff before publication.
+find_avatar.py[XU4T]: F:Inspects a remote page for profile-image and avatar candidates. | R:code:_config.yml | A:- | S:Outputs candidates only. Review the selected asset and its rights separately.
+find_channel.py[XN4T]: F:Extracts candidate YouTube channel IDs from channel page HTML. | R:code:tools/find_channel2.py | A:- | S:A page can reference several unrelated channels.
+find_channel2.py[XN4T]: F:Probes candidate channel feeds and compares publication names or feed titles. | R:code:tools/fetch_youtube.py | A:- | S:Review matches before changing the generator's channel ID.
+import_blogspot.py[XW7S]: F:Converts external blog entries into dated Jekyll posts with front matter and slugged filenames. | R:code:tools/download_images.py,code:_config.yml | A:fetch_all_posts, slugify, get_post_url_slug, convert_entry, main | S:Filename collisions receive numeric suffixes. A rerun can introduce duplicate articles, so review the import diff separately.
+indexnow.py[IO8T]: F:Compares sitemaps, prepares the public proof in the artifact and submits changed URLs after deployment. | R:code:.github/workflows/pages-deploy.yml,code:docs/publishing.md | A:prepare, submit, sitemap, fetch | S:Use approved main runs only. Keep the private proof value out of Git and logs. Receipt does not guarantee indexing.
+run.sh[OV5T]: F:Starts Jekyll with live reload, a configurable host and optional production mode. | R:code:Gemfile,code:_config.yml | A:bundle exec jekyll | S:Enables polling when it detects a Docker environment.
+share_cards.cjs[XV6T]: F:Generates static sharing images from local illustrations, text and fonts. | R:code:docs/publishing.md,code:_data/warnings.yml | A:art, main | S:Regenerate only intended previews. Keep image dimensions and front matter synchronized.
+test.sh[TQ8T]: F:Builds the production site using the selected config and base URL and runs HTMLProofer on local links. | R:code:_config.yml,code:Gemfile | A:read_baseurl, htmlproofer | S:Recreates _site and disables external checks. Confirm external article and video destinations separately.
+
+===/<repository>/_layouts/===
+maker.html[AU9S]: F:Builds the shared header, navigation, language links and footer and selects a panel from page metadata. | R:code:_data/maker.yml,code:assets/maker/site.css,code:assets/maker/site.js,code:_config.yml | A:page.panel, page.section, page.lang, maker_asset_version | S:Check the pager, group archives and 404 as well as explicit panels. Preserve alternative language links.
+
+===/<repository>/assets/===
+404.html[EU6T]: F:Provides a missing-page message and navigation back to the publication. | R:code:_layouts/maker.html,code:tools/check_maker.rb | A:/404.html | S:Keep the error page out of the sitemap.
+
+===/<repository>/assets/maker/===
+chapter.css[FU5T]: F:Styles the serial chapter reading panel and its navigation. | R:code:_includes/maker-chapter.html,code:assets/maker/site.css | A:chapter | S:Check chapter-specific styles separately from standard posts.
+site.css[FU7L]: F:Styles navigation, responsive listings, videos, guides and reading panels. | R:code:_layouts/maker.html,code:assets/maker/chapter.css | A:maker_asset_version | S:Test shared components on narrow screens and in both languages.
+site.js[AU8S]: F:Filters videos, guides and journal entries, loads optional article text and enables copying of sample phrases. | R:code:_includes/maker-search.html,code:_includes/maker-phrase.html,code:_includes/maker-safety.html | A:normal, guideScore, refresh, enableCopy | S:Keep search terms local. Title filtering needs to work when the optional body index is unavailable.
+
+===/<repository>/before-you-pay/bts-tickets/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for concert tickets. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/bts-tickets/index.html | A:case_id, bts-tickets | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/before-you-pay/cash-on-delivery-parcel/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for unexpected COD parcels. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/cash-on-delivery-parcel/index.html | A:case_id, cash-on-delivery-parcel | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/before-you-pay/overseas-job-offer/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for overseas job offers. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/overseas-job-offer/index.html | A:case_id, overseas-job-offer | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/before-you-pay/school-orders/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for school purchase orders. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/school-orders/index.html | A:case_id, school-orders | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/before-you-pay/supplier-bank-details/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for supplier account changes. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/supplier-bank-details/index.html | A:case_id, supplier-bank-details | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/before-you-pay/used-fridge-deposit/===
+index.html[EU7T]: F:Selects the Chinese case, title and share image for used appliance deposits. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:en/before-you-pay/used-fridge-deposit/index.html | A:case_id, used-fridge-deposit | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/docs/===
+publishing.md[SW9T]: F:Explains article imports, video selection, parallel language pages, local checks and search metadata. | R:code:docs/skills/operate-mbbfm/SKILL.md,code:_data/maker.yml,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:tools/check_maker.rb | A:case_id, archive_only, last_modified_at, IndexNow | S:Use full history. For substantial data-only guide edits, set accurate modification dates on both language pages.
+
+===/<repository>/en/before-you-pay/bts-tickets/===
+index.html[EU7T]: F:Selects the English case, title and share image for concert tickets. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/bts-tickets/index.html | A:case_id, bts-tickets | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/en/before-you-pay/cash-on-delivery-parcel/===
+index.html[EU7T]: F:Selects the English case, title and share image for unexpected COD parcels. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/cash-on-delivery-parcel/index.html | A:case_id, cash-on-delivery-parcel | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/en/before-you-pay/===
+index.html[EU8T]: F:Defines the English guide directory and its search metadata. | R:code:_includes/maker-safety.html,code:_tabs/before-you-pay.md | A:safety, en, /en/before-you-pay/ | S:Retain the paired Chinese page and its original URL.
+
+===/<repository>/en/before-you-pay/overseas-job-offer/===
+index.html[EU7T]: F:Selects the English case, title and share image for overseas job offers. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/overseas-job-offer/index.html | A:case_id, overseas-job-offer | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/en/before-you-pay/school-orders/===
+index.html[EU7T]: F:Selects the English case, title and share image for school purchase orders. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/school-orders/index.html | A:case_id, school-orders | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/en/before-you-pay/supplier-bank-details/===
+index.html[EU7T]: F:Selects the English case, title and share image for supplier account changes. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/supplier-bank-details/index.html | A:case_id, supplier-bank-details | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/en/before-you-pay/used-fridge-deposit/===
+index.html[EU7T]: F:Selects the English case, title and share image for used appliance deposits. | R:code:_includes/maker-guide.html,code:_data/warnings.yml,code:_data/guide_lookup.yml,code:before-you-pay/used-fridge-deposit/index.html | A:case_id, used-fridge-deposit | S:Keep both language paths aligned with the same case key and maintain accurate content dates.
+
+===/<repository>/youtube/glass-bed/===
+index.html[EU6T]: F:Links the glass-bed video to timestamped moments and a standalone article. | R:code:_layouts/maker.html,code:_includes/maker-play.html | A:video_id, moments | S:Keep timestamps and links paired with the intended public video.
