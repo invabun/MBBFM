@@ -1,3 +1,26 @@
+overseas-job-offer:
+  short: 出国做工
+  en: Overseas job offers
+  question: 我查到酒店是真的，中介还给了机票，为什么不能放心？
+  response: 酒店有这家分店，也可能有人冒名招聘。请人事部核对你的聘书和中介的名字。只问「酒店有没有请人」还不够。
+  qen: The hotel exists and the ticket is real. What could still be wrong?
+  aen: Someone may be using the hotel’s name. Ask HR to check your exact offer and the name of your recruiter. A general vacancy is only part of the answer.
+  aliases: 出国做工 出国打工 海外招聘 海外求职 假招聘 高薪招聘 包机票 国外工作 缅北 缅甸 诈骗园区 人口贩运 中介 聘书 酒店 厨师 马来西亚 外交部 使领馆 出國工作 海外求職 海外打工 包機票 人口販運 緬北 緬甸 詐騙園區 假職缺 海外高薪 overseas job offer scam fake recruiter hotel work abroad free ticket trafficking Myanmar kerja luar negara tawaran palsu tiket percuma ejen pekerjaan penipuan JTKSM 出国找工 出国找工作 出国工作 工作地点 机票 招聘中介 介绍所 职业介绍所 招工 招聘 詐騙集團 出國找工作 機票 應徵 高薪徵才 flight recruitment employer agency bekerja majikan
+  ref:
+  - Southeast Net via Fujian government · The Mingxi rescue, 28 September 2023 (Chinese)
+  - Malaysian Foreign Ministry · A separate group returned from Myawaddy in December 2025
+  - JTKSM · Check a Peninsular Malaysian employment agency licence
+  - JTKSM · Licence categories and overseas placement
+  - Ministry of Foreign Affairs · Malaysian missions abroad
+  - US Federal Trade Commission · Contact the employer independently
+  - Zhejiang · Misuse of workers’ identities for SIM registration (Chinese)
+  - Jempol police · Five cases involving messages from compromised accounts (Malay)
+  - Batu Pahat · Police investigation into private-image blackmail (Chinese)
+  - Singapore Police Force · Five men arrested on suspicion of money mule activities
+  related:
+  - school-orders
+  - used-fridge-deposit
+
 cash-on-delivery-parcel:
   short: "家人代收包裹"
   en: "COD parcels"

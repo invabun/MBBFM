@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+<title>Check the employer before boarding for an overseas job</title>
+<path fill="#f6c37a" d="M0 0h480v270H0z"/><circle cx="231" cy="145" r="161" fill="#ffe1ad"/><path fill="#e99c65" d="M0 200Q131 228 268 203T480 197v73H0Z"/><ellipse cx="242" cy="234" rx="143" ry="13" fill="#bc6145" opacity=".43"/>
+<g transform="rotate(-6 238 139)" stroke="#152b3c" stroke-linejoin="round" stroke-width="6">
+<rect x="125" y="202" rx="8" width="30" height="31" fill="#17384b"/><rect x="309" y="202" rx="8" width="30" height="31" fill="#17384b"/>
+<path d="M186 77V50Q186 37 198 37H262Q274 37 274 50V77" fill="none" stroke-width="12"/>
+<rect x="95" y="67" width="275" height="151" rx="26" fill="#dc603c"/>
+<rect x="91" y="61" width="276" height="147" rx="24" fill="#ff8860"/>
+<path d="M138 62V207M316 62V207" stroke-width="17"/><g fill="#ffe377" stroke-width="4"><rect x="120" y="110" width="36" height="23" rx="5"/><rect x="298" y="110" width="36" height="23" rx="5"/></g>
+<circle fill="#fff8de" cx="229" cy="136" r="57"/><circle fill="#318b92" stroke="none" cx="229" cy="136" r="48"/>
+<path fill="#fff9e5" stroke="none" d="M193 130h27l-9-27h9l18 27h19q16 6 0 12h-19l-18 27h-9l9-27h-27l-7 9h-5l5-15-5-15h5z" transform="rotate(-35 229 136)"/>
+</g>
+<g transform="rotate(12 360 74)" stroke="#182d3e" stroke-width="5"><rect x="307" y="32" width="128" height="73" rx="11" fill="#fff8dd"/><path d="M325 56h45M325 71h24M383 34v70" stroke-dasharray="48 1"/><path d="M404 53v35M413 53v35" stroke-width="7"/></g>
+<path d="M43 110q40-63 106-70" stroke="#b07342" stroke-width="4" stroke-dasharray="8 8" fill="none"/>
+</svg>

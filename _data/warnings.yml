@@ -1,3 +1,57 @@
+overseas-job-offer:
+  number: '06'
+  video: vOpbdXbsxeM
+  captions_en: true
+  topic: 海外招聘与人身安全
+  title: 出国做工，机票都收到了，怎么查这份工？
+  title_en: The plane ticket is real. Is the job abroad real too?
+  cover: overseas-job
+  answer: 先别急着出发。自己找酒店或公司的官网总机，转人事部问清楚有没有这个职位、在哪个地点做工、有没有委托这位中介。机票只能说明有人安排了行程。
+  answer_en: Before you travel, look up the employer’s main number yourself. Ask HR to confirm the vacancy, the actual work location and the recruiter’s authority. A ticket only tells you that someone arranged a trip.
+  check_title: 出发前，先做这三件事
+  check_title_en: Three checks before you travel
+  steps:
+  - zh: 先拿到雇主全名、分店地址和书面聘书。自己找到雇主官网上的总机，请总机转人事部。招聘信息里的电话、网址或二维码先放一边。
+    en: Get the employer’s full name, branch address and written offer. Find the main number on the employer’s own site and ask for HR. Set aside any number, link or QR code in the job ad.
+  - zh: 请人事部核对这份聘书、职位、工作地点和中介。若通过西马职业介绍所，另到 JTKSM 名录查执照号码、类别、有效期和状态。B、C 类范围包括海外安置。中介持牌也要查这份工。
+    en: Ask HR to check your letter, role, location and recruiter. For an agency in Peninsular Malaysia, check its licence number, category, expiry and status in the JTKSM directory. Categories B and C cover overseas placement. Verify the particular job as well.
+  - zh: 把核实结果和行程交给信任的人。查不到职位，或临时要你改去别的国家、地点，先停下来重新联系雇主。资料没核实前，先别交护照资料或上车出发。
+    en: Share your checked itinerary with someone you trust. If HR cannot confirm the job, or the destination suddenly changes, pause and check again. Wait before sharing passport details or getting into a vehicle.
+  say: 你好，请转人事部。我收到一份厨师聘书。请问你们有请这职位吗？在哪间分店上班？这位中介是你们委托的吗？
+  say_en: Could you put me through to HR? I received an offer to work as a cook. Are you hiring for that role? Which branch is it at? Did you appoint this recruiter?
+  story: 2023 年福建明溪警方解救的一名男子说，原本有人请他去泰国酒店做厨师，连机票都寄来了。他飞到曼谷后辗转到了缅甸，先在酒店做工，后来被卖进诈骗园区，被要求骗人，无法自由离开。最终他获救回国。
+  story_en: A man rescued with help from Mingxi police in China in 2023 described receiving a ticket for a hotel job in Thailand. After flying to Bangkok, he eventually worked in a hotel in Myanmar. He was later sold to a scam compound, pressured to defraud people and prevented from leaving. He was rescued and returned home.
+  note: 影片开场的零付款是假设。报道提到家属后来曾经付钱。片中人物、机票和路线是示意。马来西亚外交部另有一份通报，20 名在缅甸妙瓦底获救的大马人于 2025 年 12 月返马。这是另一批人。
+  note_en: The opening question about paying nothing is hypothetical. The man’s family later paid money. The ticket, route and characters are illustrations. Separately, Malaysia’s Foreign Ministry reported that 20 Malaysians rescued in Myawaddy, Myanmar, returned home in December 2025.
+  help_label: 已在国外？
+  help_label_en: Already abroad?
+  action_title: 人在海外，发现地点不对怎么办？
+  action_title_en: Already abroad and the location has changed?
+  action: 先顾自身安全。身处危险时，在安全的情况下联系当地紧急服务。马来西亚人也可以联系最近的大马使领馆。安全时把所在位置和原行程私下告诉可信任的亲友。别把护照、号码或行踪贴在公开留言里。
+  action_en: Prioritise your safety. If you are in danger, contact local emergency services when it is safe to do so. Malaysians can also contact the nearest Malaysian mission. When safe, share your location and planned route privately with someone you trust. Keep travel details and documents out of public posts.
+  sources_title: 个案、执照查询及海外求助
+  sources:
+  - label: 东南网 · 福建明溪警方解救被骗到缅甸的厨师（2023 年 9 月 28 日）
+    url: https://gxt.fujian.gov.cn/zwgk/ztjj/wxdgl/djzldxwlxxwffzzxxd/202309/t20230928_6266250.htm
+  - label: 马来西亚外交部 · 20 名大马人从妙瓦底获救返马（2025 年 12 月）
+    url: https://www.kln.gov.my/web/guest/post/20-malaysian-victims-of-job-scam-syndicates-in-myanmar-safely-repatriated
+  - label: 西马劳工局 JTKSM · 私人职业介绍所名录
+    url: https://jtksm.gov.my/aps-directory/aps_eng.html
+  - label: 西马劳工局 JTKSM · 执照类别及适用范围
+    url: https://jtksm.gov.my/en/frequently-asked-questions/private-employment-agencies
+  - label: 马来西亚外交部 · 驻外机构联系方式
+    url: https://www.kln.gov.my/web/guest/overseas-missions
+  - label: 美国联邦贸易委员会 · 用自己找到的公司电话核实招聘
+    url: https://consumer.ftc.gov/consumer-alerts/2023/08/scammers-impersonate-well-known-companies-recruit-fake-jobs-linkedin-other-job-platforms
+  - label: 浙江 · 冒用务工人员身份开卡的典型案例
+    url: https://m.thepaper.cn/newsDetail_forward_18920406
+  - label: 森美兰仁保 · 冒充熟人借钱的五宗调查
+    url: https://www.sinarharian.com.my/ampArticle/702081
+  - label: 柔佛峇株巴辖 · 私密影像勒索案的警方调查
+    url: https://www.orientaldaily.com.my/news/society/2022/09/13/511960
+  - label: 新加坡警方 · 五名男子涉嫌参与钱骡活动被捕
+    url: https://www.police.gov.sg/media-hub/news/2025/05/20250530_five_men_arrested_for_suspected_involvement_in_money_mule_activities
+
 cash-on-delivery-parcel:
   number: '05'
   captions_en: true

@@ -6,7 +6,7 @@
 <article class="wrap inner detail">
   <nav class="trail" aria-label="{% if en_page %}Guide links{% else %}指南导航{% endif %}">
     <a href="{{ guide_root | relative_url }}">← {% if en_page %}Before You Pay{% else %}全部防骗提醒{% endif %}</a>
-    <a href="{% if item.paid %}#paid{% else %}#help{% endif %}">{% if en_page %}Already paid?{% elsif item.paid %}已经付钱了？{% else %}已经转账了？{% endif %}</a>
+    {% if item.action %}<a href="#action">{% if en_page %}{{ item.help_label_en }}{% else %}{{ item.help_label }}{% endif %}</a>{% else %}<a href="{% if item.paid %}#paid{% else %}#help{% endif %}">{% if en_page %}Already paid?{% elsif item.paid %}已经付钱了？{% else %}已经转账了？{% endif %}</a>{% endif %}
   </nav>
   <div class="intro-guide">
     <div>
@@ -33,7 +33,7 @@
     <img src="{{ item.cover | prepend: '/assets/maker/' | append: '.svg' | relative_url }}" width="480" height="270" alt="">
   </div>
   <div class="reader">
-    <h2 id="check">{% if en_page %}Three things to check before paying{% else %}付款前，先做这三件事{% endif %}</h2>
+    <h2 id="check">{% if en_page %}{{ item.check_title_en | default: 'Three things to check before paying' }}{% else %}{{ item.check_title | default: '付款前，先做这三件事' }}{% endif %}</h2>
     <ol>{% for step in item.steps %}<li>{% if en_page %}{{ step.en }}{% else %}{{ step.zh }}{% endif %}</li>{% endfor %}</ol>
     <h2 id="say">{% if en_page %}What to say{% else %}可以这样说{% endif %}</h2>
     {% if en_page %}{% assign line = item.say_en %}{% else %}{% assign line = item.say %}{% endif %}
@@ -55,6 +55,10 @@
       <h2>{% if en_page %}{{ find.qen }}{% else %}{{ find.question }}{% endif %}</h2>
       <p>{% if en_page %}{{ find.aen }}{% else %}{{ find.response }}{% endif %}</p>
     {% endif %}
+    {% if item.action %}
+      <h2 id="action">{% if en_page %}{{ item.action_title_en }}{% else %}{{ item.action_title }}{% endif %}</h2>
+      <p>{% if en_page %}{{ item.action_en }}{% else %}{{ item.action }}{% endif %}</p>
+    {% endif %}
     <h2>{% if en_page %}What happened?{% else %}事情是怎么发生的？{% endif %}</h2>
     <p>{% if en_page %}{{ item.story_en }}{% else %}{{ item.story }}{% endif %}</p>
     <p class="fine">{% if en_page %}{{ item.note_en }}{% else %}{{ item.note }}{% endif %}</p>
@@ -74,6 +78,7 @@
           {% if item.story_en %}<p>{{ item.story_en }}</p>{% endif %}
           <ol>{% for step in item.steps %}<li>{{ step.en }}</li>{% endfor %}</ol>
           <blockquote>“{{ item.say_en }}”</blockquote>
+          {% if item.action_en %}<h3>{{ item.action_title_en }}</h3><p>{{ item.action_en }}</p>{% endif %}
           {% if item.paid_en %}<h3>Already paid?</h3><p>{{ item.paid_en }}</p>{% endif %}
           {% if item.note_en %}<p class="fine">{{ item.note_en }}</p>{% endif %}
         {% endif %}
@@ -85,7 +90,7 @@
     </div>
     {% if find.related %}
       <nav class="related-checks" aria-label="{% if en_page %}Related checks{% else %}相关核实步骤{% endif %}">
-        <h2>{% if en_page %}Other payment checks{% else %}你可能也遇过{% endif %}</h2>
+        <h2>{% if en_page %}Related guides{% else %}你可能也遇过{% endif %}</h2>
         {% for other in find.related %}
           {% assign next_guide = site.data.warnings[other] %}
           {% assign listed = site.data.youtube | where: 'id', next_guide.video | first %}
