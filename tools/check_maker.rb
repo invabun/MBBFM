@@ -93,6 +93,13 @@ pages.each do |path|
     hrefs = doc.css('head link[rel="canonical"]').map { |link| link["href"] }
     abort "Canonical mismatch at #{url}" unless hrefs.one? && URI::DEFAULT_PARSER.unescape(hrefs.first) == origin + url
     canonicals << hrefs.first
+    graph = JSON.parse(doc.at_css('head script[type="application/ld+json"]').text)
+    image = graph["image"]
+    if image.is_a?(Hash)
+      abort "Invalid schema image at #{url}" unless image["@type"] == "ImageObject" && !image.key?("alt")
+      alt = doc.at_css('meta[property="og:image:alt"]')&.[]("content")
+      abort "Missing image description at #{url}" if alt && image["description"] != alt
+    end
     metadata.each do |selector, seen|
       elements = doc.css("head #{selector}")
       value = (elements.first&.[]("content") || elements.first&.text).to_s.strip
