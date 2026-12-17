@@ -1,7 +1,7 @@
 <article class="wrap inner about">
-  <header class="page-title">
+  <header id="bruce" class="page-title">
     <div>
-      <p class="kicker" lang="en">Made by Bruce from Malaysia</p>
+      <p class="kicker" lang="en">{{ site.channel_name | escape }}</p>
       <h1>我是 Bruce，少沣。</h1>
       <p>我在马来西亚生活。遇上想不通的事，就写下来，或拍成一段视频。</p>
     </div>
@@ -15,7 +15,8 @@
     <p>我身边的人也遇到过诈骗。真轮到自己时，面对一笔难得的大订单、一张等了很久的门票，一句“要小心”往往帮不上忙。</p>
     <p>所以我想做一百个<a href="{{ '/before-you-pay/' | relative_url }}">“转账前，等一下”</a>的小故事。每次讲清一个容易忽略的细节，让你在按下确认之前，知道应该问谁、怎么问。</p>
     <h2>找到我</h2>
-    <p>看看我在 <a href="{{ site.data.maker.channel }}" rel="me">YouTube</a> 和 <a href="https://github.com/{{ site.github.username }}" rel="me">GitHub</a> 做的东西。想合作，欢迎<a href="#contact">给我写信</a>。</p>
+    <p>我的 YouTube 频道叫 <a href="{{ site.data.maker.channel }}" rel="me" lang="en">{{ site.channel_name | escape }}</a>。把这五个词的首字母连起来，就是 MBBFM。频道账号是 <span lang="en">@MBBFM</span>。</p>
+    <p>也可以看看我在 <a href="https://github.com/{{ site.github.username }}" rel="me">GitHub</a> 做的东西。想合作，欢迎<a href="#contact">给我写信</a>。</p>
     <blockquote>無論你是第幾個腳印，感謝你的時間。</blockquote>
   </div>
 </article>

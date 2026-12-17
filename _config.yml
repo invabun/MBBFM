@@ -15,6 +15,7 @@ timezone: Asia/Kuala_Lumpur
 # ↓ --------------------------
 
 title: MBBFM # the main title
+channel_name: Made by Bruce from Malaysia
 maker_asset_version: 4
 
 tagline: Made by Bruce from Malaysia · 防骗提醒、生活故事与科普
@@ -24,6 +25,7 @@ description: >- # used by seo meta and the atom feed
 
 author:
   name: Bruce
+  alternate_names: ["少沣", "@MBBFM"]
   url: https://mbbfm.live/about/
 
 # Fill in the protocol & hostname for your site.

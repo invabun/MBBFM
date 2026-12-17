@@ -62,8 +62,24 @@ abort "Duplicate sitemap locations" unless locations.uniq == locations
 canonicals = []
 metadata = { "title" => {}, 'meta[name="description"]' => {} }
 home = nav.fetch("home")
-website = home.css('script[type="application/ld+json"]').map { |el| JSON.parse(el.text) }.select { |data| data["@type"] == "WebSite" }
-abort "Wrong site identity" unless website.one? && website.first.values_at("name", "url") == ["MBBFM", "#{origin}/"]
+icons = home.css('head link[rel="icon"]').map { |link| link["href"] }
+abort "Missing site icon" unless icons.include?("/favicon.ico") && icons.all? { |path| (root + path.delete_prefix("/")).file? }
+identity = lambda do |doc, type|
+  graphs = doc.css('script[type="application/ld+json"]').map { |el| JSON.parse(el.text) }
+  abort "Expected a single #{type} identity" unless graphs.one? && graphs.first["@type"] == type
+  graphs.first
+end
+website = identity.call(home, "WebSite")
+brand = "Made by Bruce from Malaysia"
+abort "Wrong site identity" unless website.values_at("name", "alternateName", "url") == ["MBBFM", brand, "#{origin}/"]
+about = nav.fetch("about")
+profile = identity.call(about, "ProfilePage")
+person = profile.fetch("mainEntity")
+abort "Wrong profile" unless person.values_at("@type", "name", "url") == ["Person", "Bruce", "#{origin}/about/"]
+abort "Mismatched author" unless website.dig("author", "@id") == person["@id"] && person["@id"] == "#{origin}/about/#bruce"
+abort "Profile does not match the channel" unless person.fetch("sameAs").include?(maker.fetch("channel")) &&
+  about.at_css("#bruce") && about.at_css("main").text.include?(brand) &&
+  person.fetch("alternateName").all? { |name| about.at_css("main").text.include?(name) }
 abort "Missing Google verification" unless home.at_css('head meta[name="google-site-verification"]')&.[]("content").to_s.length > 0
 
 # Cover generated archive pages, pagination and 404, as well as hand-written tabs.

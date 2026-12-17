@@ -5,7 +5,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#faf9f3">
-    {% seo %}
+    {% if page.url == '/' or page.url == '/about/' %}{% maker_identity %}{% else %}{% seo %}{% endif %}
     {% if page.url == '/404.html' %}<meta name="robots" content="noindex">{% endif %}
     {% if page.panel == 'safety' or page.panel == 'guide' %}
       {% assign zh_path = page.url | remove_first: '/en/' | prepend: '/' | replace: '//', '/' %}
@@ -28,7 +28,8 @@
         </script>
       {% endif %}
     {% endif %}
-    <link rel="icon" type="image/svg+xml" href="{{ '/assets/maker/mark.svg' | relative_url }}">
+    <link rel="icon" type="image/x-icon" sizes="180x180" href="{{ '/favicon.ico' | relative_url }}">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/maker/mark.svg' | relative_url }}">
     <link rel="apple-touch-icon" href="{{ '/assets/maker/touch.png' | relative_url }}">
     <link rel="alternate" type="application/atom+xml" title="MBBFM 博客" href="{{ '/feed.xml' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/maker/site.css' | relative_url }}?v={{ site.maker_asset_version }}">
@@ -92,7 +93,7 @@
           </div>
         </div>
         <div class="signoff">
-          <span lang="en">© {{ site.time | date: '%Y' }} Made by Bruce from Malaysia</span>
+          <span lang="en">© {{ site.time | date: '%Y' }} {{ site.channel_name | escape }}</span>
           <div>
             <a href="{{ site.data.maker.channel }}" rel="me">YouTube</a>
             <a href="https://github.com/{{ site.github.username }}" rel="me">GitHub</a>
