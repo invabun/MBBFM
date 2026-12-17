@@ -38,11 +38,11 @@
     <h2 id="say">{% if en_page %}What to say{% else %}可以这样说{% endif %}</h2>
     {% if en_page %}{% assign line = item.say_en %}{% else %}{% assign line = item.say %}{% endif %}
     {% include maker-phrase.html line=line %}
-    {% if item.family_title %}
-      <h2>{% if en_page %}{{ item.family_title_en }}{% else %}{{ item.family_title }}{% endif %}</h2>
+    {% if item.messages %}
+      <h2>{% if en_page %}{{ item.messages_title_en | default: item.family_title_en }}{% else %}{{ item.messages_title | default: item.family_title }}{% endif %}</h2>
       {% for example in item.messages %}
         {% if en_page %}{% assign line = example.en %}{% else %}{% assign line = example.zh %}{% endif %}
-        <h3>{% if en_page %}{% if forloop.first %}Already paid{% else %}Cash on delivery{% endif %}{% else %}{{ example.label }}{% endif %}</h3>
+        <h3>{% if en_page %}{{ example.label_en | default: example.label }}{% else %}{{ example.label }}{% endif %}</h3>
         {% include maker-phrase.html line=line %}
       {% endfor %}
     {% endif %}

@@ -1,3 +1,28 @@
+mobile-plan-upgrade:
+  short: 电讯合约
+  en: Telco renewals
+  question: 免费加流量，月费照旧，还要查什么？
+  response: 请客服写出这次有没有重算最低服务期、原本和现在的到期日，以及同一天转台两种情况下各要付多少。保留回复。
+  qen: My monthly bill stays the same. What else should I check?
+  aen: Ask whether the minimum term restarts. Get both end dates and compare the cost of leaving on one specific date. Keep the written reply.
+  aliases: 电讯公司 电话卡 免费升级 合约到期 自动续约 网络配套 短信 转台 解约费 手机配套 宽频 自动升级 电信 合約到期 自動續約 電訊 簡訊 升級 轉台 解約費 手機合約 續綁 Malaysia telco plan automatically renewed SMS modem free upgrade recontract switch provider port out MCMC CFM kontrak tamat pelan sambung automatik tanpa persetujuan naik taraf percuma aduan SKMM 合约 合约延长 续约 约满 合约到期日 合约期 延长合约 合約 延長合約 續約 轉電訊商 自动转配套 转网 换电讯公司 电话费 宽带 升配套 强制续约 contract renewal termination porting telkomunikasi tempoh perjanjian
+  ref:
+  - Lowyat · Original account and post 16, 6 November 2024
+  - NCCC · RINGGIT, March 2019, page 11
+  - CFM · 2024 annual report, mediation, page 37
+  - Malaysian consumer tribunal · TTPM-B-(P)-335-2021
+  - Maxis · Postpaid 68/108 to 69/109, FAQ 1–3 and 10
+  - CelcomDigi · Freedom Add-Ons, 3 December 2026
+  - Maxis Home Fibre · Advantage Stay, sections 1, 8 and 11–18
+  - Maxis Home Fibre · Value Lock, sections 1, 8 and 11–17
+  - CFM · General Consumer Code, section 4.5
+  - CFM · Complaint details and reference numbers
+  - MCMC · Consumer Redress Portal
+  - CFM · Complaint channels
+  related:
+  - used-fridge-deposit
+  - supplier-bank-details
+
 overseas-job-offer:
   short: 出国做工
   en: Overseas job offers

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" fill="none">
+  <title>An unread SMS and a calendar with a question mark</title>
+  <path fill="#171c35" d="M0 0H480V270H0z"/>
+  <circle cx="226" cy="139" r="161" fill="#292f56"/>
+  <circle cx="226" cy="139" r="131" stroke="#475978" stroke-dasharray="5 9"/>
+  <g stroke="#11172c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-10 113 130)">
+      <rect x="55" y="34" width="117" height="203" rx="21" fill="#8998b7"/>
+      <rect x="50" y="29" width="117" height="203" rx="21" fill="#70ebcf"/>
+      <rect x="89" y="39" width="40" height="5" rx="2.5" fill="#20243e"/>
+      <path d="M94 218h29M80 88q28-29 56 0m-45 11q17-18 34 0m-23 11q6-6 12 0" fill="none"/>
+      <circle cx="108" cy="121" r="2" fill="#181b34"/>
+      <rect x="63" y="142" width="90" height="56" rx="11" fill="#fff6df"/>
+      <text x="108" y="178" font-size="26" fill="#171c35" text-anchor="middle" stroke="none" font-family="Arial,sans-serif" font-weight="900">SMS</text>
+    </g>
+    <g transform="rotate(3 321 136)">
+      <rect x="219" y="51" width="194" height="190" rx="17" fill="#15162c"/>
+      <rect x="214" y="44" width="194" height="190" rx="17" fill="#fff6df"/>
+      <path d="M214 101V61q0-17 17-17h160q17 0 17 17v40z" fill="#ffca61"/>
+      <path d="M253 32v30m115-30v30" stroke-width="10"/>
+      <path d="M285 130h99m-99 18h99m-99 38h99m-99 18h99" stroke="#c7ccda" stroke-width="12" stroke-dasharray="5 14"/>
+      <path d="M285 130h99m-99 56h99m-99 18h99" stroke="#168576" stroke-width="12" stroke-dasharray="5 14"/>
+      <path d="M231 166h158" stroke-width="2" stroke="#bcc0c4"/>
+      <g font-size="31" fill="#15162c" text-anchor="middle" stroke="none" font-family="Arial,sans-serif" font-weight="900">
+        <text x="250" y="150">A</text><text x="250" y="208">B</text>
+      </g>
+      <circle cx="413" cy="72" r="34" fill="#dcff79"/>
+      <path d="M404 64q2-14 16-9c11 6 0 14-7 18v5m0 9v1" stroke-width="5.5"/>
+    </g>
+  </g>
+</svg>
