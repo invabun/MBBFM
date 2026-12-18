@@ -15,6 +15,12 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: ody0CaLUDI0
+    label: 防骗提醒 08
+    cover: friend-loan
+    headline: WhatsApp 借钱，打回去就安全吗？
+    guide: whatsapp-friend-loan
+    keywords: 朋友借钱 冒充熟人 盗号 紧急转账 通讯录 朋友借錢 帳號被盜 假冒親友 電話核實 WhatsApp Malaysia loan request hacked account impersonation pinjam duit akaun digodam kawan
   - id: rIMFBDAtUY8
     label: 防骗提醒 07
     cover: mobile-contract
@@ -70,7 +76,7 @@ picks:
 archive_only: [svZFp3d_NKY, uvLBudrmR94, HzQg9GYNI0A, kqikK9CNCxs, 1lk4rgTYIiw, G81guduud4Q, aVl0F3YT58g, gOLKs8GGFiM, W3v_QvDdfXI, eSGzaYI4Ilg, 373pmmFn1A4, _17LcBcHO4o, 27AFphBo85A, ME3VrXFXX-s]
 topics:
   - title: 防骗提醒
-    keys: [rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
+    keys: [ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
   - title: 科普
     keys: [K-skUKSFz5o]
   - title: 科技与游戏

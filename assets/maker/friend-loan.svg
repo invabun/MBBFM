@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+<title>A request for money and a separate phone call</title><path fill="#a3e0d3" d="M0 0h480v270H0z"/><circle cx="246" cy="126" r="138" fill="#cbf2df"/>
+<path fill="#75c6be" d="M0 195Q112 172 225 201T480 195v75H0Z"/><ellipse cx="245" cy="244" rx="143" ry="12" fill="#477d86" opacity=".42"/>
+<g stroke="#183247" stroke-width="6" stroke-linejoin="round">
+<g transform="rotate(-9 199 132)"><rect x="124" y="17" width="149" height="226" rx="27" fill="#315365"/><rect x="132" y="19" width="149" height="218" rx="26" fill="#fff7db"/><path fill="#183247" d="M177 21h58q0 12-13 12h-32q-13 0-13-12"/><path d="M185 218h48" stroke-linecap="round"/></g>
+<path d="M74 64h149q19 0 19 19v40q0 19-19 19h-65l-22 20v-20H74q-19 0-19-19V83q0-19 19-19" fill="#ffd066"/>
+<g stroke="none" fill="#183247"><circle cx="113" cy="104" r="7"/><circle cx="146" cy="104" r="7"/><circle cx="179" cy="104" r="7"/></g>
+<circle cx="324" cy="151" r="71" fill="#17a299"/><path d="M288 119l14-9q6-3 10 4l10 20-12 11q7 16 25 24l10-12 21 11q7 4 2 11l-8 11q-8 11-28 3-38-16-50-51-5-15 6-23Z" fill="#fff8df" stroke-width="4"/>
+<path d="M323 55v-18M370 64l12-18M401 87l20-12" fill="none" stroke-linecap="round"/>
+</g></svg>

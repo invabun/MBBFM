@@ -1,3 +1,21 @@
+whatsapp-friend-loan:
+  short: 朋友借钱
+  en: WhatsApp loan requests
+  question: 跟他聊了好多年的对话还在，怎么会是骗子？
+  response: 你看到的是以前的聊天记录。现在能从那个账号回消息的人可能已经换了。退出聊天，用原来存的号码打普通电话。
+  qen: We’ve had this chat for years. How could it be a scam?
+  aen: The chat history is real, but control of the account may have changed. Leave the app and make a regular call using the number you already had.
+  aliases: WhatsApp Whats App whatsapp借钱 朋友借钱 熟人借钱 盗号 冒充亲友 冒充朋友 帐号被盗 账号被盗 借五百块 紧急转账 马来西亚 仁保 朋友借錢 帳號被盜 盜號 冒充親友 頭像一樣 緊急匯款 friend asking for money account takeover hacked loan impersonation scam Malaysia pinjam duit minta kawan kena hack menyamar rakan 997 借钱 借錢 借款 开口借钱 向我借钱 借我钱 被盗号 通讯录 被盜用 熟人借款 朋友急用钱 朋友急用錢 電話核實 WhatsApp被盗 borrow borrowing request urgent impersonator akaun digodam
+  ref:
+  - Oriental Daily · Five people lost RM16,950 in Jempol, 13 December 2024 (Chinese)
+  - Sinar Harian · The same five cases (Malay)
+  - Royal Malaysia Police · Compromised messaging accounts and requests for money (Malay)
+  - DBS Singapore · Use a different way to contact a friend
+  - Association of Banks in Malaysia · Official bank contact numbers
+  - Government of Malaysia · National Scam Response Centre hotline 997 (Malay)
+  related:
+  - supplier-bank-details
+  - cash-on-delivery-parcel
 mobile-plan-upgrade:
   short: 电讯合约
   en: Telco renewals

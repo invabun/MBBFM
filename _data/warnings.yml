@@ -1,3 +1,57 @@
+whatsapp-friend-loan:
+  number: '08'
+  video: ody0CaLUDI0
+  captions_en: true
+  topic: WhatsApp 冒充朋友借钱
+  title: 朋友在 WhatsApp 借 RM500，怎么确认是本人？
+  title_en: A friend asks for RM500 on WhatsApp. Who’s replying?
+  cover: friend-loan
+  answer: 先别转账。退出 WhatsApp，从手机通讯录拨原来存的号码，打普通电话向朋友本人核实。问他有没有借钱、借多少、转给谁。联络不上或仍有疑问，先别付钱。
+  answer_en: Pause the transfer. Leave WhatsApp and make a regular phone call to the number you already had saved. Ask whether your friend requested money, how much and for whom. If you can’t reach them or still have doubts, don’t pay.
+  steps:
+  - zh: 号码、头像和旧对话都在，账号还是可能已经被别人控制。留在同一段聊天问「是不是你」，对方也能答「是我」。
+    en: A familiar number, photo and old chat can still be there after an account takeover. Whoever controls the chat can reply “Yes, it’s me.”
+  - zh: 打开手机的电话功能，自己选原来存的号码。别用信息中新给的号码，也别只在同一段 WhatsApp 对话里回拨。
+    en: Use the phone app and a contact you saved earlier. Avoid new numbers sent in the message and avoid relying on a call inside that WhatsApp chat.
+  - zh: 问本人有没有借钱、金额和收款人。打通电话后仍有疑点，可以当面见，或请双方都认识的人另行联系。没有独立核实，钱先别转。
+    en: Ask your friend about the request, amount and intended recipient. If something still feels wrong, meet in person or get a mutual friend to reach them separately. Hold the transfer until you can check.
+  say: 喂，我刚收到一条说是你发的信息。你有跟我借钱吗？借多少？要给谁？
+  say_en: I just got a message that looked like it came from you. Did you ask me for money? How much, and who was I supposed to pay?
+  story: 2024 年 12 月 13 日，马来西亚森美兰仁保警方通报，当地调查五宗通过 WhatsApp 冒充熟人借钱的案件。五名受害人合计损失 RM16,950。报道指，转账后才发现熟人的账号遭盗用。
+  story_en: On 13 December 2024, Jempol police in Negeri Sembilan, Malaysia, reported investigating five cases involving WhatsApp messages impersonating acquaintances. The five people lost RM16,950 in total. They reportedly discovered the account takeovers after transferring money.
+  note: RM500 和对白是示范。两家媒体报道的是同一组案件。画面中的头像和号码是虚构的。调查记录没有说明这几案使用了 AI。
+  note_en: The RM500 request, dialogue, profile and number are examples. Both reports refer to the same five cases. There is no evidence here establishing AI use in those cases.
+  help_label: 已经转账？
+  help_label_en: Already paid?
+  action_title: 在马来西亚已经转账了怎么办？
+  action_title_en: Already transferred money in Malaysia?
+  action: 立即用银行提供的官方热线联系银行，或拨国家诈骗应对中心 997。保存时间、转账凭据和聊天记录，尽快报警。换个渠道提醒真正的朋友。及时处理也不能保证追回款项。
+  action_en: Call your bank’s official fraud hotline or the National Scam Response Centre at 997 immediately. Save the time, transfer receipt and messages. File a police report promptly and warn your friend through another channel. Recovery is not guaranteed.
+  sources_title: 警方、报道与银行联系方式
+  sources:
+  - label: 东方日报 · 仁保警方通报五人合计损失 RM16,950（2024 年 12 月 13 日）
+    url: https://www.orientaldaily.com.my/news/society/2024/12/13/699455
+  - label: Sinar Harian · 同一组案件的马来文报道
+    url: https://www.sinarharian.com.my/ampArticle/702081
+  - label: 马来西亚皇家警察 · 盗用通讯账号向亲友借钱
+    url: https://www.rmp.gov.my/content/posting-pilihan-waspada-penipuan-ambil-alih-akaun-aplikasi-komunikasi-dan-pinjam-duit?lang=ms
+  - label: 新加坡星展银行 · 换个渠道向亲友核实
+    url: https://www.dbs.com.sg/personal/scam-defence/how-to-spot-a-scam?linkId=100000374965936
+  - label: 马来西亚银行公会 · 各银行官方联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · 国家诈骗应对中心 997
+    url: https://www.malaysia.gov.my/my/topics/hotline-nsrc-997
+  messages_title: 先跟家人和朋友说好
+  messages_title_en: A plan to share with family and friends
+  messages:
+  - label: 发到家人群
+    label_en: For the family group chat
+    zh: 以后我在 WhatsApp 跟你借钱，先别转。退出 WhatsApp，找出你原来就存好的号码，打普通电话给我。联络不上，先别付钱。
+    en: If I ever ask you for money on WhatsApp, hold off. Leave WhatsApp and make a regular phone call to the number you already have for me. If you can’t reach me, don’t send money.
+  - label: 联络不上本人，私下请共同的朋友帮忙
+    label_en: If they don’t pick up, ask a mutual friend privately
+    zh: 我收到一条借钱的信息，还不能确定是谁发的。你能当面或打普通电话联络他，请他直接打给我吗？不用替我转钱，也别转发截图。
+    en: I got a request for money and I’m not sure who sent it. Could you reach our friend in person or by a regular phone call and ask them to call me? Please don’t send money or pass along screenshots.
 mobile-plan-upgrade:
   number: '07'
   video: rIMFBDAtUY8
