@@ -1,3 +1,22 @@
+fake-transfer-receipt:
+  short: 假转账单
+  en: Fake payment receipts
+  question: 金额对得上，为什么还要等？
+  response: 截图只显示客人给你看的内容。即使数字完全正确，也可能还在处理，或有人展示了假单。先在自己的收款记录里查到这笔钱。查不到就暂缓交货，不急着给对方下结论。
+  qen: The amounts add up. Why wait?
+  aen: A screenshot may show a pending transfer or a fabricated receipt. Check the incoming credits on your side. If you can’t match a payment, pause the handover without accusing the buyer.
+  aliases: 卖家收款 买家说转了 卖二手手机 假转账单 假收据 假转账截图 假付款截图 付款截图催发货 钱没进 户口没收到 银行查入账 交易记录 马来西亚 柔佛 古来 iPhone RM7350 賣家收款 假轉帳 假匯款 假收據 買家付款截圖 貨款沒入帳 面交 店员收银 进账 订金 余款 fake transfer receipt fake bank slip screenshot seller payment not received iPhone Kulai Malaysia resit palsu duit belum masuk peniaga bukti bayaran
+  ref:
+  - Kulai police · Arrest over an alleged fake receipt used to buy a phone (Malay)
+  - Oriental Daily · The RM500 deposit and RM6,850 balance (Chinese)
+  - Sinar Harian · The same shop’s police report and the investigation (Malay)
+  - CIMB Malaysia · Confirming an incoming payment using your account history
+  - Singapore Police Force · Advice for sellers in a separate jewellery case
+  - Association of Banks in Malaysia · Official bank contact numbers
+  - Government of Malaysia · National Scam Response Centre hotline 997 (Malay)
+  related:
+  - used-fridge-deposit
+  - supplier-bank-details
 whatsapp-friend-loan:
   short: 朋友借钱
   en: WhatsApp loan requests

@@ -15,6 +15,12 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: 1v9SmRpyXGs
+    label: 防骗提醒 09
+    cover: fake-receipt
+    headline: 买家给了转账单，货可以交吗？
+    guide: fake-transfer-receipt
+    keywords: 卖家收款 假转账单 付款截图 货款没到账 面交 二手手机 假收据 订金 古来 馬來西亞 賣家收款 假匯款 貨款沒入帳 fake bank slip payment screenshot seller Kulai Malaysia resit palsu duit belum masuk peniaga
   - id: ody0CaLUDI0
     label: 防骗提醒 08
     cover: friend-loan
@@ -76,7 +82,7 @@ picks:
 archive_only: [svZFp3d_NKY, uvLBudrmR94, HzQg9GYNI0A, kqikK9CNCxs, 1lk4rgTYIiw, G81guduud4Q, aVl0F3YT58g, gOLKs8GGFiM, W3v_QvDdfXI, eSGzaYI4Ilg, 373pmmFn1A4, _17LcBcHO4o, 27AFphBo85A, ME3VrXFXX-s]
 topics:
   - title: 防骗提醒
-    keys: [ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
+    keys: [1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
   - title: 科普
     keys: [K-skUKSFz5o]
   - title: 科技与游戏

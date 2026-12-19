@@ -1,3 +1,61 @@
+fake-transfer-receipt:
+  number: '09'
+  video: 1v9SmRpyXGs
+  captions_en: true
+  topic: 卖家防假转账单
+  title: 买家说转了钱，看到付款截图就能交货吗？
+  title_en: A buyer shows a payment screenshot. Can I hand over the goods?
+  cover: fake-receipt
+  answer: 买家直接转账给你，先打开自己的银行 App，查收款户口的交易记录。把金额、时间和订单对上，确认全款到账再交货。分两次转，就要查到两笔。
+  answer_en: For a direct bank transfer, open your own banking app. Check the receiving account and match the amounts and times to the sale. Wait for the full amount to arrive. Two transfers mean two incoming entries to check.
+  check_title: 交货前，店员可以这样查
+  check_title_en: Three checks before handing anything over
+  steps:
+  - zh: 自己打开银行 App，选收这笔钱的户口。别点客人发的「确认收款」链接。店员没有查账权限，就用店里原来的联络方式请收款负责人查。
+    en: Open your banking app yourself and select the account for this sale. Avoid links sent by the buyer. If you don’t have account access, contact the person who handles payments through your usual staff channel.
+  - zh: 逐笔核对新进账。比如一台手机卖 RM7,350，客人说转了 RM500 和 RM6,850。两张图加起来刚好，店里还得查到两笔对应的入账。
+    en: Check each new credit. A buyer might show RM500 and RM6,850 for a RM7,350 phone. The figures add up, but the shop still needs to see both payments in its account.
+  - zh: 如果钱没显示、还在处理，或只到了一笔，先替客人留货，别请他再付一次。有疑问就从银行 App 找客服核实。用平台担保交易时，按平台卖家后台的订单状态和发货规则操作。
+    en: If a payment is missing, pending or incomplete, hold the item. Avoid asking the buyer to pay twice. Contact the bank through its app if needed. For a marketplace with escrow, follow the seller dashboard and its shipping rules.
+  say: 不好意思，我这边还没查到全款。你不用再转，我先帮你留着，钱一到就交货。
+  say_en: I can’t see the full payment yet. Please don’t pay twice. I’ll hold the item and hand it over once the full amount comes in.
+  story: 2023 年 6 月，柔佛古来一家手机店售出一台标价 RM7,350 的 iPhone。警方指，买家先后展示 RM500 和 RM6,850 的转账记录。店家后来查公司户口，发现没有收到款项，随后报案。警方逮捕一名男子，调查涉嫌使用假转账收据的案件。
+  story_en: In June 2023, a phone shop in Kulai, Johor, sold an iPhone priced at RM7,350. According to police, the buyer showed transfer records for RM500 and RM6,850. When the shop checked its account, neither payment had arrived. The shop filed a report and police arrested a man over a suspected fake transfer receipt.
+  note: RM7,350 是手机售价。上述资料只说明警方调查和拘捕，未说明最终判决或店家净损失。片中对白和界面为示意。两笔都显示入账的画面仅示范如何核对。新加坡警方的交货建议来自另一宗案件。
+  note_en: RM7,350 was the price of the phone. The reports describe an arrest and investigation. They do not establish a conviction or the shop’s final loss. The dialogue and screens are illustrations. The two successful entries demonstrate what to check. The Singapore advice comes from a separate case.
+  help_label: 货交了，还没收到钱？
+  help_label_en: Already handed it over?
+  action_title: 货交了，怀疑收到假转账单怎么办？
+  action_title_en: Already handed over the goods and suspect a fake receipt?
+  action: 保存原始付款图、聊天、订单、交货时间地点和手上的商品编号，联系银行核实，尽快向警方报案。若你还被骗转出钱或发现未经授权的扣款，在马来西亚应立即联系银行官方热线或拨 997。不要公开当事人的号码、户口或照片。
+  action_en: Save the original receipt image, chats, order, handover time and place, and any product serial number. Check with your bank and report suspected fraud to the police promptly. If you also sent money to a scammer or find an unauthorised debit in Malaysia, immediately call your bank’s official hotline or 997. Keep personal details private.
+  sources_title: 警方通报、个案报道和查账方法
+  sources:
+  - label: 古来警区 · 涉嫌用假收据购买手机的拘捕通报（2023 年 6 月 14 日）
+    url: https://www.rmp.gov.my/content/kenyataan-media-ketua-polis-daerah-kulai-tangkapan-seorang-lelaki-warganegara-tempatan-mengemukakan-resit-palsu-dalam-pembelian-telefon-bimbit
+  - label: 东方日报 · RM500 订金与 RM6,850 余款（2023 年 6 月 11 日）
+    url: https://www.orientaldaily.com.my/news/society/2023/06/11/572217
+  - label: Sinar Harian · 查公司户口后报案及警方调查
+    url: https://www.sinarharian.com.my/article/262858/berita/semasa/guna-resit-bank-palsu-beli-iphone-14-pro-max-rm7350
+  - label: CIMB · 如何用自己的银行记录核实进账
+    url: https://www.cimb.com.my/content/dam/cimb/personal/documents/important-notices/2026/casa-inward-notification/faq-casa-inward-notification.pdf
+  - label: 新加坡警察部队 · 另一起珠宝案及放货前查入账的建议
+    url: https://www.police.gov.sg/media-hub/news/2025/06/20250604_man_to_be_charged_for_cheating
+  - label: 马来西亚银行公会 · 各银行官方联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · 国家诈骗应对中心 997
+    url: https://www.malaysia.gov.my/my/topics/hotline-nsrc-997
+  messages_title: 给同事和客人的两句话
+  messages_title_en: Two messages for staff and customers
+  messages:
+  - label: 店员发给收款负责人
+    label_en: To the person checking payments
+    zh: 麻烦你查一下这张订单的两笔进账。订金和余款都对上了，请直接告诉我可以交货。别把户口截图发到群里。
+    en: Could you check both incoming payments for this order? Please confirm directly when the deposit and balance match. No need to share any banking screenshots in the group.
+  - label: 只收到订金时，回复客人
+    label_en: If only the deposit is visible
+    zh: 订金我查到了，余款还没显示。先不用重复付款，我帮你留着，查到余款就通知你。
+    en: I can see the deposit. The balance hasn’t shown up yet. Please don’t send it again. I’ll hold the item and let you know when it comes through.
 whatsapp-friend-loan:
   number: '08'
   video: ody0CaLUDI0
