@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-labelledby="t">
 <title id="t">两张付款图与收款方的核对记录 · Check both deposits in the receiving account</title>
 <defs>
 <linearGradient id="g" x2=".94" y2="1"><stop stop-color="#111b33"/><stop offset=".62" stop-color="#174055"/><stop offset="1" stop-color="#291f4b"/></linearGradient>
-<g id="paper"><path d="M0 13 Q0 0 13 0 H127 Q140 0 140 13 V103 L130 112 120 103 110 112 100 103 90 112 80 103 70 112 60 103 50 112 40 103 30 112 20 103 10 112 0 103Z" fill="#fff5da"/><path d="M19 20H88 M19 32H119" stroke="#95acac" stroke-width="5" stroke-linecap="round"/><path d="M15 49h110" stroke="#587384" stroke-dasharray="4 4"/></g>
 </defs>
 <rect width="480" height="270" rx="19" fill="url(#g)"/>
 <g fill="none" stroke="#62ddcd" stroke-opacity=".32"><circle cx="244" cy="137" r="110"/><circle cx="244" cy="137" r="132"/></g>
 <g font-family="Arial,sans-serif" fill="#112741" font-weight="800">
-<g transform="translate(38 38) rotate(-9 70 55)"><use href="#paper"/><text x="70" y="84" font-size="25" text-anchor="middle">RM500</text></g>
-<g transform="translate(83 124) rotate(6 70 55)"><use href="#paper"/><text x="70" y="84" font-size="24" text-anchor="middle">RM6,850</text></g>
+<g transform="translate(34 28) rotate(-9 70 55)"><path d="M0 13 Q0 0 13 0 H127 Q140 0 140 13 V103 L130 112 120 103 110 112 100 103 90 112 80 103 70 112 60 103 50 112 40 103 30 112 20 103 10 112 0 103Z" fill="#fff5da"/><path d="M19 20H88 M19 32H119" stroke="#95acac" stroke-width="5" stroke-linecap="round"/><path d="M15 49h110" stroke="#587384" stroke-dasharray="4 4"/><text x="70" y="84" font-size="25" text-anchor="middle">RM500</text></g>
+<g transform="translate(82 132) rotate(6 70 55)"><path d="M0 13 Q0 0 13 0 H127 Q140 0 140 13 V103 L130 112 120 103 110 112 100 103 90 112 80 103 70 112 60 103 50 112 40 103 30 112 20 103 10 112 0 103Z" fill="#fff5da"/><path d="M19 20H88 M19 32H119" stroke="#95acac" stroke-width="5" stroke-linecap="round"/><path d="M15 49h110" stroke="#587384" stroke-dasharray="4 4"/><text x="70" y="84" font-size="24" text-anchor="middle">RM6,850</text></g>
 <g transform="translate(249 133)" fill="#d6f779"><circle r="23"/><path d="M-10 5H10M-10-4H10M-7 12L7-12" stroke="#122b42" fill="none" stroke-width="4" stroke-linecap="round"/></g>
 <g transform="translate(295 22) rotate(4 66 110)"><rect width="139" height="225" rx="23" fill="#081624" stroke="#6ce6cc" stroke-width="5"/><rect x="9" y="10" width="121" height="204" rx="16" fill="#13515a"/><rect x="43" y="17" width="53" height="7" rx="3.5" fill="#081624"/><path d="M28 58L69 36 110 58ZM33 89H105" fill="#ddfff3" stroke="#ddfff3" stroke-width="5" stroke-linejoin="round"/><path d="M44 60v25M69 60v25M94 60v25" stroke="#ddfff3" stroke-width="9"/><rect x="19" y="107" width="100" height="38" rx="9" fill="#def4ef"/><rect x="19" y="154" width="100" height="38" rx="9" fill="#def4ef"/><path d="M28 126H65M28 174H65" stroke="#679b9b" stroke-width="7" stroke-linecap="round"/><g fill="#105945" font-size="28" text-anchor="middle"><text x="99" y="136">?</text><text x="99" y="184">?</text></g></g>
 </g><g fill="#ffce77"><path d="M229 28l5 15 15 5-15 5-5 15-5-15-15-5 15-5Z"/><path d="M433 200l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/></g></svg>
