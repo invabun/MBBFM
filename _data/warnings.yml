@@ -1,3 +1,53 @@
+fake-tuition-fee-email:
+  number: '12'
+  video: n6Rac-be0Yc
+  captions_en: true
+  topic: 学费催缴
+  cover: tuition-email
+  title: 邮件催交学费，怎么查收款户口？
+  title_en: How do I check a tuition payment email?
+  answer: 关掉邮件，打开你一直在用的学生系统查学费。再从学校官网找财务处电话，确认该付多少、通过哪里交、谁收钱。即使欠费是真的，也要单独核实收款方。
+  answer_en: Close the email. Check your usual student portal and find the finance office number on the school’s website. Confirm how much is due, how to pay and who will receive the money. A real balance still needs a verified payee.
+  check_title: 学生和家长都可以这样查
+  check_title_en: Checks for students and parents
+  say: 我收到一封学费催缴邮件。能帮我查还有多少没交、到期日和正式缴费入口吗？收款方应该显示什么名称？
+  say_en: I received a tuition reminder. Could you confirm my balance, the due date, the official payment route and the name I should see as payee?
+  messages_title: 收到催缴信时可以这样说
+  messages_title_en: Two messages to use when an email arrives
+  story: 新加坡警方 2026 年 3 月 19 日通报，3 月以来接获至少 20 宗相关报案，总损失至少 31,000 新元。邮件可能来自被接管的同学邮箱，也可能使用和学校很相似的域名。部分邮件以法律行动施压。
+  story_en: On 19 March 2026, Singapore Police reported at least 20 cases since the start of March and total losses of at least S$31,000. Messages could come from compromised student accounts or lookalike school domains. Some threatened legal action.
+  note: 警方公布的是一组案件。片中「确实欠费」是假设情境。未指认任何学校或学生，也没有证据说这组案件用到 AI。
+  note_en: The police figures cover multiple reports. An actual balance due is a hypothetical example. No school or student is identified, and the advisory does not establish AI involvement.
+  help_label: 学费转出去了？
+  help_label_en: Sent the money?
+  action_title: 已经照邮件操作，怎么办？
+  action_title_en: Already acted on the email?
+  action: 立即通知学校财务处。若填过学校账号资料，经学校官方入口联系资讯部门，尽快重设密码。已付钱就立即联系银行并向当地警方报案。马来西亚也可拨 NSRC 997。保存原邮件和付款记录。
+  action_en: Contact the school’s finance office. If you entered school credentials, reach school IT through an official channel and reset the password promptly. If money was sent, call the bank immediately and report it to local police. In Malaysia, NSRC is also available at 997. Keep the original email and payment record.
+  steps:
+  - zh: 先别付。不要点邮件里的缴费链接或拨邮件里的电话。即使来自同学的邮箱，也另外核实。
+    en: Pause the payment. Avoid links and phone numbers in the message, even when it comes from a classmate’s account.
+  - zh: 用平时的书签或学校官方入口登录，查看应缴金额和到期日。亲友替学生交费时，可以和学生一起查。
+    en: Sign in through the usual bookmark or the school’s official portal. Check the balance and due date. Parents can do this with the student.
+  - zh: 从学校官网找到财务处，单独确认缴费方法和收款方。如果财务处未确认，别按来信提供的新户口付款。
+    en: Contact the finance office through the school’s website to confirm the payment method and recipient independently. Leave any new account in the email unpaid until verified.
+  messages:
+  - label: 发给家长
+    label_en: To a parent
+    zh: 先别照邮件转钱。我从平时的系统看账单，再找学校财务处确认。
+    en: Please hold off on paying from the email. I’ll check my usual portal and contact the finance office.
+  - label: 用另一个渠道通知同学
+    label_en: To a classmate through another channel
+    zh: 我收到一封从你邮箱发来的催费信。我先找校方核实，你也可以请学校资讯部门帮忙检查邮箱。
+    en: I received a fee request from your email address. I’ll check with the school. You might want to ask school IT to check your account.
+  sources_title: 原案出处与核实资料
+  sources:
+  - label: 新加坡警察部队 · 冒充教育机构催缴学费 · 2026-03-19
+    url: https://www.police.gov.sg/media-hub/news/2026/03/20260319_police_advisory_on_resurgence_of_impersonation_scams_involving_educational_institutions
+  - label: 马来西亚银行公会 · 银行联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · NSRC 997
+    url: https://www.malaysia.gov.my/en/categories/safety-community-and-law--order/cybersecurity/nsrc-997-hotline
 fake-police-video-call:
   number: '11'
   video: 3SOitv1roNM

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="t">
+<title id="t">催缴邮件和学生系统的不同核实入口 · A fee reminder beside the student portal opened independently</title>
+<defs><linearGradient id="sky" x2=".86" y2=".88"><stop stop-color="#241940"/><stop offset="1" stop-color="#555083"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.2" fill="#fdf6db" opacity=".12"/></pattern></defs>
+<rect width="480" height="270" fill="url(#sky)"/><rect width="480" height="270" fill="url(#dots)"/>
+<g fill="none" stroke="#ffce68" stroke-width="2" opacity=".14"><circle cx="239" cy="137" r="117"/><circle cx="239" cy="137" r="149"/></g>
+<ellipse cx="238" cy="236" rx="169" ry="13" fill="#061a25" opacity=".33"/>
+<g stroke="#202740" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><g transform="rotate(-6 145 143)"><path d="M61 105l84-70 87 70v100H61Z" fill="#d99950"/>
+<rect x="77" y="64" width="139" height="116" rx="8" fill="#fff5db"/>
+<path d="M96 86h88m-88 17h64" stroke="#9c91b4" stroke-width="6"/>
+<path d="M61 105l85 49 86-49v109H61Z" fill="#ffce68"/>
+<path d="M65 207l81-54 82 54" fill="none"/><circle cx="146" cy="161" r="26" fill="#f57362"/><path d="M138 153l16 16m0-16-16 16"/></g>
+<g transform="rotate(5 327 135)"><rect x="251" y="61" width="150" height="151" rx="24" fill="#a1c3ff"/>
+<rect x="262" y="72" width="128" height="129" rx="21" fill="#fff7e7" stroke="none"/>
+<path d="M292 124v29l35 15 34-15v-29" fill="#35508c"/><path d="M272 124l55-25 54 25-54 22Z" fill="#6084e5"/>
+<path d="M326 124l38 9v27" stroke="#eda93f" fill="none"/><circle cx="383" cy="74" r="29" fill="#68e0b9"/><path d="M369 74l10 9 17-19" stroke-width="6" fill="none"/></g><path d="M382 37l-6 14m23 1-15 9m24 9-19 1" stroke="#ffce68" stroke-width="5" fill="none" transform="translate(14 -2)"/></g></svg>

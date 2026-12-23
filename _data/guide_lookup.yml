@@ -1,3 +1,18 @@
+fake-tuition-fee-email:
+  short: 假学费催缴邮件
+  en: Tuition payment email
+  question: 邮件来自真正的同学邮箱，还能是假的吗？
+  response: 有可能。警方提醒，同学的邮箱可能已经被接管。用别的渠道告知同学，再通过学校官网联络财务处。不要把真实的邮箱地址当作付款授权。
+  qen: Can a scam come from a real classmate’s account?
+  aen: Yes. Singapore Police reported that compromised student accounts could be used. Alert the classmate another way and verify with the school’s finance office. A familiar sender alone cannot authorise a payment.
+  aliases: 学校催缴学费 假学校邮件 同学邮箱 学生系统 财务处 新加坡 留学生 家长 学费逾期 交学费 交學費 欠費 學校催款 郵件 收款帳戶 tuition fee scam student email school impersonation Singapore yuran pengajian e-mel palsu
+  ref:
+  - Singapore Police Force · Impersonation scams involving educational institutions · 2026-03-19
+  - Association of Banks in Malaysia · Bank contacts
+  - Government of Malaysia · NSRC hotline 997
+  related:
+  - school-orders
+  - supplier-bank-details
 fake-police-video-call:
   short: 假警察视频来电
   en: Fake police video call
