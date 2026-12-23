@@ -1,3 +1,38 @@
+fake-police-video-call:
+  short: 假警察视频来电
+  en: Fake police video call
+  question: 请对方转头、眨眼，就能证明是真警察吗？
+  response: 这些动作无法核实办案身份。无论画面看起来多真实，先挂断，用自己找到的官方电话另行核实。
+  qen: Can a blink or a head turn prove someone is an officer?
+  aen: Facial movements cannot establish someone’s official role. End the call and use a police number you find independently.
+  aliases: 假警察 视频通话 AI换脸 视频查证 手机欠费 变脸 冒充日警 来电号码 吉隆坡 台中地检署 假警察來電 視訊 詐騙 變臉 fake police video call impersonation AI deepfake police scam polis palsu panggilan video
+  ref:
+  - Taichung District Court · Trial judgment, case 115 原金訴 16 · 2026-08-18
+  - Taichung District Prosecutors Office · Announcement of charges · 2026-01-29
+  - Same release, PDF page 2 · Who requested the video call · 2026-01-29
+  - Central News Agency · Account of the charges before trial · 2026-01-29
+  - Singapore Police Force · Impersonation on video calls · 2026-04-19
+  - Association of Banks in Malaysia · Bank contacts
+  - Government of Malaysia · NSRC hotline 997
+  related:
+  - whatsapp-friend-loan
+  - mobile-plan-upgrade
+why-100-before-you-pay:
+  short: 家人网购要先付钱
+  en: Helping family before they pay
+  question: 金额不大，报案还有意义吗？
+  response: 对我们家来说，想报案是因为希望有人知道这种手法。把能核实的记录留下来，说明时间、金额和对方要求。不要等到确定钱能追回才求助。
+  qen: Is a small loss still worth reporting?
+  aen: We wanted someone to know how this happened. Keep the records you can verify, including dates, amounts and what you were asked to do. Seek help promptly even if you are uncertain about recovering the money.
+  aliases: 太太 买冰箱 亲身经历 为什么拍100集 家人要转账 二手交易 家人被骗了怎么办 马来西亚报案 网购 订金 BTS 假票 詐騙 報案 冰箱 deposit scam family support online shopping Malaysia peti sejuk kena scam
+  ref:
+  - RTM Malaysia · Police figures on BTS ticket scams · 2026-06-09
+  - Oriental Daily Malaysia · Same police figures · 2026-06-09
+  - Association of Banks in Malaysia · Bank contacts
+  - Government of Malaysia · NSRC hotline 997
+  related:
+  - used-fridge-deposit
+  - bts-tickets
 fake-transfer-receipt:
   short: 假转账单
   en: Fake payment receipts

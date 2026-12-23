@@ -1,3 +1,113 @@
+fake-police-video-call:
+  number: '11'
+  video: 3SOitv1roNM
+  captions_en: true
+  topic: 假警察来电
+  cover: police-video
+  title: 视频通话里的警察怎么查证？
+  title_en: How can I verify a police video call?
+  answer: 先挂断，别直接回拨来电号码。自己从警方官网找相关警局的电话，再另拨过去查证。即使是你主动要求开视频，出镜的人也可能由来电者安排。
+  answer_en: Hang up. Find the police station’s number on its official website and place a new call. Even if you request a video call, the caller can choose who appears on screen.
+  check_title: 要核实一通来电，先换联络方式
+  check_title_en: Start a new call on your own terms
+  say: 刚才有人说我涉及一宗案。我是自己查到这个电话打来的，请问可以怎样核实？
+  say_en: Someone just said I was involved in a case. I found this number myself. How can I verify the claim?
+  messages_title: 把核实的主动权拿回来
+  messages_title_en: Two ways to pause the conversation
+  story: 台中地检署在 2026 年 1 月 29 日通报，吉隆坡的来电者告诉日本民众，手机欠费要接受调查。有人主动要求开视频，仍遇上 AI 换脸冒充日本警察，汇了钱。2026 年 8 月 18 日，台湾台中地院一审判四人有罪。
+  story_en: Prosecutors in Taichung, Taiwan, reported on 29 January 2026 that callers in Kuala Lumpur told people in Japan they were under investigation over phone bills. People who asked for video proof saw someone impersonating Japanese police using an AI face swap. Money was sent. On 18 August 2026, the Taichung District Court found four people guilty at trial.
+  note: 可搜「臺中地院 115年度原金訴字第16號」。这里引用一审判决，后续上诉情况未核实。检方通报第 2 页说明谁要求开视频。画面为示意，新加坡警方的资料另作防范参考。
+  note_en: Search for 臺中地院 115年度原金訴字第16號 to find the trial judgment. Any later appeal has not been verified. Page 2 of the prosecution release describes who asked for video. The call is illustrated. The Singapore Police advisory offers separate guidance.
+  help_label: 接到可疑来电？
+  help_label_en: Suspicious call?
+  action_title: 已经转账或交出银行资料怎么办？
+  action_title_en: Already transferred money or shared banking details?
+  action: 在马来西亚，若已转账给疑似骗子，立即用银行卡背面或银行官方渠道的电话联络银行，或拨 NSRC 997。保留对话、付款记录和有关资料，尽快向警方报案。若交过银行资料，立即告诉银行泄露了什么，按银行指示处理。
+  action_en: In Malaysia, if you sent money to a suspected scammer, immediately call your bank using the number on your card or an official bank channel, or call NSRC at 997. Keep the messages and payment records and file a police report promptly. If you disclosed banking information, tell the bank what was shared and follow its instructions.
+  steps:
+  - zh: 结束来电。别按对方给的链接，不转账，也不提供验证码。即使屏幕里的人穿了制服，先暂停。
+    en: End the call. Leave links unopened, keep verification codes private and hold off on transfers, even if someone on screen is in uniform.
+  - zh: 自己找警方官网。只通过你独立查到的官方渠道联络。别照刚才的来电显示回拨，也别用对方随后发来的号码。
+    en: Find an official police website yourself. Use a number you located independently. Avoid returning the incoming call or using a contact sent afterwards.
+  - zh: 把对方声称的单位和事情告诉接线人员，请他们核对。暂时联络不上就先不付款。
+    en: Tell the person answering which unit the caller claimed to represent and what was alleged. Ask them to check. If you cannot reach the station, keep the payment on hold.
+  messages:
+  - label: 结束通话
+    label_en: Ending the call
+    zh: 我会自己联络有关单位查证。先挂了。
+    en: I’ll contact the relevant office myself to verify this. I’m hanging up now.
+  - label: 提醒家人
+    label_en: To family
+    zh: 就算开了视频，也别跟着做转账。把电话挂掉，我们从警方官网找号码再核实。
+    en: Even on video, hold off on transfers. Hang up and we’ll check using a number from the police website.
+  sources_title: 原案出处与核实资料
+  sources:
+  - label: 台湾台中地方法院 · 115 年度原金诉字第 16 号一审判决 · 2026-08-18
+    url: https://judgment.judicial.gov.tw/FJUD/printData.aspx?id=TCDM%2C115%2C%E5%8E%9F%E9%87%91%E8%A8%B4%2C16%2C20260818%2C4
+  - label: 台湾台中地检署 · 最初的起诉通报 · 2026-01-29
+    url: https://www.tch.moj.gov.tw/290373/290437/290438/1370798/post
+  - label: 同一通报 PDF 第 2 页 · 谁要求视频查证 · 2026-01-29
+    url: https://www.tch.moj.gov.tw/media/427891/%E4%B8%AD%E6%AA%A2%E5%81%B5%E7%A0%B4%E8%87%BA%E6%97%A5%E9%A6%AC%E8%B7%A8%E5%9C%8B%E9%AB%98%E7%A7%91%E6%8A%80%E8%A9%90%E6%AC%BA%E9%9B%86%E5%9C%98-%E8%B5%B7%E8%A8%B4%E6%A5%8A-%E6%96%87%E7%AD%894%E4%BA%BA-%E8%81%B2%E8%AB%8B%E6%B2%92%E6%94%B6%E7%8A%AF%E7%BD%AA%E6%89%80%E5%BE%97.pdf?mediaDL=true#page=2
+  - label: 中央社 · 转述检方通报，早于一审 · 2026-01-29
+    url: https://www.cna.com.tw/news/asoc/202601290132.aspx
+  - label: 新加坡警察部队 · 冒充警员的视讯来电提醒 · 2026-04-19
+    url: https://www.police.gov.sg/media-hub/news/2026/04/20260419_police_advisory_on_phishing_scams_involving_google_meet_video_calls
+  - label: 马来西亚银行公会 · 银行联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · NSRC 997
+    url: https://www.malaysia.gov.my/my/topics/hotline-nsrc-997
+why-100-before-you-pay:
+  number: '10'
+  video: KP1uz4JZgCY
+  captions_en: true
+  topic: 我的故事
+  cover: why-100
+  title: 太太买冰箱被骗后，我为什么想拍 100 集？
+  title_en: Why make 100 short videos after my wife was scammed?
+  answer: 太太买冰箱被骗后，晚上去报案，忙到凌晨，还得开车去另一间警局。后来我一直在想，如果能把一句提醒送到她转钱之前，也许结果会不一样。
+  answer_en: My wife was scammed while buying a fridge. Filing the report kept her out past midnight, with a drive to another station still ahead. I kept thinking about what a timely warning might have changed.
+  check_title: 家里有人准备转钱，可以先做这三件事
+  check_title_en: Three things a family can do before a transfer
+  say: 先不要按，我陪你一起查。就算已经转了，也可以告诉我，我们先联络银行。
+  say_en: Hold on. Let’s check together. If you’ve already paid, tell me and we’ll call the bank together.
+  messages_title: 可以发给家人的两句话
+  messages_title_en: Messages you can share with family
+  story: 我记得她星期六晚上十点左右去报案，后来又要等到星期一。让我难受的是，受骗之后还要解释，为什么事情值得报案。我想拍 100 支短片，让提醒赶在下一次转账前到。另一个已报道的例子是 BTS 假票案。2026 年 6 月 9 日，马来西亚媒体引述警方已在全国记录 41 宗。
+  story_en: I remember her going to file a report at about 10 on Saturday night and having to return on Monday. It hurt to think someone who had been scammed might have to explain why it was worth reporting. I want 100 short reminders to reach people before they pay. In a separate story on 9 June 2026, Malaysian media cited 41 BTS ticket scam cases recorded nationwide.
+  note: 报案过程和对话是我家的回忆。画面是本人实拍及示意。两篇 BTS 报道引用同一组数字，只支持当天的全国假票统计。未报案的数量未知。
+  note_en: The police visits and conversations are my family’s recollection. The video combines my own recording and illustrations. Both reports cite the same nationwide ticket figures. The number of unreported incidents is unknown.
+  help_label: 家人已经转了钱？
+  help_label_en: Has someone already paid?
+  action_title: 被骗后，先帮他做什么？
+  action_title_en: How can I help right now?
+  action: 在马来西亚，若已转账给疑似骗子，立即用银行卡背面或银行官方渠道的电话联络银行，或拨 NSRC 997。保留对话、付款记录和有关资料，尽快向警方报案。能否追回要看个案，不要为所谓的保证退款再交钱。
+  action_en: In Malaysia, if you sent money to a suspected scammer, immediately call your bank using the number on your card or an official bank channel, or call NSRC at 997. Keep the messages and payment records and file a police report promptly. Recovery is uncertain. Do not pay anyone promising a guaranteed refund.
+  steps:
+  - zh: 先问钱要付给谁。对方要订金、全款，还是临时换户口？听他把情况讲完，一起找出还没查清的地方。
+    en: Ask who is getting paid. Is it a deposit, the full price or a last-minute account change? Listen and work out what still needs checking.
+  - zh: 换一条自己找的联络途径。买二手货，可以约好先验货，或从自己打开的交易平台核实订单和付款方法。
+    en: Choose a way to verify the claim yourself. For a second-hand purchase, arrange to inspect the item, or open the platform yourself to check the order and payment method.
+  - zh: 对方越催，越要给自己留时间。没查清就先不付款。提醒家人可以找你一起看，别在群里公开收据、住址或证件。
+    en: If someone is rushing you, pause. Keep the payment on hold until you can check. Offer to help privately and keep receipts, addresses and IDs out of group chats.
+  messages:
+  - label: 准备买二手货时
+    label_en: Before a second-hand purchase
+    zh: 我想先看到实物、核对订单再付钱。可以先约验货吗？
+    en: I’d like to see the item and check the order before paying. Can we arrange an inspection?
+  - label: 家人说已经转了
+    label_en: After a family member has paid
+    zh: 谢谢你告诉我。先联系银行，我陪你把对话、交易时间和收款资料留好。
+    en: Thank you for telling me. Call the bank first. I’ll help you save the messages, payment times and recipient details.
+  sources_title: 另案报道与求助资料
+  sources:
+  - label: 马来西亚 RTM · 全国 BTS 假票案统计 · 2026-06-09
+    url: https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/41-kes-penipuan-tiket-konsert-bts-kerugian-lebih-rm95000/
+  - label: 马来西亚《东方日报》· 同一组警方数字 · 2026-06-09
+    url: https://www.orientaldaily.com.my/news/society/2026/06/09/824589
+  - label: 马来西亚银行公会 · 银行联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · NSRC 997
+    url: https://www.malaysia.gov.my/my/topics/hotline-nsrc-997
 fake-transfer-receipt:
   number: '09'
   video: 1v9SmRpyXGs

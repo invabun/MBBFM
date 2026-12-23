@@ -15,6 +15,18 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: 3SOitv1roNM
+    label: 防骗提醒 11
+    cover: police-video
+    headline: 自己要求开视频，怎么还会遇到假警察？
+    guide: fake-police-video-call
+    keywords: 假警察 视频通话 AI换脸 视频查证 手机欠费 变脸 冒充日警 来电号码 吉隆坡 台中地检署 假警察來電 視訊 詐騙 變臉 fake police video call impersonation AI deepfake police scam polis palsu panggilan video
+  - id: KP1uz4JZgCY
+    label: 防骗提醒 10
+    cover: why-100
+    headline: 太太买冰箱被骗后，我为什么想拍 100 集？
+    guide: why-100-before-you-pay
+    keywords: 太太 买冰箱 亲身经历 二手交易 家人被骗了怎么办 马来西亚报案 网购 订金 BTS 假票 詐騙 報案 冰箱 deposit scam family support online shopping Malaysia peti sejuk kena scam
   - id: 1v9SmRpyXGs
     label: 防骗提醒 09
     cover: fake-receipt
@@ -82,7 +94,7 @@ picks:
 archive_only: [svZFp3d_NKY, uvLBudrmR94, HzQg9GYNI0A, kqikK9CNCxs, 1lk4rgTYIiw, G81guduud4Q, aVl0F3YT58g, gOLKs8GGFiM, W3v_QvDdfXI, eSGzaYI4Ilg, 373pmmFn1A4, _17LcBcHO4o, 27AFphBo85A, ME3VrXFXX-s]
 topics:
   - title: 防骗提醒
-    keys: [1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
+    keys: [3SOitv1roNM, KP1uz4JZgCY, 1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
   - title: 科普
     keys: [K-skUKSFz5o]
   - title: 科技与游戏

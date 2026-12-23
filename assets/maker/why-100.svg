@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="t">
+<title id="t">一台冰箱、一只走到凌晨的钟和付款前的提醒 · A fridge and a late-night clock for a family’s story about a scam</title>
+<defs><linearGradient id="sky" x2=".86" y2=".88"><stop stop-color="#102042"/><stop offset="1" stop-color="#263c70"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.2" fill="#fdf6db" opacity=".12"/></pattern></defs>
+<rect width="480" height="270" fill="url(#sky)"/><rect width="480" height="270" fill="url(#dots)"/>
+<g fill="none" stroke="#ffd075" stroke-width="2" opacity=".14"><circle cx="239" cy="137" r="117"/><circle cx="239" cy="137" r="149"/></g>
+<ellipse cx="238" cy="236" rx="169" ry="13" fill="#061a25" opacity=".33"/>
+<g stroke="#202740" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><g transform="rotate(-6 169 133)">
+<rect x="109" y="38" width="126" height="195" rx="18" fill="#7793c8"/>
+<rect x="100" y="32" width="127" height="195" rx="18" fill="#edf1ec"/>
+<path d="M100 98h127M118 62v20M118 114v33"/><rect x="153" y="122" width="48" height="59" rx="4" fill="#ffcf72"/>
+<circle cx="175" cy="122" r="6" fill="#eb6159"/></g>
+<g transform="rotate(8 301 152)"><circle cx="292" cy="150" r="86" fill="#e99a42"/><circle cx="292" cy="150" r="78" fill="#fff6da"/><path transform="rotate(0 292 150)" d="M292 82v7"/><path transform="rotate(30 292 150)" d="M292 82v7"/><path transform="rotate(60 292 150)" d="M292 82v7"/><path transform="rotate(90 292 150)" d="M292 82v7"/><path transform="rotate(120 292 150)" d="M292 82v7"/><path transform="rotate(150 292 150)" d="M292 82v7"/><path transform="rotate(180 292 150)" d="M292 82v7"/><path transform="rotate(210 292 150)" d="M292 82v7"/><path transform="rotate(240 292 150)" d="M292 82v7"/><path transform="rotate(270 292 150)" d="M292 82v7"/><path transform="rotate(300 292 150)" d="M292 82v7"/><path transform="rotate(330 292 150)" d="M292 82v7"/><path d="M292 96v54l20-37" fill="none" stroke-width="8"/><circle cx="292" cy="150" r="7" fill="#ec6956"/></g><path d="M382 37l-6 14m23 1-15 9m24 9-19 1" stroke="#ffd075" stroke-width="5" fill="none" transform="translate(14 -2)"/></g></svg>
