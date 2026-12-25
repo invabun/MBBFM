@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-labelledby="t">
+<title id="t">榴梿摊旁标出取回本金前又被要求付款的情境 · A durian stall and an illustrated request to pay before withdrawing funds</title>
+<defs><linearGradient id="sky" x2=".86" y2=".88"><stop stop-color="#0d2735"/><stop offset="1" stop-color="#215340"/></linearGradient>
+<pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.2" fill="#fdf6db" opacity=".12"/></pattern></defs>
+<rect width="480" height="270" fill="url(#sky)"/><rect width="480" height="270" fill="url(#dots)"/>
+<g fill="none" stroke="#d6f283" stroke-width="2" opacity=".14"><circle cx="239" cy="137" r="117"/><circle cx="239" cy="137" r="149"/></g>
+<ellipse cx="238" cy="236" rx="169" ry="13" fill="#061a25" opacity=".33"/>
+<g stroke="#202740" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><g transform="rotate(-5 181 134)"><rect x="96" y="74" width="181" height="138" rx="7" fill="#fff4d5"/>
+<path d="M86 82l20-43h160l20 43v14c0 21-33 21-33 0 0 21-34 21-34 0 0 21-33 21-33 0 0 21-33 21-33 0 0 21-34 21-34 0 0 21-33 21-33 0Z" fill="#d1ed78"/>
+<path d="M139 138h88m-88 23h53" stroke="#375c42" stroke-width="9"/><rect x="78" y="188" width="203" height="33" rx="6" fill="#c58c54"/></g>
+<g transform="rotate(13 304 154)"><path d="M304 91l7-52" stroke="#965425" stroke-width="14"/><path d="M310 67l38-29 25 5-32 27Z" fill="#b9d960"/><polygon points="392.0,152.0 380.3,162.6 389.0,175.8 375.1,183.0 380.2,198.0 365.1,201.3 366.2,217.1 350.9,216.3 348.0,231.7 333.5,226.8 326.8,240.9 314.1,232.3 304.0,244.0 293.9,232.3 281.2,240.9 274.5,226.8 260.0,231.7 257.1,216.3 241.8,217.1 242.9,201.3 227.8,198.0 232.9,183.0 219.0,175.8 227.7,162.6 216.0,152.0 227.7,141.4 219.0,128.2 232.9,121.0 227.8,106.0 242.9,102.7 241.8,86.9 257.1,87.7 260.0,72.3 274.5,77.2 281.2,63.1 293.9,71.7 304.0,60.0 314.1,71.7 326.8,63.1 333.5,77.2 348.0,72.3 350.9,87.7 366.2,86.9 365.1,102.7 380.2,106.0 375.1,121.0 389.0,128.2 380.3,141.4" fill="#9bc442"/><ellipse cx="304" cy="152" rx="61" ry="71" fill="#fff4c1" stroke="#557c3d"/>
+<ellipse cx="277" cy="152" rx="19" ry="53" fill="#ffc94a" stroke="#efa938"/>
+<ellipse cx="330" cy="152" rx="19" ry="53" fill="#ffce5a" stroke="#efa938"/></g>
+<circle cx="369" cy="180" r="40" fill="#f47b61"/><path d="M349 180h39" stroke="#fff7e6" stroke-width="12"/><path d="M382 37l-6 14m23 1-15 9m24 9-19 1" stroke="#d6f283" stroke-width="5" fill="none" transform="translate(14 -2)"/></g></svg>

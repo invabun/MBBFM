@@ -1,3 +1,20 @@
+pay-to-withdraw-investment:
+  short: 取回本金还要付钱
+  en: Paying to withdraw
+  question: 我在证监会查到同名公司，能放心交钱吗？
+  response: 还不能。查询结果只能帮你了解该机构或代表获准经营的范围。主动发信息给你的人可能借用名称。自己找官方联系方式再确认，未核实前先不要转账。
+  qen: What if the regulator lists a company with that name?
+  aen: A listing helps establish what a company or person may offer. A stranger can borrow a name. Contact the organisation independently and do not pay before verification.
+  aliases: 假投资 AI投资 取回本金 出金失败 提现手续费 加码 诈骗 Telegram 彭亨 劳勿 榴梿商 榴莲 RM450879 投資詐騙 取款保證金 出金 997 Malaysia Raub durian withdrawal fee investment scam penipuan pelaburan keluarkan modal
+  ref:
+  - RTM Malaysia · Raub police investigation · 2026-11-25
+  - Securities Commission Malaysia · Investment Checker
+  - Securities Commission Malaysia · Scam Meter
+  - Association of Banks in Malaysia · Bank contacts
+  - Government of Malaysia · NSRC hotline 997
+  related:
+  - supplier-bank-details
+  - whatsapp-friend-loan
 fake-tuition-fee-email:
   short: 假学费催缴邮件
   en: Tuition payment email

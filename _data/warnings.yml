@@ -1,3 +1,57 @@
+pay-to-withdraw-investment:
+  number: '13'
+  video: 4OUQpy7Jpj4
+  captions_en: true
+  topic: 假投资
+  cover: withdrawal-fee
+  title: 投资平台要求再付一笔才能取回本金，怎么办？
+  title_en: An extra payment to withdraw your money?
+  answer: 先停，不要继续付钱解锁提款。已经转账就立即联络自己的银行。在马来西亚也可打 NSRC 997。保留对话和每笔转账记录，尽快报案。
+  answer_en: Stop sending money to unlock a withdrawal. If you have paid, call your bank immediately. In Malaysia you can also call NSRC at 997. Keep the chats and transfer records and make a police report promptly.
+  check_title: 对方又要钱时，可以先做什么？
+  check_title_en: When they ask for another payment
+  say: 我不会再转钱。我要自己从银行和监管机构的官方渠道核实。
+  say_en: I won’t send any more money. I’ll check independently with my bank and the regulator.
+  messages_title: 立即联络银行，也可以请家人陪同
+  messages_title_en: What to tell your bank and family
+  story: RTM 于 2026 年 11 月 25 日引述彭亨劳勿警方。一名榴梿商在 Telegram 认识一人，接触到标榜 AI 的投资。他向 12 个银行户口转了 22 笔，报称损失 RM450,879.40。对方再要求付钱才能拿回本金时，他察觉受骗，于 11 月 24 日报案。
+  story_en: According to an RTM report on 25 November 2026 citing Raub police, a durian trader in Pahang met a contact on Telegram. An investment was promoted as AI-powered. He made 22 transfers to 12 bank accounts and reported a loss of RM450,879.40. An additional demand to release his capital raised suspicions. He reported the case on 24 November.
+  note: 报道时警方仍在调查。报道未证实实际使用 AI，也没有说明最后索取的额外款项是否已付。交易卡和收款格子是示意，没有推算各户口的分配。
+  note_en: The investigation was ongoing at the time. RTM did not establish whether AI was used or the final demand was paid. The illustrations do not assign individual transfers to accounts.
+  help_label: 已经付过钱？
+  help_label_en: Already paid?
+  action_title: 想追回本金，先联系谁？
+  action_title_en: Who should I contact first?
+  action: 在马来西亚，若已转账给疑似骗子，立即用银行卡背面或银行官方渠道的电话联络银行，或拨 NSRC 997。保留对话、付款记录和有关资料，尽快向警方报案。没有人能保证追回。
+  action_en: In Malaysia, if you sent money to a suspected scammer, immediately call your bank using the number on your card or an official bank channel, or call NSRC at 997. Keep the messages and payment records and file a police report promptly. Recovery cannot be guaranteed.
+  steps:
+  - zh: 暂停付款。如果对方以追加投资、罚款或费用为理由催你再转钱，先和银行独立核实。不要跟着对方给的号码打。
+    en: Stop transfers. If more funds, penalties or fees are demanded, speak to your bank using a number you source independently.
+  - zh: 保留原来的对话、平台网址、每笔转账的时间金额和收款资料。可以一边联络银行一边整理，不用等全部找齐。
+    en: Keep original messages, the platform address, payment dates, amounts and recipient details. Start contacting the bank immediately, even while you gather the records.
+  - zh: 投资前从马来西亚证券监督委员会官网进入 Investment Checker，查询机构或代表是否获准提供这类服务。还要通过独立的官方电话核实联系人身份。
+    en: Before investing, use the Securities Commission Malaysia Investment Checker to check which activities a firm or representative may offer. Verify the contact separately through an official channel.
+  messages:
+  - label: 给银行的开场白
+    label_en: When calling your bank
+    zh: 我怀疑自己遇上投资诈骗，对方还要我再转账才能取回本金。我已经付过钱，请告诉我现在能采取什么措施。
+    en: I suspect an investment scam. I have already paid and they want more money before I can withdraw my capital. What can we do immediately?
+  - label: 给家人的讯息
+    label_en: To a family member
+    zh: 先不要帮我凑钱。请陪我联系银行，把原对话和每笔转账记录留好。
+    en: Please don’t raise more money for me. Help me contact the bank and keep the original chats and transfer records.
+  sources_title: 原案出处与核实资料
+  sources:
+  - label: 马来西亚 RTM · 引述劳勿警方调查 · 2026-11-25
+    url: https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/peniaga-durian-rugi-rm450879-ditipu-pelaburan-ai/
+  - label: 马来西亚证券监督委员会 · 查机构与获准业务
+    url: https://www.sc.com.my/investment-checker
+  - label: 马来西亚证券监督委员会 · 提款前收费警讯
+    url: https://www.sc.com.my/investor-empowerment/scam-meter
+  - label: 马来西亚银行公会 · 银行联络方式
+    url: https://www.abm.org.my/eabmconnect/
+  - label: 马来西亚政府 · NSRC 997
+    url: https://www.malaysia.gov.my/en/categories/safety-community-and-law--order/cybersecurity/nsrc-997-hotline
 fake-tuition-fee-email:
   number: '12'
   video: n6Rac-be0Yc
