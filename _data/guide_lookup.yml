@@ -5,7 +5,7 @@ card-points-sms:
   response: 单看号码无法核实这次兑换。自己从银行 App 查，或拨卡背面的官方电话。
   qen: The number matches earlier alerts. Can I trust the offer?
   aen: The number alone cannot verify this offer. Check in your banking app or call the number on the back of your card.
-  aliases: 信用卡积分到期 积分换礼 RM1运费 积分短信 一令吉运费 盗刷 积分兑换 信用卡積分 簡訊詐騙 credit card points reward redemption scam SMS mata ganjaran
+  aliases: 信用卡积分到期 积分换礼 RM1运费 积分短信 一令吉运费 盗刷 积分兑换 信用卡積分 簡訊詐騙 credit card points reward redemption scam SMS mata ganjaran 银行卡积分 信用卡积分 积分到期 积分要过期 换礼 换礼物 积分过期 积分换 运费一令吉 银行积分 兑换礼品 信用卡點數 兑换积分 送礼品 邮费 积分将过期 兑换礼物 兑换赠品 银行礼品 信用卡送礼 邮费一块 运费一块
   ref:
   - Oriental Daily Malaysia · interview with the cardholder · 2025-03-05
   - Association of Banks in Malaysia · Verify transactions by phone
@@ -20,7 +20,7 @@ pay-to-withdraw-investment:
   response: 还不能。查询结果只能帮你了解该机构或代表获准经营的范围。主动发信息给你的人可能借用名称。自己找官方联系方式再确认，未核实前先不要转账。
   qen: What if the regulator lists a company with that name?
   aen: A listing helps establish what a company or person may offer. A stranger can borrow a name. Contact the organisation independently and do not pay before verification.
-  aliases: 假投资 AI投资 取回本金 出金失败 提现手续费 加码 诈骗 Telegram 彭亨 劳勿 榴梿商 榴莲 RM450879 投資詐騙 取款保證金 出金 997 Malaysia Raub durian withdrawal fee investment scam penipuan pelaburan keluarkan modal
+  aliases: 假投资 AI投资 取回本金 出金失败 提现手续费 加码 诈骗 Telegram 彭亨 劳勿 榴梿商 榴莲 RM450879 投資詐騙 取款保證金 出金 997 Malaysia Raub durian withdrawal fee investment scam penipuan pelaburan keluarkan modal 拿回本金 本金 本钱 拿回钱 提现 提款 取出投资 赎回 解冻费 取钱 提现税 追加投资 再汇钱 无法提款 本金拿不回
   ref:
   - RTM Malaysia · Raub police investigation · 2026-11-25
   - Securities Commission Malaysia · Investment Checker
@@ -37,7 +37,7 @@ fake-tuition-fee-email:
   response: 有可能。警方提醒，同学的邮箱可能已经被接管。用别的渠道告知同学，再通过学校官网联络财务处。不要把真实的邮箱地址当作付款授权。
   qen: Can a scam come from a real classmate’s account?
   aen: Yes. Singapore Police reported that compromised student accounts could be used. Alert the classmate another way and verify with the school’s finance office. A familiar sender alone cannot authorise a payment.
-  aliases: 学校催缴学费 假学校邮件 同学邮箱 学生系统 财务处 新加坡 留学生 家长 学费逾期 交学费 交學費 欠費 學校催款 郵件 收款帳戶 tuition fee scam student email school impersonation Singapore yuran pengajian e-mel palsu
+  aliases: 学校催缴学费 假学校邮件 同学邮箱 学生系统 财务处 新加坡 留学生 家长 学费逾期 交学费 交學費 欠費 學校催款 郵件 收款帳戶 tuition fee scam student email school impersonation Singapore yuran pengajian e-mel palsu 学费 學費 同学发 同学寄 同學郵件 缴费通知 学校邮件 大学电邮 催缴 邮件催缴 学校收费
   ref:
   - Singapore Police Force · Impersonation scams involving educational institutions · 2026-03-19
   - Association of Banks in Malaysia · Bank contacts
@@ -52,7 +52,7 @@ fake-police-video-call:
   response: 这些动作无法核实办案身份。无论画面看起来多真实，先挂断，用自己找到的官方电话另行核实。
   qen: Can a blink or a head turn prove someone is an officer?
   aen: Facial movements cannot establish someone’s official role. End the call and use a police number you find independently.
-  aliases: 假警察 视频通话 AI换脸 视频查证 手机欠费 变脸 冒充日警 来电号码 吉隆坡 台中地检署 假警察來電 視訊 詐騙 變臉 fake police video call impersonation AI deepfake police scam polis palsu panggilan video
+  aliases: 假警察 视频通话 AI换脸 视频查证 手机欠费 变脸 冒充日警 来电号码 吉隆坡 台中地检署 假警察來電 視訊 詐騙 變臉 fake police video call impersonation AI deepfake police scam polis palsu panggilan video 警察开视频 警察视频 视频警察 警察来电 自称警察 警方视频 警局来电 警方查案 警察打来 冒充警方 执法人员 警察开视讯 视讯警察 警员视频 警察視訊 视讯查案
   ref:
   - Taichung District Court · Trial judgment, case 115 原金訴 16 · 2026-08-18
   - Taichung District Prosecutors Office · Announcement of charges · 2026-01-29
@@ -71,7 +71,7 @@ why-100-before-you-pay:
   response: 对我们家来说，想报案是因为希望有人知道这种手法。把能核实的记录留下来，说明时间、金额和对方要求。不要等到确定钱能追回才求助。
   qen: Is a small loss still worth reporting?
   aen: We wanted someone to know how this happened. Keep the records you can verify, including dates, amounts and what you were asked to do. Seek help promptly even if you are uncertain about recovering the money.
-  aliases: 太太 买冰箱 亲身经历 为什么拍100集 家人要转账 二手交易 家人被骗了怎么办 马来西亚报案 网购 订金 BTS 假票 詐騙 報案 冰箱 deposit scam family support online shopping Malaysia peti sejuk kena scam
+  aliases: 太太 买冰箱 亲身经历 为什么拍100集 家人要转账 二手交易 家人被骗了怎么办 马来西亚报案 网购 订金 BTS 假票 詐騙 報案 冰箱 deposit scam family support online shopping Malaysia peti sejuk kena scam 做防骗 家人被骗 太太被骗 买冰箱中招 亲人被骗 冰箱被骗 为什么拍 防骗短片 拍防骗 防骗系列 防骗故事 开始拍 防骗视频 家人遇到诈骗
   ref:
   - RTM Malaysia · Police figures on BTS ticket scams · 2026-06-09
   - Oriental Daily Malaysia · Same police figures · 2026-06-09
@@ -87,7 +87,7 @@ fake-transfer-receipt:
   response: 截图只显示客人给你看的内容。即使数字完全正确，也可能还在处理，或有人展示了假单。先在自己的收款记录里查到这笔钱。查不到就暂缓交货，不急着给对方下结论。
   qen: The amounts add up. Why wait?
   aen: A screenshot may show a pending transfer or a fabricated receipt. Check the incoming credits on your side. If you can’t match a payment, pause the handover without accusing the buyer.
-  aliases: 卖家收款 买家说转了 卖二手手机 假转账单 假收据 假转账截图 假付款截图 付款截图催发货 钱没进 户口没收到 银行查入账 交易记录 马来西亚 柔佛 古来 iPhone RM7350 賣家收款 假轉帳 假匯款 假收據 買家付款截圖 貨款沒入帳 面交 店员收银 进账 订金 余款 fake transfer receipt fake bank slip screenshot seller payment not received iPhone Kulai Malaysia resit palsu duit belum masuk peniaga bukti bayaran
+  aliases: 卖家收款 买家说转了 卖二手手机 假转账单 假收据 假转账截图 假付款截图 付款截图催发货 钱没进 户口没收到 银行查入账 交易记录 马来西亚 柔佛 古来 iPhone RM7350 賣家收款 假轉帳 假匯款 假收據 買家付款截圖 貨款沒入帳 面交 店员收银 进账 订金 余款 fake transfer receipt fake bank slip screenshot seller payment not received iPhone Kulai Malaysia resit palsu duit belum masuk peniaga bukti bayaran 转账截图 轉賬截圖 转账单 汇款单 转账记录 收据 假单 到账 到賬 到帐 入账 只进一笔 分次转账 收到钱 交货 交貨 付款截图 钱没到 已转账
   ref:
   - Kulai police · Arrest over an alleged fake receipt used to buy a phone (Malay)
   - Oriental Daily · The RM500 deposit and RM6,850 balance (Chinese)
@@ -172,7 +172,7 @@ cash-on-delivery-parcel:
   response: "家人等的可能是另一箱。请他先从原订单读出完整运单号，你对着面单看。再查钱付过没有、还要付多少。"
   qen: "They did order something. Why check the tracking number?"
   aen: "They may be expecting another box. Compare the full tracking number on this label with the original order. Check whether it was prepaid and how much, if anything, is due."
-  aliases: "货到付款 貨到付款 货到付 幽灵包裹 幽靈包裹 到付 快遞 快递 包裹 代收 代付 取货付款 取貨付款 cod cash on delivery parcel courier delivery bayar semasa terima barang sampai bayar penghantaran bungkusan tracking waybill ninja van package packages prepaid parcels cash-on-delivery unrequested unsolicited bayar depan pintu 运单 運單 未下单 代領 取件"
+  aliases: "货到付款 貨到付款 货到付 幽灵包裹 幽靈包裹 到付 快遞 快递 包裹 代收 代付 取货付款 取貨付款 cod cash on delivery parcel courier delivery bayar semasa terima barang sampai bayar penghantaran bungkusan tracking waybill ninja van package packages prepaid parcels cash-on-delivery unrequested unsolicited bayar depan pintu 运单 運單 未下单 代領 取件 货到收钱 代收包裹 收货付钱 家人网购 未买 包裹到付 代付快递 收货 给运费 未订购 没有下单 莫名包裹 不明包裹 代收货款 付钱收货 没订货"
   ref: ["The Star, Malaysia · A father paid RM69 for an unexpected parcel, 1 August 2026","Taiwan Criminal Investigation Bureau · A separate report about an unsolicited parcel (PDF, Chinese)","Ninja Van Malaysia · Declining a suspicious parcel","Ninja Van Singapore · Tell family members which packages to expect"]
   related: ["used-fridge-deposit","school-orders"]
 
