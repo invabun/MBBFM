@@ -1,3 +1,49 @@
+card-points-sms:
+  number: '14'
+  video: "azbln3MB1eE"
+  captions_en: true
+  topic: 信用卡积分
+  cover: card-points
+  sources_title: 原案报道与防范资料
+  sources:
+  - label: 马来西亚《东方日报》· 当事人受访 · 2025-03-05
+    url: https://www.orientaldaily.com.my/news/society/2025/03/05/716992
+  - label: 马来西亚银行公会 · 通过卡背号码核实交易
+    url: https://www.abm.org.my/safe-online-banking/faqs/
+  - label: Maybank · 积分到期假短信提醒
+    url: https://www.maybank2u.com.my/maybank2u/malaysia/en/personal/security_alert/new-scam-alert.page
+  title: 积分换礼物，运费只要一令吉？
+  title_en: A gift for your points and just RM1 for delivery?
+  answer: 为了付这一令吉，你打算把卡的资料交给谁？先关掉短信，自己打开平常用的银行 App 查积分。
+  answer_en: Who gets your card details when you pay that ringgit? Close the text and open your usual banking app yourself to check your points.
+  check_title: 短信说积分要过期，怎么核实？
+  check_title_en: How to check an expiry notice
+  say: 我收到一封积分换礼的短信，说要付一令吉运费。请问我的积分真的要到期了吗？我要从哪里兑换？
+  say_en: I got a text offering a gift for my points with an RM1 delivery fee. Are my points really expiring? Where can I redeem them?
+  messages_title: 可以这样提醒家人
+  messages_title_en: What to tell your family
+  story: 据马来西亚《东方日报》2025 年 3 月 5 日的访问，男子说短信显示的号码与旧银行通知相同，声称有 5,036 分即将过期。兑换页面列出家电和手表等礼品，运费为一令吉。他填了卡的资料后，银行通知他有多笔港币交易。他说自己已报警并向国家诈骗应对中心投报。
+  story_en: In an interview published by Oriental Daily Malaysia on 5 March 2025, a man said a text displayed the same number as previous bank alerts. It claimed 5,036 points were expiring. A page offered gifts with an RM1 delivery charge. After entering his card details, he received alerts about several transactions in Hong Kong dollars. He said he reported the incident to the police and the National Scam Response Centre.
+  note: 报道没有确认最终损失，也没有点名银行。下列银行提醒仅说明怎样核实。
+  note_en: The final loss was unclear. The article did not name a bank. The banking guidance below is general.
+  help_label: 银行官方电话
+  help_label_en: Official bank number
+  action_title: 已经在可疑网页填了卡的资料？
+  action_title_en: Already entered your card details on a suspicious page?
+  action: 立即拨卡背面的电话，告诉银行发生了什么，请银行检查交易并保护卡片。保留短信和交易通知。
+  action_en: Call the number on the back of your card right away. Tell your bank what happened and ask it to check transactions and secure your card. Keep the text and transaction alerts.
+  steps:
+  - zh: 哪怕号码很眼熟，也不要点这封短信里的链接。
+    en: Even if the number looks familiar, leave the link in the text alone.
+  - zh: 回到手机主画面，自己打开平时用的银行 App，看积分余额和兑换说明。
+    en: Go to your home screen and open your regular banking app. Check your points balance and redemption options.
+  - zh: 在 App 里找不到这项兑换，先别填卡号。拨卡背面的电话，直接问发卡银行。
+    en: If you cannot find the offer, keep your card details to yourself. Call the number on the back of your card and ask your bank.
+  messages:
+  - label: 发给家人
+    label_en: Family message
+    zh: 先别点短信。你打开平时用的银行 App，我们一起看看里面有没有这项兑换。
+    en: Leave that link alone for now. Open the banking app you usually use and we’ll check the offer together.
 pay-to-withdraw-investment:
   number: '13'
   video: 4OUQpy7Jpj4

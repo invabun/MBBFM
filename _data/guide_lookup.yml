@@ -1,3 +1,18 @@
+card-points-sms:
+  short: 积分换礼与一令吉运费
+  en: RM1 delivery for a reward
+  question: 短信号码跟旧通知一样，可以放心吗？
+  response: 单看号码无法核实这次兑换。自己从银行 App 查，或拨卡背面的官方电话。
+  qen: The number matches earlier alerts. Can I trust the offer?
+  aen: The number alone cannot verify this offer. Check in your banking app or call the number on the back of your card.
+  aliases: 信用卡积分到期 积分换礼 RM1运费 积分短信 一令吉运费 盗刷 积分兑换 信用卡積分 簡訊詐騙 credit card points reward redemption scam SMS mata ganjaran
+  ref:
+  - Oriental Daily Malaysia · interview with the cardholder · 2025-03-05
+  - Association of Banks in Malaysia · Verify transactions by phone
+  - Maybank · General alert about expiring points messages
+  related:
+  - fake-tuition-fee-email
+  - fake-transfer-receipt
 pay-to-withdraw-investment:
   short: 取回本金还要付钱
   en: Paying to withdraw

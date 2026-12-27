@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="RM1 delivery">
+<rect width="480" height="270" rx="18" fill="#0e274c"/>
+<g transform="rotate(-6 212 139)" stroke="#091d3a" stroke-width="5" stroke-linejoin="round">
+<path d="M111 100H298V220H111Z" fill="#ffda69"/><path d="M298 100L335 77V198L298 220Z" fill="#ef793e"/>
+<path d="M205 76C160 11 115 62 181 74L205 76C245 -1 284 60 227 70Z" fill="#fe7b68"/>
+<path d="M101 92L144 68H343L304 92Z" fill="#fff9e8"/><path d="M101 92H304V132H101Z" fill="#ffac40"/>
+<path d="M304 92L343 68V111L304 132Z" fill="#ef793e"/><path d="M181 92L213 68H249L218 92V220H181Z" stroke="none" fill="#fe7b68"/></g>
+<g transform="rotate(-10 327 186)" fill="#fff9e8"><path d="M229 190L264 147H416V233H264Z" stroke="#091d3a" stroke-width="6"/>
+<circle cx="260" cy="190" r="9" fill="#102445"/><text x="339" y="207" fill="#102445" font-family="Arial,sans-serif" font-weight="900" font-size="50" text-anchor="middle">RM1</text></g>
+<path fill="#5bf1c7" d="M77 42L83 64L105 70L83 76L77 98L71 76L49 70L71 64ZM393 61L399 80L418 86L399 92L393 111L387 92L368 86L387 80Z"/></svg>
