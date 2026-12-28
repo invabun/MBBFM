@@ -1,3 +1,49 @@
+family-ransom-video:
+  number: '15'
+  video: "hZNWWs8QXWA"
+  captions_en: true
+  topic: 家人收到绑架视频
+  cover: family-ransom-video
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 新加坡警察部队（个案） · 2022-01-31
+    url: https://www.police.gov.sg/media-hub/news/2022/20220131_police_successfully_trced_missing_prsn_turned_victim_of_china_officials_impersonation_scam
+  - label: 新加坡警察部队（安全提醒） · 2022-10-28
+    url: https://www.police.gov.sg/media-hub/news/2022/20221028_police_advisory_on_staged_kidnapping_cases_orchestrated_by_fake_china_gov_officials
+  - label: 马来西亚政府（999 紧急服务） · 2026-12-26 查阅
+    url: https://www.malaysia.gov.my/my/topics/talian-kecemasan-mers-999
+  answer: 遇到疑似绑架或即时危险，马上报警，别等回电。在马来西亚，紧急情况拨 999。
+  answer_en: If you suspect a kidnapping or immediate danger, call police at once. In Malaysia, dial 999 in an emergency. Do not wait for a call back.
+  check_title: 家人收到威胁，怎么分工？
+  check_title_en: How can a family act together?
+  say: 我现在报警。你同时打他平常用的号码，联系上就马上告诉警方。
+  say_en: I’ll call police now. Please try his usual number at the same time and update police if you reach him.
+  story: 一家人收到儿子的视频和索取赎金的要求。新加坡警方接报后在八小时内找到这名 21 岁男子，他在酒店里平安。警方初步调查指他受假警察威胁，按指示录下了自己。他也是受害者。
+  story_en: A family received videos of their son and a ransom demand. Singapore police found the 21-year-old safe in a hotel within eight hours of the report. Their preliminary investigation indicated that fake officers had threatened him and told him to film himself. He was also a victim.
+  note: 这次找到了人，不能用这个结果判断另一起威胁是真是假。不要自行假定当事人安全。
+  note_en: This outcome cannot tell you whether someone in another case is safe. Take any threat to life seriously.
+  action: 先报警，别为了自己查清楚而耽误求助。其他国家或地区请使用所在地的紧急号码。
+  action_en: Call police first. Your own checks should never delay emergency help. Outside Malaysia, use the local emergency number.
+  title: 收到绑架视频，为什么不能等家人回电才报警？
+  title_en: A ransom video shows your son. Why call police before he calls back?
+  help_label: 原案与求助资料
+  help_label_en: Case sources and support
+  action_title: 如果当下只有你一个人呢？
+  action_title_en: What if I am alone?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 不用等我核实。你现在报警，我同时联系家人。
+    en: Please call police now. I’ll contact the family at the same time.
+  steps:
+  - zh: 有危险立即用当地紧急号码报警。人在马来西亚可拨 999，说明收到的威胁和已知位置。
+    en: Call the local emergency service immediately. In Malaysia call 999. Explain the threat and any known location.
+  - zh: 在报警的同时，可以请另一位家人另拨当事人平时的号码，联系他或身边可信的人。
+    en: While you call police, another relative can try the person’s usual number or someone trusted nearby.
+  - zh: 保存原始消息给警方，按警方指示处理。不要把视频贴上网。
+    en: Keep the original messages for police and follow their instructions. Keep the video off social media.
 card-points-sms:
   number: '14'
   video: "azbln3MB1eE"

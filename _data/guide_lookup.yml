@@ -1,3 +1,18 @@
+family-ransom-video:
+  short: 绑架视频
+  en: Ransom threats
+  question: 认得出视频里的人，为什么仍要报警？
+  response: 人可以是真的，录视频时也可能正受威胁。只凭画面判断不了他现在是否安全。
+  qen: Why call police if I recognise the person?
+  aen: The person may be real and acting under pressure. A video alone cannot establish their current safety.
+  aliases: 绑架视频 虚拟绑架 家人安全 马来西亚999 紧急求助 假警察 新加坡 海外家人 勒索 家庭分工 virtual kidnapping family safety emergency call Singapore penculikan maya kecemasan 绑架 被绑 绑票 綁架 赎金 贖金 绑匪 人质 孩子失联 假绑架 家人失踪 失联 家人遇险 綁架影片 绑架勒索
+  ref:
+  - Singapore Police Force, case report · 2022-01-31
+  - Singapore Police Force, staged kidnapping advisory · 2022-10-28
+  - Government of Malaysia, 999 emergency services · accessed 2026-12-26
+  related:
+  - fake-police-video-call
+  - whatsapp-friend-loan
 card-points-sms:
   short: 积分换礼与一令吉运费
   en: RM1 delivery for a reward
