@@ -1,3 +1,19 @@
+room-rental-deposit:
+  short: 租房押金
+  en: Rental deposits
+  question: 能拿钥匙开门，就能收押金吗？
+  response: 钥匙能说明他进得去。出租和收钱的权限还要另查，口头保证也不能替代核实。
+  qen: Can anyone with the keys take my deposit?
+  aen: A key shows the person can get in. Check their authority to rent the property and collect money independently.
+  aliases: 租房押金 租屋诈骗 租房避坑 吉打 日得拉 租房合约 屋主授权 学生租房 收款人 租屋詐騙 rental deposit rental scam Kedah Jitra sewa rumah penipuan sewa rumah 租房 租屋 租房子 房租 屋主 房东 房東 租约 房客 看房 看屋 看屋后 带看 租金 交押金 中介 租屋押金
+  ref:
+  - Kedah police via Sinar Harian · 2021-11-01
+  - EdgeProp Malaysia · verifying a rental · 2026-02-05
+  - PropertyGuru Malaysia · checking the agency and payee · accessed 2026-12-23
+  - Association of Banks in Malaysia · bank fraud contacts · accessed 2026-12-23
+  related:
+  - fake-transfer-receipt
+  - fake-tuition-fee-email
 family-ransom-video:
   short: 绑架视频
   en: Ransom threats

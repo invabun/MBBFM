@@ -1,3 +1,51 @@
+room-rental-deposit:
+  number: '16'
+  video: "DlMIWpi70Yk"
+  captions_en: true
+  topic: 租房押金
+  cover: room-rental-deposit
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 吉打警方 · Sinar Harian · 2021-11-01
+    url: https://www.sinarharian.com.my/ampArticle/170033
+  - label: EdgeProp Malaysia · 租屋前核实 · 2026-02-05
+    url: https://www.edgeprop.my/content/1915160/rental-scam-victims-disappointed-inaction-authorities
+  - label: PropertyGuru Malaysia · 核实中介与收款方 · 2026-12-23 查阅
+    url: https://www.propertyguru.com.my/property-guides/advisory-precautionary-tips-for-renting-or-buying-property-75964
+  - label: 马来西亚银行公会 · 防诈热线 · 2026-12-23 查阅
+    url: https://www.abm.org.my/safe-online-banking/directory/
+  answer: 他带你进了屋，你也当面见过他了。付押金前，还要弄清楚两件事。他有权出租吗？押金应该交给谁？
+  answer_en: You have seen the place and met the person showing it. Before paying, find out who can rent it out and who can collect the deposit.
+  check_title: 看完房，付押金前还要查什么？
+  check_title_en: What should you check after the viewing?
+  say: 请问屋主授权谁代收这笔押金？我想先看授权，再跟屋主确认合约上的收款人。
+  say_en: Who has the owner authorised to collect the deposit? I’d like to see that authorisation and confirm the recipient in the agreement with the owner.
+  story: 快开学了，吉打一名学生想跟同学合租。他到日得拉看房，见到自称屋主的人。押金 RM1,400 汇了，约好拿钥匙那天，他却发现对方把他拉黑了。据《阳光日报》引述当地警方，他随后报了警。
+  story_en: A student in Kedah wanted to rent with classmates. He viewed a house in Jitra and met a man who said he owned it. After sending RM1,400 for the deposit, the student found he had been blocked on the day he expected the keys. Sinar Harian reported that he went to the police.
+  note: 报道说的是这名学生的报案。报道没有交代对方如何进屋，也没有证据指真正屋主涉案。
+  note_en: This was a police report. How the man gained entry is unclear. The report did not implicate the actual owner.
+  action: 马上从银行官方渠道联络银行，说明转账时间和金额。保留广告、对话、合约与转账记录，向警方报案。
+  action_en: Contact your bank immediately through its official channels with the time and amount of the transfer. Keep the listing, messages, agreement and payment record for a police report.
+  title: 租房押金交给谁？带你看房的人就能收吗？
+  title_en: Who can collect your rental deposit? Is showing you the home enough?
+  help_label: 马来西亚银行官方联络方式
+  help_label_en: Official bank contacts in Malaysia
+  action_title: 押金已汇，对方却联系不上了？
+  action_title_en: Already paid and cannot reach the person?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 先留着押金，等我们跟屋主确认谁能收钱再付。
+    en: Let’s hold on to the deposit until we’ve checked with the owner who can collect it.
+  steps:
+  - zh: 先别为了留住房间赶着汇款。核对房屋的产权资料，确认屋主身份。
+    en: Pause before sending money to reserve the room. Check the ownership records and the owner’s identity.
+  - zh: 若由他人代租，要求看书面授权。通过自己核实过的渠道向屋主确认代理权限。
+    en: Ask to see written authority if someone is acting for the owner. Confirm its scope with the owner through a channel you verified yourself.
+  - zh: 把合约上的收款人和转账时显示的户名对一遍。有出入或查不清就先别付。
+    en: Compare the payment recipient in the agreement with the account name shown by your bank. Wait if they differ or you cannot verify them.
 family-ransom-video:
   number: '15'
   video: "hZNWWs8QXWA"
