@@ -1,3 +1,49 @@
+fake-video-meeting:
+  number: '17'
+  video: "4t7sDeiqb9U"
+  captions_en: true
+  topic: 假老板视频会议
+  cover: fake-video-meeting
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 新加坡警察部队 · 跨境拦款通报 · 2025-04-07
+    url: https://www.police.gov.sg/media-hub/news/2025/04/20250407_singapore_and_hong_kong_police_force_recover_over_-670000_in_a_scam
+  - label: 新加坡警察部队 · 核实高层指示 · 2026-02-26
+    url: https://www.police.gov.sg/Media-Hub/News/2026/02/20260226_police_advisory_on_scams_involving_impersonation_of_companies_on_whatsapp
+  - label: 马来西亚银行公会 · 防诈热线 · 2026-12-23 查阅
+    url: https://www.abm.org.my/safe-online-banking/directory/
+  answer: 视频里的人看起来就是老板。事情又得保密，这笔钱能汇吗？先别汇。挂掉视频，用公司通讯录里原有的号码，打给有权批款的人。
+  answer_en: The person on the video call looks like your boss. The request is confidential. Before you pay, end the call and use your company directory to phone the authorised approver.
+  check_title: 怎样核实一项保密付款？
+  check_title_en: How can I verify a confidential payment?
+  say: 这笔款项我会按公司程序保密处理。我先用通讯录里的号码跟您再确认一下。
+  say_en: I’ll keep this confidential and follow our usual process. I’ll call you back on our directory number to confirm.
+  story: 新加坡一名财务主管参加一场据称涉及公司重组的视频会议。警方说，有人用深伪技术冒充总裁等人。会后他按指示转了逾 49.9 万美元。隔天对方再要 140 万美元，他察觉不对并通知银行。新加坡和香港警方合作拦下款项。
+  story_en: A finance director in Singapore joined a meeting about a supposed restructuring. Police said deepfakes were used to impersonate executives including the CEO. He transferred over US$499,000. A request for another US$1.4 million the next day prompted him to alert his bank. Police in Singapore and Hong Kong intercepted the funds.
+  note: 140 万美元是追加要求。通报时案件仍在调查。本案及时拦款，其他个案的结果会不同。
+  note_en: US$1.4 million was a further demand. The investigation was ongoing at the time of the release. Recovery is never guaranteed.
+  action: 立刻按公司应急程序联络银行和内部财务或安全负责人。记录汇款时间，保留指示和会议资料，向警方报案。
+  action_en: Contact the bank and your internal finance or security lead immediately under your incident procedure. Keep transaction times, instructions and meeting details for a police report.
+  title: 老板在视频会议里催你汇款，还要找谁确认？
+  title_en: Your boss asks for a transfer on a video call. Who can verify the request?
+  help_label: 马来西亚银行官方联络方式
+  help_label_en: Official bank contacts in Malaysia
+  action_title: 公司已经转账了？
+  action_title_en: Has the transfer already gone out?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 这笔付款先暂停。我会用通讯录里的号码找到审批人，核对金额和收款方后再处理。
+    en: I’m holding this transfer while I confirm the amount and recipient with the approver using the company directory.
+  steps:
+  - zh: 先暂停付款，离开这场会议。别用对方临时给的电话去确认。
+    en: Pause payment and leave the call. Avoid using a number supplied in the meeting.
+  - zh: 从自己的公司通讯录找到原有号码，直接打给有权批准这笔款项的人。
+    en: Call the person authorised to approve the payment using an existing company directory entry.
+  - zh: 按平时的审批流程复核收款方和金额。联系不上就先等，别跳过复核。
+    en: Check the recipient and amount through normal payment controls. Keep the transfer on hold if the approver is unavailable.
 room-rental-deposit:
   number: '16'
   video: "DlMIWpi70Yk"

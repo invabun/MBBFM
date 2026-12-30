@@ -15,6 +15,12 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: "4t7sDeiqb9U"
+    label: 防骗提醒 17
+    cover: fake-video-meeting
+    headline: "老板在视频会议里催你汇款，还要找谁确认？"
+    guide: fake-video-meeting
+    keywords: "视频会议 假老板 冒充总裁 企业防骗 财务审批 深伪 人工智能诈骗 公司转账 視訊詐騙 deepfake CEO fraud business scam video call finance team Singapore 付款核实 老板 老闆 主管 总裁 董事 催汇款 主管催款 公司汇款 紧急付款 私下转账 网上开会 老板叫 老板在视频 领导 转账审批 视讯会议"
   - id: "DlMIWpi70Yk"
     label: 防骗提醒 16
     cover: room-rental-deposit
@@ -124,7 +130,7 @@ picks:
 archive_only: [svZFp3d_NKY, uvLBudrmR94, HzQg9GYNI0A, kqikK9CNCxs, 1lk4rgTYIiw, G81guduud4Q, aVl0F3YT58g, gOLKs8GGFiM, W3v_QvDdfXI, eSGzaYI4Ilg, 373pmmFn1A4, _17LcBcHO4o, 27AFphBo85A, ME3VrXFXX-s]
 topics:
   - title: 防骗提醒
-    keys: ["DlMIWpi70Yk", "hZNWWs8QXWA", "azbln3MB1eE", 4OUQpy7Jpj4, n6Rac-be0Yc, 3SOitv1roNM, KP1uz4JZgCY, 1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
+    keys: ["4t7sDeiqb9U", "DlMIWpi70Yk", "hZNWWs8QXWA", "azbln3MB1eE", 4OUQpy7Jpj4, n6Rac-be0Yc, 3SOitv1roNM, KP1uz4JZgCY, 1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
   - title: 科普
     keys: [K-skUKSFz5o]
   - title: 科技与游戏
