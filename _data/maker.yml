@@ -15,6 +15,12 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: "_HsZvR4evUI"
+    label: 防骗提醒 18
+    cover: airport-fake-friend
+    headline: "朋友说被扣在机场，要你带钱去，先打给谁？"
+    guide: airport-fake-friend
+    keywords: "假朋友 机场骗局 樟宜机场 陌生来电 冒充熟人 朋友求助 交付现金 熟人借钱 假熟人 假朋友詐騙 fake friend scam Changi Airport Singapore phone scam cash handover impersonation 机场 機場 朋友被扣 保释金 保釋 保释 被拘留 机场接人 机场扣留 带钱 被海关扣 朋友被抓 海关扣留 赎人 机场求助"
   - id: "4t7sDeiqb9U"
     label: 防骗提醒 17
     cover: fake-video-meeting
@@ -130,7 +136,7 @@ picks:
 archive_only: [svZFp3d_NKY, uvLBudrmR94, HzQg9GYNI0A, kqikK9CNCxs, 1lk4rgTYIiw, G81guduud4Q, aVl0F3YT58g, gOLKs8GGFiM, W3v_QvDdfXI, eSGzaYI4Ilg, 373pmmFn1A4, _17LcBcHO4o, 27AFphBo85A, ME3VrXFXX-s]
 topics:
   - title: 防骗提醒
-    keys: ["4t7sDeiqb9U", "DlMIWpi70Yk", "hZNWWs8QXWA", "azbln3MB1eE", 4OUQpy7Jpj4, n6Rac-be0Yc, 3SOitv1roNM, KP1uz4JZgCY, 1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
+    keys: ["_HsZvR4evUI", "4t7sDeiqb9U", "DlMIWpi70Yk", "hZNWWs8QXWA", "azbln3MB1eE", 4OUQpy7Jpj4, n6Rac-be0Yc, 3SOitv1roNM, KP1uz4JZgCY, 1v9SmRpyXGs, ody0CaLUDI0, rIMFBDAtUY8, vOpbdXbsxeM, EQlCPMsFbEc, INHLvxyfOu0, b4C7dWpZ6V4, znzYdy2sx6I, b2Qiwn2NsNg, lW3Ff1juJQE, QRxEfnc0RM4]
   - title: 科普
     keys: [K-skUKSFz5o]
   - title: 科技与游戏

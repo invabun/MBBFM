@@ -1,3 +1,19 @@
+airport-fake-friend:
+  short: 机场假熟人来电
+  en: Airport impersonation calls
+  question: 对方一直催，来不及查怎么办？
+  response: 要帮人，第一件事是确认谁需要帮助。让另一位朋友一起找本人，在查清之前不要交钱。
+  qen: What if the caller says there is no time?
+  aen: Start by finding out who needs help. Ask another friend to reach the person and keep the money with you until you know.
+  aliases: 假朋友 机场骗局 樟宜机场 陌生来电 冒充熟人 朋友求助 交付现金 熟人借钱 假熟人 假朋友詐騙 fake friend scam Changi Airport Singapore phone scam cash handover impersonation 机场 機場 朋友被扣 保释金 保釋 保释 被拘留 机场接人 机场扣留 带钱 被海关扣 朋友被抓 海关扣留 赎人 机场求助
+  ref:
+  - Singapore Police Force · airport scam · 2026-07-22
+  - Must Share News · case update · 2026-07-23
+  - Singapore Police Force · verify the caller through another channel · 2026-04-24
+  - Association of Banks in Malaysia · bank fraud contacts · accessed 2026-12-23
+  related:
+  - whatsapp-friend-loan
+  - fake-police-video-call
 fake-video-meeting:
   short: 假老板视频会议
   en: Fake executive calls

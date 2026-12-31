@@ -1,3 +1,51 @@
+airport-fake-friend:
+  number: '18'
+  video: "_HsZvR4evUI"
+  captions_en: true
+  topic: 机场假朋友
+  cover: airport-fake-friend
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 新加坡警察部队 · 机场假熟人来电 · 2026-07-22
+    url: https://www.police.gov.sg/media-hub/news/2026/07/20260722_man_to_be_charged_for_his_suspected_involvement_in_fake_friend_call_scam
+  - label: Must Share News · 后续报道 · 2026-07-23
+    url: https://mustsharenews.com/man-charged-fake-friend-scam/
+  - label: 新加坡警察部队 · 另找渠道核实来电者身份 · 2026-04-24
+    url: https://www.police.gov.sg/Media-Hub/News/2026/04/20260424_police_advisory_resurgence_of_fake_friend_call_scams
+  - label: 马来西亚银行公会 · 防诈热线 · 2026-12-23 查阅
+    url: https://www.abm.org.my/safe-online-banking/directory/
+  answer: 朋友说被扣在机场，你会不会马上带钱去？先挂断，自己找出原来存的号码，打给朋友本人。没人接，就找共同认识的人帮忙确认。
+  answer_en: Someone says a friend is detained at the airport. Before taking cash anywhere, hang up and call the friend’s usual number yourself. If there is no answer, check with a mutual friend.
+  check_title: 赶去见人之前，先打给谁？
+  check_title_en: Who should you call before leaving home?
+  say: 我接到一通自称认识我们的电话。你能用平常的方式联络到他吗？先帮我确认他平安。
+  say_en: I had a call from someone who says they know us. Can you reach our friend the usual way to check they’re safe?
+  story: 一名新加坡女士接到自称熟人的电话。来电者说自己在樟宜机场被扣，要两万新元保释。第二天，她把现金交给了到第四航站楼取钱的陌生男子。后来对方再叫她转账，她才发现被骗。新加坡警方于 7 月 22 日拘捕一名男子。
+  story_en: A caller claiming to know a woman in Singapore said he was detained at Changi Airport and needed S$20,000 for bail. The next morning she handed the cash to a stranger at Terminal 4. A demand for more money alerted her to the scam. Singapore police arrested a man on 22 July 2026.
+  note: 警方最初通报拟提控，Must Share News 7 月 23 日报道男子被控。没有可核实的定罪结论，也没有依据说来电者使用了 AI。
+  note_en: The first police release announced intended charges. Must Share News reported a charge on 23 July 2026. No conviction has been verified. The sources do not establish use of AI.
+  action: 先到安全的地方，尽快报警，保留通话和交付记录。不要独自追人。若还有转账，立即通过官方渠道联络银行。
+  action_en: Move to safety and report the incident to police promptly. Keep call and handover details. Avoid confronting anyone. If you also made a transfer, contact your bank immediately through an official channel.
+  title: 朋友说被扣在机场，要你带钱去，先打给谁？
+  title_en: A friend says they need bail at the airport. Who do you call first?
+  help_label: 马来西亚银行官方联络方式
+  help_label_en: Official bank contacts in Malaysia
+  action_title: 已经把现金交出去了？
+  action_title_en: Already handed over cash?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 朋友没接电话，先别带钱出去。我们再问一个认识他的人。
+    en: If your friend does not answer, leave the money at home. Let’s check with someone else who knows them.
+  steps:
+  - zh: 先不出门、不交现金、不转账。挂掉这通电话。
+    en: Stay put, hold on to your cash and end the call. Do not transfer money.
+  - zh: 从你自己的通讯录找到朋友原来的号码拨过去。别从刚才那通来电回拨。
+    en: Find the number you already had for your friend in your contacts. Avoid returning the recent call.
+  - zh: 朋友没接，找你们都认识的人，换个渠道核实。没有确认就继续等。
+    en: If there is no answer, contact a mutual friend through a separate channel. Hold off until you have confirmation.
 fake-video-meeting:
   number: '17'
   video: "4t7sDeiqb9U"
