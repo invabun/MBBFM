@@ -1,3 +1,17 @@
+threatening-letters:
+  short: 换脸勒索
+  en: Photo blackmail
+  question: 收到恐吓信，要先证明照片是假的吗？
+  response: 把原件交给警方核查就好。请朋友帮忙，也不必把照片再传一遍。
+  qen: Do I need to prove the photo is fake first?
+  aen: Give police the original for examination. A friend can support you without receiving the photo.
+  aliases: 换脸勒索 恐吓信 台中 合成照片 私密影像 不转发 保留证据 陪同报案 人身安全 家人防骗 deepfake photo blackmail Taichung online safety ugutan gambar keselamatan digital 合成照 私密照 私密照片 照片勒索 裸照 被恐吓 公开照片 威胁公开 勒索信 换脸照片 裸照勒索 假照片 不雅照 伪造照片 恐嚇信 換臉照 換臉勒索 假相片 私密相片 拿照片威胁 拿照片威脅 拿我照片威胁 拿我照片威脅 用照片威胁 用照片威脅 相片威胁 相片威脅 照片恐吓 照片恐嚇 照片敲诈 照片敲詐 相片勒索 照片外流 相片外流 P图 P圖 照片是P 认照片 認照片 散播照片 威胁发照片 威脅發照片 勒索照片 影像勒索 extortion blackmailed sextortion intimate
+  ref:
+  - Taichung City Government, Police Department · 2025-03-15
+  - Singapore Police Force · 2024-04-19
+  related:
+  - fake-police-video-call
+  - whatsapp-friend-loan
 airport-fake-friend:
   short: 机场假熟人来电
   en: Airport impersonation calls

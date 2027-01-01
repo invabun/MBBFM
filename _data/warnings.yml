@@ -1,3 +1,47 @@
+threatening-letters:
+  number: '19'
+  video: "_4cxeS-InWI"
+  captions_en: true
+  topic: 换脸照片勒索
+  cover: threatening-letters
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 台中市政府警察局（市府发布） · 2025-03-15
+    url: https://www.taichung.gov.tw/8868/8872/9962/2931410
+  - label: 新加坡警察部队 · 2024-04-19
+    url: https://www.police.gov.sg/media-hub/news/2024/04/20240419_police_advisory_on_extortionary_mails
+  answer: 朋友收到一张被拿来威胁他的照片。你想帮他认脸，需要他发过来吗？可以直接陪他报警。
+  answer_en: If a friend is threatened over a photo, offer to go with them to the police. You can help without seeing the image.
+  check_title: 只有一封信，能做什么？
+  check_title_en: What can I do with just one letter?
+  say: 有人拿照片威胁我。我不想转发，你能陪我去报警吗？
+  say_en: Someone is threatening me with a picture. Can you come with me to report it? I’d rather keep the picture private.
+  story: 台中八个单位陆续收到恐吓信。警方与外地来信比对，背景和人的位置一样，男子的脸却不同。经鉴识，照片是合成的。
+  story_en: Eight offices in Taichung received threatening letters. Police compared the photos with those sent elsewhere. The setting and positions matched, but the men’s faces changed. A forensic examination confirmed manipulation.
+  note: 警方有多张图可以比。收信人只有一张，也可以马上求助。
+  note_en: Police had several images to compare. A recipient with only one can still seek help immediately.
+  action: 请对方别再转发，保留威胁证据，尽快联系当地警方。
+  action_en: Ask them to stop sharing it. Preserve evidence of the threat and contact local police promptly.
+  title: 被人拿合成照勒索，要先证明照片是假的才能报警吗？
+  title_en: Threatened with a fake photo? Do you need proof to report it?
+  help_label: 原案与求助资料
+  help_label_en: Case sources and support
+  action_title: 如果已经发给朋友了呢？
+  action_title_en: What if someone already has a copy?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 我相信你。照片不用传过来，我陪你去报警。
+    en: I believe you. Keep the photo private. I’ll come with you to report this.
+  steps:
+  - zh: 不要回复寄件人，也不要付款。
+    en: Avoid replying to the sender or paying.
+  - zh: 留好原信和信封，别把照片发进群聊。
+    en: Keep the original letter and envelope. Keep the photo out of group chats.
+  - zh: 尽快报警。想有人陪，就直接告诉信任的人你需要什么帮助。
+    en: Report it promptly. Ask someone you trust to accompany you.
 airport-fake-friend:
   number: '18'
   video: "_HsZvR4evUI"
