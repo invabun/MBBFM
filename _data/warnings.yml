@@ -1,3 +1,49 @@
+hotel-booking-verification:
+  number: '20'
+  video: "8gzhV9CkdN0"
+  captions_en: true
+  topic: 假酒店订房确认
+  cover: hotel-booking-verification
+  sources_title: 原案出处、防范和求助资料
+  sources:
+  - label: 新加坡警察部队 · 2026-10-09
+    url: https://www.police.gov.sg/Media-Hub/News/2026/10/20261009_police_advisory_on_phishing_scams_involving_hotels_and_hotel_bookings_platforms
+  - label: 新加坡内政部（国会答复） · 2026-11-04
+    url: https://www.mha.gov.sg/media-room/newsroom/addressing-hotel-booking-phishing-cases-involving-genuine-booking-details-and-obligations-of-hotels-and-booking-platforms-to-notify-affected-customers/
+  - label: 马来西亚银行公会（各银行官方防诈联络方式） · 2026-12-26 查阅
+    url: https://www.abm.org.my/safe-online-banking/directory/
+  answer: 订房是真的，消息也可能是假的。别点链接。自己上酒店官网找电话，打去问前台「刚才叫我重新验卡的消息，是你们发的吗？」
+  answer_en: Even with a real booking, the message could be fake. Skip the link. Call the number on the hotel’s website and ask, “Did you ask me to verify my card?”
+  check_title: 确认房间以后还要问什么？
+  check_title_en: What else should I check?
+  say: 刚才有人叫我重新验卡。这是你们发的吗？我的订单还有哪一步没完成？
+  say_en: Someone just asked me to verify my card again. Was that your message? Is anything outstanding on my booking?
+  story: 新加坡警方接到一批与酒店和订房平台有关的诈骗报案。有些来讯能说出真实预订资料，还声称验卡不会扣钱。有人照做后，发现卡上出现陌生交易。
+  story_en: Singapore police received reports of messages posing as hotels or booking platforms. Some included genuine booking details. Despite promises of no charge, some people later found transactions they had never authorised.
+  note: 这是多起报案中出现的情况。不能凭对方知道订房资料，就断定是哪一方泄露了资料。
+  note_en: These details come from a group of reports. The messages alone cannot establish how the sender got the booking information.
+  action: 如果已经填了卡的资料，马上拨卡背的电话联系发卡银行，说明情况，查看有没有不认识的交易。保存记录，遇到盗刷立即报警。
+  action_en: If you entered your card details, call the number on the back of your card immediately. Check for unfamiliar charges, keep records and report any fraud to the police.
+  title: 酒店确认订房了，叫你重新验卡的消息就是真的吗？
+  title_en: Your hotel booking is real. Did the hotel ask you to verify your card?
+  help_label: 原案与求助资料
+  help_label_en: Case sources and support
+  action_title: 资料已经填了怎么办？
+  action_title_en: What if I already entered my card details?
+  messages_title: 可以这样提醒身边的人
+  messages_title_en: A message you can use
+  messages:
+  - label: 一句提醒
+    label_en: A reminder
+    zh: 我现在自己打去前台，问清楚他们有没有发这条消息。
+    en: I’ll call the desk myself to ask whether they sent that message.
+  steps:
+  - zh: 先别点来讯里的链接，也别在这个页面填卡号。
+    en: Leave unsolicited links alone. Keep your card details off that page.
+  - zh: 从酒店官网另找前台电话。
+    en: Find the front desk number on the hotel’s own website.
+  - zh: 问清酒店是否发过这项请求，订单是否需要处理。
+    en: Ask whether the hotel sent that specific request and whether your reservation needs attention.
 threatening-letters:
   number: '19'
   video: "_4cxeS-InWI"

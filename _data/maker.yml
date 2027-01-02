@@ -15,6 +15,12 @@ journal:
 # Only entries already listed in the public channel archive can appear here.
 # The first three cards are featured on the homepage. All remain in the video library.
 picks:
+  - id: "8gzhV9CkdN0"
+    label: 防骗提醒 20
+    cover: hotel-booking-verification
+    headline: "酒店确认订房了，叫你重新验卡的消息就是真的吗？"
+    guide: hotel-booking-verification
+    keywords: "酒店订房 验卡 酒店诈骗 预订核实 旅行防骗 银行卡 酒店前台 订房平台 钓鱼消息 旅客提醒 hotel booking card verification Singapore phishing penipuan hotel tempahan hotel 酒店预订 订酒店 訂房 訂酒店 订房 住宿 订了酒店 预订酒店 确认信用卡 重新验卡 重新验证 验证银行卡 信用卡验证 保留房间 保留预订 訂房詐騙 驗卡 验证信用卡 驗證信用卡 更新信用卡 信用卡驗證 刷卡验证 刷卡驗證 確認信用卡 再填卡 订完房 訂完房 订了房 訂了房 订好房 訂好房 定好房 定酒店 定了酒店 订完酒店 訂完酒店 訂了飯店 订饭店 订旅馆 订的旅馆 预订成功后 预订后 預訂後 取消预订 取消預訂 入住前 入住日期 担保房费 酒店说 酒店說 酒店發訊息 酒店的付款 酒店付款 酒店叫 飯店叫 酒店通知 预订确认 預訂確認 resort hostel guesthouse accommodation penginapan"
   - id: "_4cxeS-InWI"
     label: 防骗提醒 19
     cover: threatening-letters

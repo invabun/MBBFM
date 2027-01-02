@@ -1,3 +1,18 @@
+hotel-booking-verification:
+  short: 订房验卡
+  en: Hotel bookings
+  question: 酒店确实有我的订单，消息就是真的吗？
+  response: 订单是真的，来讯也可能冒名。别点链接。自己查酒店官网的电话，打去问「刚才叫我验卡的消息，是你们发的吗？」
+  qen: Does a real reservation prove the message came from the hotel?
+  aen: The message could be fake. Call the number on the hotel’s own website and ask if the hotel sent that request.
+  aliases: 酒店订房 验卡 酒店诈骗 预订核实 旅行防骗 银行卡 酒店前台 订房平台 钓鱼消息 旅客提醒 hotel booking card verification Singapore phishing penipuan hotel tempahan hotel 酒店预订 订酒店 訂房 訂酒店 订房 住宿 订了酒店 预订酒店 确认信用卡 重新验卡 重新验证 验证银行卡 信用卡验证 保留房间 保留预订 訂房詐騙 驗卡 验证信用卡 驗證信用卡 更新信用卡 信用卡驗證 刷卡验证 刷卡驗證 確認信用卡 再填卡 订完房 訂完房 订了房 訂了房 订好房 訂好房 定好房 定酒店 定了酒店 订完酒店 訂完酒店 訂了飯店 订饭店 订旅馆 订的旅馆 预订成功后 预订后 預訂後 取消预订 取消預訂 入住前 入住日期 担保房费 酒店说 酒店說 酒店發訊息 酒店的付款 酒店付款 酒店叫 飯店叫 酒店通知 预订确认 預訂確認 resort hostel guesthouse accommodation penginapan
+  ref:
+  - Singapore Police Force · 2026-10-09
+  - Ministry of Home Affairs, Singapore · 2026-11-04
+  - Association of Banks in Malaysia, bank fraud hotlines · accessed 2026-12-26
+  related:
+  - card-points-sms
+  - fake-tuition-fee-email
 threatening-letters:
   short: 换脸勒索
   en: Photo blackmail
